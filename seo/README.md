@@ -96,7 +96,7 @@ GitHub Pages 由 main push 到公開大約 1 分鐘。`seo:postdeploy` 會每 10
 - 資源：`https://tangtangtongtong.ai/`（URL 前綴，Google 帳戶 `tangtangsweetsweet@gmail.com`）
 - 驗證：HTML file `googleef422a5f73e48cfb.html` 放在 repo root（**唔好刪**）
 - Sitemap：已提交 `https://tangtangtongtong.ai/sitemap.xml`；GSC 狀態 **成功**，**8 個 URL** 已發現（2026-12-21）
-- Request indexing：首頁成功（「已要求建立索引」）；`/blog/` 提交時 GSC 返回「糟糕！發生錯誤，請稍後再試」，要遲啲再試
+- Request indexing：**8 個 URL 全部已成功「要求建立索引」**（`/blog/` 第一次 transient error，一小時後重試成功）
 - 詳細紀錄（連 OAuth/API 狀態）：[GSC.md](GSC.md)
 
 ### Search Console API 暫時用不到

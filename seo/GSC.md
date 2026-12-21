@@ -11,9 +11,11 @@
 - Sitemap：`https://tangtangtongtong.ai/sitemap.xml` 已提交。
   - 2026-12-21 GSC 顯示狀態 **成功**，發現 **8 個網頁**。
   - GSC 表示「系統探索到的網頁 8、系統探索到的影片 0」。
-- Request indexing：`https://tangtangtongtong.ai/` 成功 —「已要求建立索引」。
-- `https://tangtangtongtong.ai/blog/` 提交時 GSC 彈出「糟糕！發生錯誤。提交索引建立要求時發生問題，請稍後再試。」— 要之後再試。
-- 其餘 6 個 URL 未逐個 request indexing；sitemap 已見 8 個 URL。
+- Request indexing：**8 個 URL 全部已成功「要求建立索引」**（2026-12-21）：
+  `/`、`/blog/`、`/works/`、`/works/rain-night-vol-01/`、4 篇 blog。
+  第一次提交 `/blog/` 時 GSC 彈「糟糕！發生錯誤。提交索引建立要求時發生問題，請稍後再試。」
+  — 約一小時後（同一個 GSC inspect URL）重試成功，之後其餘 URL 全部成功。
+- Google 當日 sitemap 狀態仍係「成功、8 個網頁發現」。
 
 ## OAuth token / API 狀態
 

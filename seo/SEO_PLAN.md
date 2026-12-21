@@ -93,4 +93,4 @@
    - Skool about 已有 link。
 6. **Search Console 有數據後**：用 queries 寫針對性文章（e.g.「AI MV 教學」、「AI 角色一致」）；內部連結已有 related posts，可再加 article → relevant works 的 CTA。
 7. **PageSpeed / CWV**：未跑（PSI anonymous quota 429）。要 PSI API key 或 local Lighthouse；audit 已 static-check img dims、HTML size。可之後加 CrUX/GSC CWV report。
-8. **Request indexing**: retry `/blog/` and request the 4 articles + works + gallery (GSC UI 有每日 quota).
+8. **Request indexing**: ✅ 2026-12-21 全部 8 個 URL 已成功要求建立索引（`/blog/` 第一次 transient error，之後重試成功）。
