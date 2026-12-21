@@ -1,0 +1,830 @@
+#!/usr/bin/env node
+/**
+ * Build the Markdown-driven classroom and the works catalogue.
+ *
+ *   npm run build:content
+ *   npm run check:content     # fail if committed generated pages are stale
+ *
+ * Source of truth:
+ *   content/blog/*.md           lessons / tutorials (YAML frontmatter + Markdown)
+ *   content/works.json          original works catalogue
+ *   content/photo-series.json   the first photo essay page
+ *
+ * Generated output (commit these after each content edit):
+ *   blog/index.html, blog/<slug>/index.html, blog/feed.xml
+ *   works/index.html, works/<photo-slug>/index.html, sitemap.xml
+ *   latest-lesson block inside index.html between the BLOG_LATEST markers
+ */
+
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { marked } from "marked";
+import YAML from "yaml";
+import { SITE, page, escapeHtml, icon } from "./content-layout.mjs";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const BLOG_DIR = path.join(ROOT, "content", "blog");
+const WORKS_SRC = path.join(ROOT, "content", "works.json");
+const PHOTO_SRC = path.join(ROOT, "content", "photo-series.json");
+const HOME_LATEST_START = "<!-- BLOG_LATEST:START -->";
+const HOME_LATEST_END = "<!-- BLOG_LATEST:END -->";
+const CHECK_ONLY = process.argv.includes("--check");
+
+const outputs = new Map();
+
+function fail(message) {
+  throw new Error(message);
+}
+
+function requireString(value, label) {
+  if (typeof value !== "string" || !value.trim()) fail(`${label} must be a non-empty string`);
+  return value.trim();
+}
+
+function localExists(relativePath) {
+  return fs.existsSync(path.join(ROOT, relativePath));
+}
+
+function dateLabel(isoDate) {
+  return isoDate.replaceAll("-", ".");
+}
+
+function dateTime(isoDate) {
+  return `${isoDate}T00:00:00+08:00`;
+}
+
+function readingMinutes(markdown) {
+  const codeLines = (markdown.match(/```[\s\S]*?```/g) || []).reduce(
+    (total, block) => total + Math.max(0, block.split("\n").length - 2),
+    0
+  );
+  const plain = markdown
+    .replace(/```[\s\S]*?```/g, " ")
+    .replace(/`[^`]*`/g, " ")
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, " ");
+  const cjk = (plain.match(/[\u4e00-\u9fff]/g) || []).length;
+  const words = (plain.replace(/[\u4e00-\u9fff]/g, " ").match(/[A-Za-z0-9]+/g) || []).length;
+  return Math.max(2, Math.round(cjk / 280 + words / 180 + codeLines / 30));
+}
+
+function splitFrontmatter(raw, filename) {
+  const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
+  if (!match) fail(`${filename}: missing YAML frontmatter (--- ... ---)`);
+  let data;
+  try {
+    data = YAML.parse(match[1]);
+  } catch (error) {
+    fail(`${filename}: invalid frontmatter — ${error.message}`);
+  }
+  return { data: data || {}, body: match[2] };
+}
+
+function loadPosts() {
+  const files = fs
+    .readdirSync(BLOG_DIR)
+    .filter((file) => file.endsWith(".md"))
+    .sort();
+  const seenSlugs = new Set();
+  const posts = [];
+
+  for (const filename of files) {
+    const raw = fs.readFileSync(path.join(BLOG_DIR, filename), "utf8");
+    const { data, body } = splitFrontmatter(raw, filename);
+    if (data.draft === true) continue;
+
+    const slug = requireString(data.slug || filename.replace(/\.md$/, ""), `${filename}: slug`);
+    if (!/^[a-z0-9-]+$/.test(slug)) fail(`${filename}: slug must be lowercase letters, digits and hyphens`);
+    if (seenSlugs.has(slug)) fail(`${filename}: duplicate slug "${slug}"`);
+    seenSlugs.add(slug);
+    if (slug !== filename.replace(/\.md$/, "")) fail(`${filename}: slug must match the filename`);
+
+    const title = requireString(data.title, `${filename}: title`);
+    const summary = requireString(data.summary, `${filename}: summary`);
+    const category = requireString(data.category, `${filename}: category`);
+    const date = requireString(data.date, `${filename}: date`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || Number.isNaN(Date.parse(`${date}T00:00:00Z`))) {
+      fail(`${filename}: date must be YYYY-MM-DD`);
+    }
+    const cover = requireString(data.cover, `${filename}: cover`);
+    if (!localExists(cover)) fail(`${filename}: cover not found — ${cover}`);
+    const coverAlt = requireString(data.coverAlt, `${filename}: coverAlt`);
+    const tags = Array.isArray(data.tags) ? data.tags.map(String) : [];
+
+    const rendered = renderMarkdown(body);
+    posts.push({
+      slug,
+      title,
+      summary,
+      category,
+      date,
+      dateLabel: dateLabel(date),
+      updated: data.updated ? String(data.updated) : date,
+      order: Number.isFinite(Number(data.order)) ? Number(data.order) : 9999,
+      tags,
+      cover,
+      coverAlt,
+      body,
+      html: rendered.html,
+      toc: rendered.toc,
+      reading: readingMinutes(body),
+      search: [title, summary, category, ...tags].join(" ").toLowerCase(),
+    });
+  }
+
+  posts.sort((a, b) => b.date.localeCompare(a.date) || a.order - b.order || a.title.localeCompare(b.title));
+  if (!posts.length) fail("No blog posts found in content/blog");
+  return posts;
+}
+
+function renderMarkdown(markdown) {
+  const source = marked.parse(markdown, { gfm: true, breaks: false });
+  if (typeof source !== "string") fail("Marked returned a non-string result");
+  let html = source;
+  const toc = [];
+  let counter = 0;
+
+  html = html.replace(/<h([23])([^>]*)>([\s\S]*?)<\/h\1>/g, (_, level, attrs, inner) => {
+    counter += 1;
+    const id = `sec-${counter}`;
+    const text = inner.replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
+    toc.push({ level: Number(level), id, text });
+    return `<h${level}${attrs} id="${id}">${inner}</h${level}>`;
+  });
+
+  html = html.replace(/<pre><code(?: class="language-([^"]+)")?>([\s\S]*?)<\/code><\/pre>/g, (_, lang, code) => {
+    const language = escapeHtml((lang || "code").toLowerCase());
+    return `<div class="code-block"><div class="code-block__bar"><span>${language}</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 ${icon("i-copy")}</button></div><pre tabindex="0"><code>${code}</code></pre></div>`;
+  });
+
+  let tableIndex = 0;
+  html = html.replace(
+    /<table>[\s\S]*?<\/table>/g,
+    (table) => {
+      tableIndex += 1;
+      return `<section class="prose-table" aria-label="資料表 ${tableIndex}" tabindex="0">${table}</section>`;
+    }
+  );
+  html = html.replace(
+    /<(th|td) align="(left|center|right)">/g,
+    '<$1 class="align-$2">'
+  );
+  html = html.replace(/ disabled=""/g, " disabled");
+  html = html.replace(
+    /<li>(\s*<input[^>]*type="checkbox"[^>]*>)([\s\S]*?)<\/li>/g,
+    (_, input, rest) => {
+      const label = rest
+        .replace(/<[^>]*>/g, " ")
+        .replace(/\s+/g, " ")
+        .trim()
+        .slice(0, 120);
+      const labelled = input.includes("aria-label=")
+        ? input
+        : input.replace(
+            "<input",
+            `<input aria-label="${escapeHtml(label || "檢查項目")}"`
+          );
+      return `<li>${labelled}${rest}</li>`;
+    }
+  );
+  html = html.replace(/<img\b(?![^>]*\bloading=)/g, '<img loading="lazy" decoding="async"');
+  html = html.replace(
+    /<a href="(https?:\/\/[^"]+)"(?![^>]*\btarget=)/g,
+    '<a href="$1" target="_blank" rel="noopener noreferrer"'
+  );
+  return { html, toc };
+}
+
+function categoriesOf(posts) {
+  return [...new Set(posts.map((post) => post.category))];
+}
+
+function tagsHtml(tags) {
+  return tags.map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join("");
+}
+
+function titleHtml(title) {
+  // Keep a Japanese work title inside 《…》 together when a heading wraps.
+  return escapeHtml(title).replace(
+    /《([^《》]{1,24})》/g,
+    '<span class="nowrap">《$1》</span>'
+  );
+}
+
+function tocHtml(toc) {
+  return `<ol class="toc-list">${toc
+    .map(
+      (item) =>
+        `<li class="toc-level-${item.level}"><a href="#${item.id}">${escapeHtml(item.text)}</a></li>`
+    )
+    .join("")}</ol>`;
+}
+
+function jsonLdScript(data) {
+  return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>`;
+}
+
+function absolute(pathname) {
+  return `${SITE.origin}/${pathname.replace(/^\/+/, "")}`;
+}
+
+function postCard(post, index, base) {
+  const href = `./${post.slug}/`;
+  return `<article class="post-card${index === 0 ? " post-card--lead" : ""}" data-post-card data-category="${escapeHtml(post.category)}" data-search="${escapeHtml(post.search)}">
+  <a class="post-card__media" href="${href}" tabindex="-1" aria-hidden="true">
+    <img src="${base}${post.cover}" alt="" loading="${index < 2 ? "eager" : "lazy"}" decoding="async" />
+  </a>
+  <div class="post-card__body">
+    <div class="post-card__meta">
+      <span class="tag tag--category">${escapeHtml(post.category)}</span>
+      <time datetime="${post.date}">${post.dateLabel}</time>
+      <span>約 ${post.reading} 分鐘</span>
+    </div>
+    <h2 class="post-card__title"><a href="${href}">${titleHtml(post.title)}</a></h2>
+    <p class="post-card__summary">${escapeHtml(post.summary)}</p>
+    <span class="post-card__more" aria-hidden="true">讀這篇 ${icon("i-arrow-right")}</span>
+  </div>
+</article>`;
+}
+
+function buildBlogIndex(posts) {
+  const base = "../";
+  const categories = categoriesOf(posts);
+  const cards = posts.map((post, index) => postCard(post, index, base)).join("\n");
+  const readingOrder = [...posts].sort((a, b) => a.order - b.order);
+  const latestDate = posts[0].dateLabel;
+
+  const main = `
+      <section class="classroom-hero">
+        <div class="wrap classroom-hero__inner">
+          <div class="classroom-hero__copy">
+            <h1>糖糖教室：<br />把魔法拆開來看。</h1>
+            <p class="classroom-hero__lede">
+              這裡是糖糖的公開筆記：AI 音樂影像、角色養成、聲音與網站製作。每一篇都把做法、參數和踩過的坑寫下來，讓你也可以試一次。
+            </p>
+          </div>
+          <aside class="classroom-hero__note" aria-label="教室說明">
+            <p class="classroom-hero__note-title">持續更新中</p>
+            <p>由第一部 MV 到街場短片，作品做到邊，筆記就寫到邊。</p>
+            <p class="classroom-hero__meta">${posts.length} 篇教學 · 更新於 ${latestDate} · <a href="feed.xml">RSS</a></p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="classroom-index" aria-labelledby="classroom-list-title">
+        <div class="wrap classroom-layout">
+          <div class="classroom-main">
+            <h2 class="visually-hidden" id="classroom-list-title">所有教學文章</h2>
+            <div class="classroom-controls" data-blog-controls>
+              <div class="filter-row" role="group" aria-label="按分類篩選文章">
+                <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">全部</button>
+                ${categories
+                  .map(
+                    (category) =>
+                      `<button class="filter-btn" type="button" data-filter="${escapeHtml(category)}" aria-pressed="false">${escapeHtml(category)}</button>`
+                  )
+                  .join("\n                ")}
+              </div>
+              <p class="result-count" aria-live="polite"><span data-blog-count>${posts.length}</span> 篇教學</p>
+            </div>
+
+            <div class="post-list" data-post-list>
+              ${cards}
+            </div>
+            <p class="post-empty" data-post-empty hidden>
+              找不到符合的文章。試下縮短關鍵字，或者揀返「全部」。<br />
+              <a class="text-link" href="./">清除搜尋</a>
+            </p>
+          </div>
+
+          <aside class="classroom-side" aria-label="教學側欄">
+            <form class="classroom-search" role="search" data-search-form>
+              <label for="classroom-search">搜尋教學</label>
+              <div class="classroom-search__row">
+                <input id="classroom-search" name="q" type="search" placeholder="例如：角色、FFmpeg…" autocomplete="off" data-blog-search />
+                <button type="submit" class="classroom-search__submit">搜尋</button>
+              </div>
+            </form>
+
+            <nav class="classroom-side__block" aria-label="推薦閱讀順序">
+              <h2>第一次來？</h2>
+              <ol class="reading-order">
+                ${readingOrder
+                  .map(
+                    (post) =>
+                      `<li><a href="./${post.slug}/"><span>${escapeHtml(post.category)}</span>${titleHtml(post.title)}</a></li>`
+                  )
+                  .join("\n                ")}
+              </ol>
+            </nav>
+
+            <div class="classroom-side__block classroom-side__promo">
+              <h2>原創作品</h2>
+              <p>看完製作筆記，去看糖糖唱過的、被拍下的。</p>
+              <a class="text-link" href="../works/">看原創作品 ${icon("i-arrow-right")}</a>
+            </div>
+
+            <div class="classroom-side__block classroom-side__promo">
+              <h2>YouTube</h2>
+              <p>糖糖 TONG TONG 的官方頻道。</p>
+              <a class="text-link" href="${SITE.channel}" target="_blank" rel="noopener noreferrer">@tangtang.tongtong ${icon("i-arrow-up-right")}</a>
+            </div>
+          </aside>
+        </div>
+      </section>`;
+
+  const jsonLd = jsonLdScript({
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    name: "糖糖教室",
+    description: "糖糖的 AI 創作、角色養成、聲音與網站製作筆記。",
+    url: absolute("blog/"),
+    inLanguage: "zh-Hant",
+    blogPost: posts.map((post) => ({
+      "@type": "BlogPosting",
+      headline: post.title,
+      url: absolute(`blog/${post.slug}/`),
+      datePublished: post.date,
+    })),
+  });
+
+  return page({
+    title: "Blog 教室｜糖糖教室：把魔法拆開來看",
+    description:
+      "糖糖教室：AI 音樂影像、角色一致性、聲音、網站製作與敏感畫面打格的實戰筆記，持續更新。",
+    base,
+    canonicalPath: "blog/",
+    active: "blog",
+    extraHead: jsonLd,
+    main,
+  });
+}
+
+function buildArticle(post, index, posts) {
+  const base = "../../";
+  const newer = posts[index - 1];
+  const older = posts[index + 1];
+  const related = posts.filter((entry) => entry.slug !== post.slug).slice(0, 3);
+  const canonical = absolute(`blog/${post.slug}/`);
+
+  const pager = `<nav class="lesson-pager" aria-label="文章導覽">
+        ${
+          newer
+            ? `<a class="lesson-pager__link" href="../${newer.slug}/"><span>上一篇</span><strong>${titleHtml(newer.title)}</strong></a>`
+            : `<span class="lesson-pager__spacer" aria-hidden="true"></span>`
+        }
+        ${
+          older
+            ? `<a class="lesson-pager__link lesson-pager__link--next" href="../${older.slug}/"><span>下一篇</span><strong>${titleHtml(older.title)}</strong></a>`
+            : `<span class="lesson-pager__spacer" aria-hidden="true"></span>`
+        }
+      </nav>`;
+
+  const main = `
+      <article class="lesson">
+        <header class="lesson-hero">
+          <div class="wrap lesson-hero__inner">
+            <nav class="breadcrumb" aria-label="麵包屑">
+              <a href="../../">首頁</a><span aria-hidden="true">/</span><a href="../">Blog 教室</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(post.category)}</span>
+            </nav>
+            <div class="lesson-hero__meta">
+              <span class="tag tag--category">${escapeHtml(post.category)}</span>
+              <time datetime="${post.date}">${post.dateLabel}</time>
+              <span>約 ${post.reading} 分鐘</span>
+            </div>
+            <h1>${titleHtml(post.title)}</h1>
+            <p class="lesson-hero__summary">${escapeHtml(post.summary)}</p>
+            <p class="lesson-hero__byline">文／糖糖 TONG TONG · 糖糖教室</p>
+          </div>
+        </header>
+
+        <div class="wrap lesson-layout">
+          <div class="lesson-body">
+            <figure class="lesson-cover">
+              <img src="${base}${post.cover}" alt="${escapeHtml(post.coverAlt)}" decoding="async" fetchpriority="high" />
+            </figure>
+
+            <details class="lesson-toc-inline">
+              <summary>本文目錄 <span aria-hidden="true">＋</span></summary>
+              <nav aria-label="文章目錄（流動版）">${tocHtml(post.toc)}</nav>
+            </details>
+
+            <div class="prose" data-prose>
+              ${post.html}
+            </div>
+
+            <footer class="lesson-foot">
+              <div class="lesson-foot__tags" role="group" aria-label="文章標籤">${tagsHtml(post.tags)}</div>
+              <button class="copy-link" type="button" data-copy-link>複製文章連結 ${icon("i-copy")}</button>
+            </footer>
+
+            ${pager}
+          </div>
+
+          <aside class="lesson-aside" aria-label="文章目錄與延伸閱讀">
+            <div class="lesson-aside__sticky">
+              <nav class="lesson-toc" aria-label="本文目錄">
+                <h2>本文目錄</h2>
+                ${tocHtml(post.toc)}
+              </nav>
+              <nav class="lesson-more" aria-label="更多教學">
+                <h2>更多教學</h2>
+                <ul>
+                  ${related
+                    .map(
+                      (entry) =>
+                        `<li><a href="../${entry.slug}/"><span>${escapeHtml(entry.category)}</span>${titleHtml(entry.title)}</a></li>`
+                    )
+                    .join("\n                  ")}
+                </ul>
+              </nav>
+              <div class="lesson-aside__card">
+                <h2>原創作品</h2>
+                <p>去看糖糖的音樂影像、影像集與街場故事。</p>
+                <a class="text-link" href="../../works/">看作品 ${icon("i-arrow-right")}</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </article>`;
+
+  const jsonLd = jsonLdScript({
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.summary,
+    datePublished: post.date,
+    dateModified: post.updated,
+    inLanguage: "zh-Hant",
+    author: { "@type": "Person", name: "糖糖 TONG TONG" },
+    publisher: { "@type": "Organization", name: "糖糖 TONG TONG" },
+    image: [absolute(post.cover)],
+    mainEntityOfPage: canonical,
+    keywords: post.tags.join(", "),
+    articleSection: post.category,
+  });
+
+  return page({
+    title: `${post.title}｜糖糖教室`,
+    description: post.summary,
+    base,
+    canonicalPath: `blog/${post.slug}/`,
+    active: "blog",
+    ogType: "article",
+    ogImage: post.cover,
+    extraHead: jsonLd,
+    main,
+  });
+}
+
+function loadWorks() {
+  const data = JSON.parse(fs.readFileSync(WORKS_SRC, "utf8"));
+  if (!Array.isArray(data.items) || !data.items.length) fail("content/works.json needs items[]");
+  const seen = new Set();
+  for (const [index, item] of data.items.entries()) {
+    for (const field of ["id", "type", "typeLabel", "title", "subtitle", "year", "duration", "cover", "coverAlt", "description", "href", "action", "badge"]) {
+      requireString(item[field], `works[${index}].${field}`);
+    }
+    if (seen.has(item.id)) fail(`works.json: duplicate id ${item.id}`);
+    seen.add(item.id);
+    if (!localExists(item.cover)) fail(`works.json: cover not found — ${item.cover}`);
+  }
+  return data.items;
+}
+
+function youtubeLink(item, label = "YouTube") {
+  if (!item.youtubeUrl) return "";
+  return `<a class="work-card__yt" href="${escapeHtml(item.youtubeUrl)}" target="_blank" rel="noopener noreferrer">${label} ${icon("i-arrow-up-right")}</a>`;
+}
+
+function badges(item) {
+  return `<span class="work-badge">${escapeHtml(item.badge)}</span>${
+    item.censored ? `<span class="work-badge work-badge--censor">打格版</span>` : ""
+  }`;
+}
+
+function buildWorksIndex(items) {
+  const base = "../";
+  const [feature, ...rest] = items;
+  const types = [];
+  for (const item of items) {
+    if (!types.some((entry) => entry.key === item.type)) {
+      types.push({ key: item.type, label: item.typeLabel });
+    }
+  }
+
+  const featureHtml = `
+          <article class="work-feature" id="work-${escapeHtml(feature.id)}" data-work-type="${escapeHtml(feature.type)}">
+            <a class="work-feature__media" href="${escapeHtml(feature.href)}" aria-label="${escapeHtml(feature.title)}">
+              <img src="${base}${feature.cover}" alt="${escapeHtml(feature.coverAlt)}" loading="eager" decoding="async" />
+            </a>
+            <div class="work-feature__copy">
+              <p class="work-kicker">01 / ${escapeHtml(feature.typeLabel)} · ${escapeHtml(feature.year)}</p>
+              <h2><a href="${escapeHtml(feature.href)}">${escapeHtml(feature.title)}</a></h2>
+              <p class="work-feature__subtitle">${escapeHtml(feature.subtitle)}</p>
+              <p class="work-feature__description">${escapeHtml(feature.description)}</p>
+              <div class="work-feature__meta">${badges(feature)}<span>${escapeHtml(feature.duration)}</span>${youtubeLink(feature)}</div>
+              <a class="btn btn--ink" href="${escapeHtml(feature.href)}">${escapeHtml(feature.action)} ${icon("i-play")}</a>
+            </div>
+          </article>`;
+
+  const cardsHtml = rest
+    .map(
+      (item, index) => `
+          <article class="work-card" id="work-${escapeHtml(item.id)}" data-work-type="${escapeHtml(item.type)}">
+            <a class="work-card__media ${escapeHtml(item.coverClass || "")}" href="${escapeHtml(item.href)}" tabindex="-1" aria-hidden="true">
+              <img src="${base}${item.cover}" alt="" loading="lazy" decoding="async" />
+            </a>
+            <div class="work-card__meta">
+              <span>0${index + 2} / ${escapeHtml(item.typeLabel)}</span>
+              <span>${escapeHtml(item.year)}</span>
+              <span>${escapeHtml(item.duration)}</span>
+            </div>
+            <h3><a href="${escapeHtml(item.href)}">${escapeHtml(item.title)}</a></h3>
+            <p class="work-card__subtitle">${escapeHtml(item.subtitle)}</p>
+            <p class="work-card__description">${escapeHtml(item.description)}</p>
+            <div class="work-card__foot">
+              ${badges(item)}
+              <a class="work-card__action" href="${escapeHtml(item.href)}">${escapeHtml(item.action)} ${icon("i-arrow-right")}</a>
+            </div>
+            ${item.youtubeUrl ? `<div class="work-card__extra">${youtubeLink(item, "在 YouTube 看")}</div>` : ""}
+          </article>`
+    )
+    .join("\n");
+
+  const main = `
+      <section class="works-hero">
+        <div class="wrap works-hero__inner">
+          <div>
+            <h1>糖糖的<br />原創作品。</h1>
+            <p class="works-hero__lede">
+              唱過的、演過的、被拍下的。這裡收集糖糖的音樂影像、影像集與街場故事；有些已經放映，有些仍在製作。
+            </p>
+          </div>
+          <p class="works-hero__note">由《雨の街で》的一場雨開始，<br />再走到另一個故事。</p>
+        </div>
+      </section>
+
+      <section class="works-index" aria-labelledby="works-list-title">
+        <div class="wrap">
+          <h2 class="visually-hidden" id="works-list-title">作品列表</h2>
+          <div class="works-controls" data-works-controls>
+            <div class="filter-row" role="group" aria-label="按作品類型篩選">
+              <button class="filter-btn is-active" type="button" data-work-filter="all" aria-pressed="true">全部</button>
+              ${types
+                .map(
+                  (type) =>
+                    `<button class="filter-btn" type="button" data-work-filter="${escapeHtml(type.key)}" aria-pressed="false">${escapeHtml(type.label)}</button>`
+                )
+                .join("\n              ")}
+            </div>
+            <p class="result-count" aria-live="polite"><span data-works-count>${items.length}</span> 件作品</p>
+          </div>
+
+          <div class="works-list" data-works-list>
+            ${featureHtml}
+            <div class="works-grid">
+              ${cardsHtml}
+            </div>
+          </div>
+          <p class="works-empty" data-works-empty hidden>呢個分類暫時未有作品。試下揀返「全部」。</p>
+
+          <aside class="works-safety" aria-labelledby="works-safety-title">
+            <h2 id="works-safety-title">關於打格版本</h2>
+            <div>
+              <p>部分作品如有敏感畫面，只會以打格版本出現。封面、預覽圖與影片用同一份已處理母帶；未打格的原始檔不會放上這個公開網站。</p>
+              <p>我們不會用播放器遮罩假裝打格：會在發佈前把像素真正改掉。做法可看<a class="text-link" href="../blog/pixelate-sensitive-video/">這篇教學</a>。</p>
+            </div>
+          </aside>
+        </div>
+      </section>`;
+
+  return page({
+    title: "原創作品｜音樂影像、影像集與街場故事",
+    description:
+      "糖糖 TONG TONG 的原創作品：雨の街で音樂影像、75 秒直式精華、雨夜影像集、街場・7 號。",
+    base,
+    canonicalPath: "works/",
+    active: "works",
+    extraHead: jsonLdScript({
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      name: "糖糖 TONG TONG 原創作品",
+      url: absolute("works/"),
+      inLanguage: "zh-Hant",
+      hasPart: items.map((item) => ({ "@type": "CreativeWork", name: item.title })),
+    }),
+    main,
+  });
+}
+
+function buildPhotoSeries(series) {
+  const base = "../../";
+  for (const field of ["slug", "title", "label", "pageLabel", "description", "intro"]) {
+    requireString(series[field], `photo-series.${field}`);
+  }
+  if (!Array.isArray(series.photos) || !series.photos.length) fail("photo-series.photos must not be empty");
+  for (const [index, photo] of series.photos.entries()) {
+    requireString(photo.src, `photo[${index}].src`);
+    requireString(photo.alt, `photo[${index}].alt`);
+    requireString(photo.caption, `photo[${index}].caption`);
+    if (!localExists(photo.src)) fail(`photo[${index}].src not found — ${photo.src}`);
+  }
+
+  const figures = series.photos
+    .map((photo, index) => {
+      const wide = index === 0 || index === series.photos.length - 1 ? " photo-card--wide" : "";
+      return `<figure class="photo-card${wide}">
+        <img src="${base}${photo.src}" alt="${escapeHtml(photo.alt)}" width="${Number(photo.width) || ""}" height="${Number(photo.height) || ""}" loading="${index === 0 ? "eager" : "lazy"}" decoding="async" />
+        <figcaption><span>${String(index + 1).padStart(2, "0")}</span>${escapeHtml(photo.caption)}</figcaption>
+      </figure>`;
+    })
+    .join("\n");
+
+  const main = `
+      <article class="photo-series">
+        <header class="photo-hero">
+          <div class="wrap photo-hero__inner">
+            <nav class="breadcrumb" aria-label="麵包屑">
+              <a href="../../">首頁</a><span aria-hidden="true">/</span><a href="../">作品</a><span aria-hidden="true">/</span><span aria-current="page">影像集</span>
+            </nav>
+            <h1>${escapeHtml(series.title)}</h1>
+            <p class="photo-hero__lede">${escapeHtml(series.intro)}</p>
+            <p class="photo-hero__meta">${escapeHtml(series.pageLabel)} · 6 張定格 · 2026</p>
+          </div>
+        </header>
+        <div class="wrap photo-series__body">
+          <div class="photo-gallery">
+            ${figures}
+          </div>
+          <footer class="photo-series__foot">
+            <div class="prose">${marked.parse(series.after, { gfm: true })}</div>
+            <a class="text-link" href="../">← 回到全部作品</a>
+          </footer>
+        </div>
+      </article>`;
+
+  return page({
+    title: `${series.title}｜原創作品`,
+    description: series.description,
+    base,
+    canonicalPath: `works/${series.slug}/`,
+    active: "works",
+    ogImage: series.photos[0].src,
+    extraHead: jsonLdScript({
+      "@context": "https://schema.org",
+      "@type": "ImageGallery",
+      name: series.title,
+      description: series.description,
+      url: absolute(`works/${series.slug}/`),
+      inLanguage: "zh-Hant",
+    }),
+    main,
+  });
+}
+
+function homeLatestHtml(posts) {
+  return `<div class="home-lessons">
+  <h3 class="home-lessons__title">最新教學</h3>
+  <ol class="home-lessons__list">
+    ${posts
+      .slice(0, 3)
+      .map(
+        (post, index) => `<li class="home-lesson reveal" style="--delay: ${60 + index * 60}ms">
+      <a href="blog/${post.slug}/">
+        <span class="home-lesson__index">0${index + 1}</span>
+        <span class="home-lesson__body">
+          <span class="home-lesson__meta">${escapeHtml(post.category)} · ${post.dateLabel} · 約 ${post.reading} 分鐘</span>
+          <strong>${titleHtml(post.title)}</strong>
+        </span>
+        <span class="home-lesson__arrow" aria-hidden="true">${icon("i-arrow-right")}</span>
+      </a>
+    </li>`
+      )
+      .join("\n    ")}
+  </ol>
+  <a class="text-link home-lessons__all" href="blog/">全部 ${posts.length} 篇教學 ${icon("i-arrow-right")}</a>
+</div>`;
+}
+
+function feedXml(posts) {
+  const updated = dateTime(posts[0].updated || posts[0].date);
+  const entries = posts
+    .map((post) => {
+      const url = absolute(`blog/${post.slug}/`);
+      return `  <entry>
+    <title>${escapeHtml(post.title)}</title>
+    <link rel="alternate" type="text/html" href="${url}" />
+    <id>${url}</id>
+    <published>${dateTime(post.date)}</published>
+    <updated>${dateTime(post.updated || post.date)}</updated>
+    <summary>${escapeHtml(post.summary)}</summary>
+    <category term="${escapeHtml(post.category)}" />
+  </entry>`;
+    })
+    .join("\n");
+  return `<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
+  <title>糖糖教室 — 糖糖 TONG TONG</title>
+  <subtitle>AI 音樂影像、角色養成與網站製作筆記。</subtitle>
+  <link href="${absolute("blog/feed.xml")}" rel="self" type="application/atom+xml" />
+  <link href="${absolute("blog/")}" rel="alternate" type="text/html" />
+  <id>${absolute("blog/")}</id>
+  <updated>${updated}</updated>
+  <author><name>糖糖 TONG TONG</name></author>
+${entries}
+</feed>
+`;
+}
+
+function sitemapXml(posts, photoSeries) {
+  const lastmod = posts[0].date;
+  const pages = [
+    { loc: "", priority: "1.0", changefreq: "weekly" },
+    { loc: "works/", priority: "0.8", changefreq: "monthly" },
+    { loc: "works/" + photoSeries.slug + "/", priority: "0.6", changefreq: "monthly" },
+    { loc: "blog/", priority: "0.8", changefreq: "weekly" },
+    ...posts.map((post) => ({
+      loc: `blog/${post.slug}/`,
+      priority: "0.7",
+      changefreq: "monthly",
+    })),
+  ];
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${pages
+  .map(
+    (item) => `  <url>
+    <loc>${absolute(item.loc)}</loc>
+    <lastmod>${lastmod}</lastmod>
+    <changefreq>${item.changefreq}</changefreq>
+    <priority>${item.priority}</priority>
+  </url>`
+  )
+  .join("\n")}
+</urlset>
+`;
+}
+
+function setOutput(relativePath, content) {
+  outputs.set(path.join(ROOT, relativePath), content.replace(/[ \t]+$/gm, ""));
+}
+
+function main() {
+  const posts = loadPosts();
+  const works = loadWorks();
+  const photos = JSON.parse(fs.readFileSync(PHOTO_SRC, "utf8"));
+
+  setOutput("blog/index.html", buildBlogIndex(posts));
+  posts.forEach((post, index) => setOutput(`blog/${post.slug}/index.html`, buildArticle(post, index, posts)));
+  setOutput("blog/feed.xml", feedXml(posts));
+  setOutput("works/index.html", buildWorksIndex(works));
+  setOutput(`works/${photos.slug}/index.html`, buildPhotoSeries(photos));
+  setOutput("sitemap.xml", sitemapXml(posts, photos));
+
+  const homePath = path.join(ROOT, "index.html");
+  const home = fs.readFileSync(homePath, "utf8");
+  const start = home.indexOf(HOME_LATEST_START);
+  const end = home.indexOf(HOME_LATEST_END);
+  if (start === -1 || end === -1 || end < start) {
+    fail("index.html needs <!-- BLOG_LATEST:START --> and <!-- BLOG_LATEST:END --> markers");
+  }
+  const prefix = home.slice(0, start + HOME_LATEST_START.length);
+  const suffix = home.slice(end);
+  setOutput("index.html", `${prefix}\n${homeLatestHtml(posts)}\n${HOME_LATEST_END}${suffix.slice(HOME_LATEST_END.length)}`);
+
+  let stale = 0;
+  for (const [file, content] of outputs) {
+    const exists = fs.existsSync(file);
+    const current = exists ? fs.readFileSync(file, "utf8") : null;
+    if (current === content) continue;
+    stale += 1;
+    if (CHECK_ONLY) {
+      console.error(`Stale: ${path.relative(ROOT, file)}`);
+    } else {
+      fs.mkdirSync(path.dirname(file), { recursive: true });
+      fs.writeFileSync(file, content, "utf8");
+      console.log(`wrote ${path.relative(ROOT, file)}`);
+    }
+  }
+
+  console.log(`\n${posts.length} lessons · ${works.length} works · ${photos.photos.length} photos`);
+  for (const post of [...posts].sort((a, b) => a.order - b.order)) {
+    console.log(`  ${post.slug} — ${post.title} — 約 ${post.reading} 分鐘`);
+  }
+  if (CHECK_ONLY) {
+    if (stale) {
+      console.error(`\n${stale} generated file(s) out of date. Run: npm run build:content`);
+      process.exitCode = 1;
+    } else {
+      console.log("Generated content is up to date.");
+    }
+  }
+}
+
+try {
+  main();
+} catch (error) {
+  console.error(`\nContent build failed: ${error.message}`);
+  process.exitCode = 1;
+}

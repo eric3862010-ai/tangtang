@@ -247,6 +247,9 @@
           });
         });
       });
+
+      const requestedWatch = new URLSearchParams(window.location.search).get("watch");
+      if (requestedWatch === "short") applyMode("short");
     }
   }
 

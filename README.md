@@ -2,80 +2,171 @@
 
 > 有些話，只在雨裡說。
 
-糖糖的單頁個人官網，以音樂影像《雨の街で》為中心。純靜態 HTML、CSS、JavaScript，沒有 build step，沒有後端、追蹤碼或第三方執行時依賴。
+糖糖的個人官網：以音樂影像《雨の街で》為中心，加上可持續更新的「糖糖教室」Blog 教學、原創作品庫、影像集與 RSS。主要係靜態 HTML、CSS、JavaScript；Blog／作品 HTML 由 Markdown 同 JSON 生成，冇 client framework、後端或第三方 CMS。
 
 **上線網址：** <https://eric3862010-ai.github.io/tangtang/>
 
-## 頁面包含
+**GitHub repo：** <https://github.com/eric3862010-ai/tangtang>
 
-- **首屏海報**：糖糖、雨夜近鏡、主標語與「看《雨の街で》」主行動。
+## 網站內容
+
+- **首頁／作品主視覺**：糖糖、雨夜近鏡、主標語與「看《雨の街で》」主行動。
 - **一半是糖，一半是雨**：人物介紹與資料列（22 歲為角色設定）。
-- **讓雨，替她說**：3 分 53 秒完整版 MV（720p，28 MB）＋75 秒 9:16 精華（12 MB）。支援四幕跳轉、雙語字幕軌和無聲文字版。
-- **同一場雨，兩種溫度**：可拖動／用鍵盤操作的雨夜 × 暖金回憶對比。
-- **她唱的，剛好是你**：六句真實歌詞摘錄（日文＋繁體中文），可前後切換、隨機抽一句、複製歌詞。
-- **雨停以後，她去了街場**：街場籃球系列的另一面糖糖，粵語對白「一場未夠㗎，再嚟！」
-- **把今晚，留在雨裡**：再看 MV、系統分享（Web Share）或複製網站連結；電影票根造型結尾。
-
-官方 YouTube 頻道 [@tangtang.tongtong](https://www.youtube.com/@tangtang.tongtong)（頻道名稱：糖糖 TONG TONG）已連結在導覽、結尾及頁尾。它是目前唯一提供的官方社交資料；影片在 YouTube 仍然是 private，網站**沒有**連結任何 private 上載。其餘社交帳號、聯絡方法、價錢、粉絲數或獎項均沒有虛構。
-
-Instagram 的 `@tangtang.tongtong` 只係已預留，**帳號未開**；在正式開戶前，網站刻意唔加 Instagram 連結，亦唔會寫成已經存在。
+- **音樂影像**：3 分 53 秒完整版 MV（720p，28 MB）＋75 秒 9:16 精華（12 MB）。四幕跳轉、可選雙語 WebVTT 字幕軌、無聲文字版。`?watch=short#film` 可直接開短版。
+- **兩種天氣**：可拖動／鍵盤操作的雨夜 × 暖金回憶對比。
+- **歌詞**：六句歌詞摘錄（日文＋繁體中文），切換、隨機、複製。
+- **糖糖教室**：首頁最新教學 band（由 builder 自動更新），連去 Blog 教學。
+- **Blog 教室**：4 篇首發教學、分類 filter、即時搜尋、推薦閱讀順序、每篇有目錄、code copy、上下篇。原始檔在 `content/blog/*.md`。
+- **原創作品**：`works/` 有 4 件作品（音樂影像／9:16 精華／影像集／街場）。影像集 `works/rain-night-vol-01/` 有 6 張 MV 定格。作品類型可 filter。
+- **打格版本流程**：敏感作品只以打格版本公開；`content/works.json` 支援 `censored: true` badge；`scripts/mosaic.py` 真正改像素。教學見 `blog/pixelate-sensitive-video/`。
+- **官方頻道**：YouTube [@tangtang.tongtong](https://www.youtube.com/@tangtang.tongtong) 已連結。YouTube 影片仍然 private，全部未經明確批准不會公開／排程；網站冇連結任何 private 上載。
+- **Instagram**：`@tangtang.tongtong` 已預留，但帳號未開，所以網站刻意未加 link。
 
 ## 本機預覽
 
-需要 Node.js 18+，不需要安裝任何套件：
+Node.js 20+。只係睇網站唔需要 install：
 
 ```bash
 node scripts/serve.cjs
 # http://127.0.0.1:4173
 ```
 
-`scripts/serve.cjs` 支援 HTTP Range，所以影片跳幕可在本機正常運作。直接用 `python3 -m http.server` 也可以看頁面，但該預設伺服器不支援 Range，章節跳轉未必可即時 seek。
+`scripts/serve.cjs` 支援 HTTP Range，所以影片跳幕可在本機正常運作。直接用 `python3 -m http.server` 都可以睇頁面，但該預設伺服器唔支援 Range，章節跳轉未必可以即時 seek。
+
+如要改 Blog／作品並重新生成：
+
+```bash
+npm ci
+npm run build:content
+npm run check:content     # 若 committed 的 generated files 過時會 exit 1
+node scripts/serve.cjs
+```
+
+## 不斷更新 Blog 教學
+
+新增文章用 scaffold：
+
+```bash
+npm run new:post -- --title "文章標題" --slug my-new-lesson --category "AI MV"
+```
+
+1. 編輯 `content/blog/my-new-lesson.md`：frontmatter 要填 `title`、`slug`、`date`、`order`、`category`、`tags`、`cover`、`coverAlt`、`summary`；正文係 Markdown（支援 code block、table、task list、圖片）。
+2. `slug` 要同檔名一樣，只可用小寫英文、數字、hyphen；`cover` 放 `assets/images/`。
+3. `date` 決定新舊排序（新日期行先）；同日就用 `order` 細至大排。`order: 1` 會係同日最前。
+4. 想寫草稿但未出街：加 `draft: true`，builder 會跳過。
+5. 跑 `npm run build:content`，然後 `npm run check:content`。
+6. 睇 diff（`blog/`、`blog/feed.xml`、`sitemap.xml`、以及 `index.html` 的 `BLOG_LATEST` 區塊會被更新），commit 同 push 去 `main`。GitHub Pages 會自動更新，約一分鐘。
+
+Builder 會：
+
+- 生成 `blog/index.html`、`blog/<slug>/index.html`；
+- 生成 `blog/feed.xml`（Atom）同 `sitemap.xml`；
+- 更新首頁 `<!-- BLOG_LATEST:START -->` / `<!-- BLOG_LATEST:END -->` 之間的最新 3 篇；
+- 自動計閱讀時間、目錄 anchor、文章 schema（JSON-LD）同上一篇／下一篇。
+
+**唔好直接改 `blog/`、`works/` 入面 generated HTML、`feed.xml` 或 sitemap**：改 `content/` 再 build，否則下一次 build 會覆蓋。 `index.html` 兩個 marker 之間都唔好手改。
+
+## 更新原創作品
+
+改 `content/works.json` 的 `items[]`；第一項係 featured 大卡，其餘三項係 grid 卡。每項要填：
+
+`id`（唯一）、`type`（filter key）、`typeLabel`（顯示名稱）、`title`、`subtitle`、`year`、`duration`、`cover`（相對 root 的圖片）、`coverAlt`、`description`、`href`（相對 `works/` 的連結，例如 `../#film`、`../?watch=short#film`、`rain-night-vol-01/`）、`action`、`badge`。
+
+可選：
+
+- `coverClass: "work-cover--tall"`：9:16 封面用。
+- `censored: true`：加「打格版」badge（**封面一定要係已打格版本**）。
+- `youtubeUrl`：只有影片正式公開、並且用戶明確批准後才可加；builder 會自動加 YouTube link。
+- `featured` 欄位目前不需要；第一項自動做 featured。
+
+影像集頁由 `content/photo-series.json` 生成；相片欄位有 `src`、`alt`、`caption`、`width`、`height`。
+
+改完作品後跑 `npm run build:content`。 `works/<slug>/` 的畫面如係新建，記得先 create 一個 generated HTML（或更新 builder）。最簡單係只更新現有 image gallery content。
+
+## 敏感內容打格
+
+公開網站只可以出現已打格版本。`scripts/mosaic.py` 會真正改掉像素，唔係 CSS／播放器 overlay：
+
+```bash
+# 影片：把 raw.mp4 某個範圍打格（x:y:w:h，原解像度像素）
+python3 scripts/mosaic.py video \
+  --input raw.mp4 --output safe.mp4 \
+  --region 600:520:420:260 --block 24
+  # 可加 --start 12 --end 28 只打某段時間；多個 --region 可以重複
+  # --block 係每格 pixel size
+
+# 圖片（Pillow）
+python3 scripts/mosaic.py image \
+  --input cover.jpg --output cover-safe.webp \
+  --region 600:520:420:260 --block 24
+```
+
+流程：
+
+1. 備份未打格母帶在私人儲存；**唔好** copy 去公開 repo、public 文件夾或 YouTube。
+2. 用 `mosaic.py` 出 already-safe copy；檢查全片／全圖。
+3. 更新 `content/works.json` 的 `cover`、`censored: true`；影片檔同封面用同一版本。
+4. 如要放 YouTube：YouTube 版本本身都要先打格；影片仍然要等用戶明確批准先公開或排程。
 
 ## 專案結構
 
 ```
-index.html            語意式單頁（所有文案、圖說、歌詞都在 HTML）
-styles.css            視覺系統、響應式、reduced-motion、focus 樣式
-app.js                選單、影片版本／章節、對比滑桿、歌詞、複製／分享
-assets/
-  images/             1200–1800px WebP（另有 2x srcset）＋ og-image.jpg
-  video/              720p full film 與 75 秒 9:16 short
-  fonts/              自托管 WOFF2 子集＋ OFL licences
-  favicon.svg
-  rainy-street-film-ja-zh.vtt
+index.html            首頁（含 BLOG_LATEST markers）
+styles.css            主視覺系統、響應式、reduced-motion、no-JS
+content.css           Blog／文章／作品／影像集嘅樣式
+app.js                首頁選單、影片版本／章節、對比滑桿、歌詞、分享
+content.js            Blog filter、搜尋、works filter、copy code/link、TOC highlight
+content/
+  blog/*.md           教學 source（frontmatter + Markdown）
+  works.json          作品目錄 source
+  photo-series.json   影像集 source
 scripts/
-  serve.cjs           零依賴本機預覽，支援 Range
-  build-fonts.py      由 Google Fonts 下載文字子集並轉 WOFF2（開發用）
-CREDITS.md            素材來源、衍生方式與字體授權
-PRODUCT.md            產品事實與約束（Impeccable）
-DESIGN.md             視覺 token 與元件規則（Impeccable）
-.impeccable/          surface brief、design sidecar、review capture
+  content-layout.mjs  共用 header/footer/page shell
+  build-content.mjs   Markdown/JSON → blog/、works/、feed、sitemap、首頁最新教學
+  new-post.mjs        npm run new:post
+  serve.cjs           零依賴本機預覽（支援 Range）
+  build-fonts.py      由 Google Fonts 下載文字子集 → assets/fonts/*.woff2 + fonts.css
+  mosaic.py           圖片／影片真打格（ffmpeg / Pillow）
+assets/
+  images/             1200–1800px WebP 1x/2x srcset ＋ og-image.jpg
+  video/              720p full film 與 75 秒 9:16 short
+  fonts/              chunked WOFF2＋ fonts.css ＋ OFL licences
+  rainy-street-film-ja-zh.vtt
+blog/                  GENERATED：index、4 篇文章、feed.xml
+works/                 GENERATED：index、影像集
+PRODUCT.md / DESIGN.md Impeccable product truth & visual system
+.impeccable/           surface brief、design sidecar、review captures
 ```
+
+## 字體
+
+`assets/fonts/fonts.css` 由 `scripts/build-fonts.py` 生成。因為文章變多，單一 Google Fonts `text=` 查詢會太長，所以 builder 會把字集分 chunk，逐個下載 fine-grained subset，再寫 `unicode-range` @font-face；browser 只會載入每頁真正用到的 chunk。
+
+改完大量新文案後（特別係新中文字）：
+
+```bash
+pip install fonttools brotli
+python3 scripts/build-fonts.py
+npm run build:content
+```
+
+如只是加新文章而用字已存在，通常不用重跑；若不確定，跑一次最安全。Fonts 是 OFL，licence 在 `assets/fonts/licenses/`。
 
 ## 部署
 
-目前發佈在 GitHub Pages：
+GitHub Pages 由 `main` branch root serve（`.nojekyll` 已加）。冇 build command；generated HTML 已 commit，所以 push 即 deploy。要由零 build 則：`npm ci && npm run build:content`。
 
-- repo：`eric3862010-ai/tangtang`
-- branch：`main`，root directory
-- `.nojekyll` 已加入
+Vercel 未登入，但 repo 可以直接 import（Framework preset: Other）作靜態 deploy；唔需要環境變數或改 code。
 
-沒有 build command、output directory 或環境變數。之後把 repo 匯入 Vercel（Framework preset: Other）即可直接靜態發佈，不需要改 code。
-
-### 更新時要留意
-
-- 影片是 `preload="metadata"`；完整版 28 MB、短版 12 MB，沒有自動播放。
-- 2026-12-21 的 YouTube 政策：未經用戶明確批准，任何影片都不可公開、排程或改變 private 狀態。網站上的嵌入影片是本機 web 轉檔，不代表批准在 YouTube 發佈；如要發佈 YouTube 版本，必須另取批准。
-- 新文字如果超出字體子集，會回退到系統中文字體。要維持一致，請重新跑 `scripts/build-fonts.py`（需要 Python 的 `fonttools` 和 `brotli`）。
-- 所有新增圖片請跟 `CREDITS.md` 的 provenance 表，不要加入來源不明的圖片或生成圖。
-- `prefers-reduced-motion` 會停用所有進場、歌詞和印章動畫；所有內容在沒有 JavaScript 時仍可讀，影片有原生 controls。
+生成新頁前記得：**唔好** commit 任何 private YouTube upload ID、token、未打格母帶或草稿教學。
 
 ## 驗證
 
-- 1440 × 900 與 390 × 844 的完整頁面、首屏與各 section 已截圖檢查。
-- 320 / 360 / 390 / 430 / 768 / 1024 / 1280 / 1440 / 1920 px：`scrollWidth === innerWidth`，無橫向溢出。
-- 選單開關／Escape／focus return、影片播放／版本切換／章節 seek、對比滑桿、六句歌詞切換／複製、分享 fallback、字幕 transcript 均已實測。
-- axe-core（WCAG 2.0/2.1/2.2 AA + best practice）：0 violations；只有背景圖上的手動 contrast 項目列為 incomplete，已人工核對。
-- Impeccable detector：0 個 marquee、0 個彩色 glow。7 個 `cramped-padding` 為 section wrapper heuristic（可見文字置於有內距的 `.wrap`／`.hero__copy`／`.site-header__inner`），另有刻意選用的暖紙色 `cream-palette` 警告。DESIGN.md 出現後另加 80 條 fluid font-size 及 1 條 `currentColor` 邊框的 design-system advisory；它們屬衍生響應式尺寸／工具誤報，並非 contrast、overflow 或 JS error。
+- 首頁 1440×900 / 390×844；blog、文章、作品、影像集亦有 desktop + mobile 截圖。
+- 320 / 360 / 390 / 430 / 768 / 1024 / 1280 / 1440 / 1920 px 無橫向 overflow（新頁最少檢 320 / 360 / 390 / 768 / 1024 / 1440）。
+- 2026-12-21 新頁實測：home → `?watch=short#film` 正確切到 9:16、Blog filter/search/empty state、文章 code copy / copy link / TOC jump、works filter、mobile 選單、no-JS fallback（4 篇 cards 仍顯示，filter/search/menu toggle 隱藏）。
+- axe-core 8 個 URL × desktop/mobile 共 16 次：0 violations。
+- HTML Validate（all 8 pages, 非結構 style conventions off）：0 errors；所有 local links / asset anchors / feed / sitemap XML 檢查通過。
+- Impeccable detector：新頁加咗較多 fluid sizes 同 class；請直接睇 `.impeccable/review/detector.json` raw output。詳細驗證記錄在 `.impeccable/review/verification.md`。
 
 完整素材來源見 [CREDITS.md](CREDITS.md)。

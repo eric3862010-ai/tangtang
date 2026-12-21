@@ -1,57 +1,4 @@
-/* --------------------------------------------------------------------------
-   糖糖 Tang Tang — personal home
-   Self-hosted fonts are subset in scripts/build-fonts.py
-   -------------------------------------------------------------------------- */
-
-@font-face {
-  font-family: "Chiron GoRound TC";
-  src: url("assets/fonts/chiron-goround-900.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 900;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Shippori Mincho";
-  src: url("assets/fonts/shippori-mincho-700.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Barlow Condensed";
-  src: url("assets/fonts/barlow-condensed-600.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Barlow Condensed";
-  src: url("assets/fonts/barlow-condensed-700.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Noto Sans TC";
-  src: url("assets/fonts/noto-sans-tc-400.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Noto Sans TC";
-  src: url("assets/fonts/noto-sans-tc-500.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Noto Sans TC";
-  src: url("assets/fonts/noto-sans-tc-700.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-}
+/* Font faces are generated in assets/fonts/fonts.css by scripts/build-fonts.py. */
 
 :root {
   --ink: #0b1825;
@@ -62,6 +9,8 @@
   --pink-soft: #ffc6d5;
   --berry: #982d50;
   --aqua: #a6e8e0;
+  --aqua-wash: #d9eee8;
+  --aqua-ink: #223d3b;
   --muted-dark: #42505c;
   --muted-light: #c6d2d8;
   --line-dark: rgba(11, 24, 37, 0.17);

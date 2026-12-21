@@ -27,3 +27,7 @@ FIRST VIEWPORT: Desktop 1440×900: a cream sticky masthead; below it an ink fiel
 FORM: Code-led editorial film programme. Position 1 on the ordered list: “Night-screening programme / record sleeve”. seed: none (unavailable).
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance.
+
+## 2026-12-21 extension
+
+The home remains the film-first poster, now with the global navigation 作品 · Blog 教室 · 關於糖糖 · 音樂影像 · YouTube · 看 MV and an Aqua Wash `#classroom` band between the lyric spread and Side B. The band is generated from the latest three Markdown lessons; its two buttons lead to `/blog/` and `/works/`. Separate briefs: `classroom.md` for the blog/tutorial surface and `works.md` for the works catalogue and photo essay.

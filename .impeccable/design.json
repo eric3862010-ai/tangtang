@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T16:30:00+08:00",
+  "generatedAt": "2026-12-21T17:10:00+08:00",
   "title": "Design System: 糖糖 TONG TONG — Personal Home",
   "extensions": {
     "colorMeta": {
@@ -175,6 +175,38 @@
         "displayName": "Rule on Ink",
         "canonical": "rgba(244, 238, 228, 0.21)",
         "roleDescription": "Chapter, facts and transcript rules."
+      },
+      "aqua-wash": {
+        "role": "secondary",
+        "displayName": "Aqua Wash",
+        "canonical": "#d9eee8",
+        "roleDescription": "The full classroom field: homepage 糖糖教室 band, blog and lesson heroes, callout boxes and work badges.",
+        "tonalRamp": [
+          "#152823",
+          "#265648",
+          "#3a816d",
+          "#4dac91",
+          "#76c2ac",
+          "#a1d5c6",
+          "#cde8e1",
+          "#f8fbfb"
+        ]
+      },
+      "aqua-ink": {
+        "role": "secondary",
+        "displayName": "Aqua Ink",
+        "canonical": "#223d3b",
+        "roleDescription": "Dark teal text for lede paragraphs on Aqua Wash fields; keeps body contrast above 7:1.",
+        "tonalRamp": [
+          "#182625",
+          "#2c504d",
+          "#437874",
+          "#59a09b",
+          "#80b8b4",
+          "#a8cfcc",
+          "#d0e5e3",
+          "#f9fbfb"
+        ]
       }
     },
     "typographyMeta": {
@@ -205,6 +237,22 @@
       "caption": {
         "displayName": "Caption",
         "purpose": "Photo captions and small factual metadata."
+      },
+      "classroom-title": {
+        "displayName": "Classroom Title",
+        "purpose": "糖糖教室 hero, one per classroom index page."
+      },
+      "article-title": {
+        "displayName": "Lesson Title",
+        "purpose": "Article H1; keeps bracketed work titles unbroken."
+      },
+      "article-prose": {
+        "displayName": "Article Prose",
+        "purpose": "Long-form lesson column, 760px max."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Monospace for inline code, code blocks and language labels (13.25px/1.7)."
       }
     },
     "shadows": [
@@ -409,17 +457,55 @@
       "description": "Chiron 糖糖, condensed TONG TONG and one raised berry dot.",
       "html": "<a class=\"ds-brand\" href=\"#top\" aria-label=\"糖糖 TONG TONG\"><span class=\"ds-brand__name\">糖糖</span><span class=\"ds-brand__latin\">TONG TONG</span><span class=\"ds-brand__dot\" aria-hidden=\"true\"></span></a>",
       "css": ".ds-brand{display:inline-flex;align-items:baseline;gap:9px;color:#0b1825;text-decoration:none}.ds-brand__name{font:900 30px/1 \"Chiron GoRound TC\",\"PingFang TC\",sans-serif;letter-spacing:-.04em}.ds-brand__latin{font:700 14px/1 \"Barlow Condensed\",\"Arial Narrow\",sans-serif;letter-spacing:.15em}.ds-brand__dot{width:7px;height:7px;border-radius:50%;background:#982d50;transform:translateY(-10px)}.ds-brand:focus-visible{outline:3px solid #982d50;outline-offset:5px}"
+    },
+    {
+      "name": "Classroom Lesson Row",
+      "kind": "custom",
+      "description": "Latest-lessons row on the Aqua Wash home band: berry 01–03, meta line, Chiron title, outlined arrow circle.",
+      "html": "<a class=\"ds-lesson\" href=\"/blog/\"><span class=\"ds-lesson__num\">01</span><span class=\"ds-lesson__copy\"><span class=\"ds-lesson__meta\">AI MV · 2026.12.21 · 約 4 分鐘</span><strong>由一首歌到 52 個鏡頭：《雨の街で》MV 是怎樣做出來的</strong></span><span class=\"ds-lesson__go\" aria-hidden=\"true\">→</span></a>",
+      "css": ".ds-lesson{display:grid;grid-template-columns:54px 1fr 40px;gap:18px;align-items:center;padding:20px 4px;border-bottom:1px solid rgba(11,24,37,.17);color:#0b1825;text-decoration:none;font-family:\"Noto Sans TC\",\"PingFang TC\",sans-serif}.ds-lesson::before{content:\"\";display:none}.ds-lesson__num{font:600 34px/1 \"Barlow Condensed\",\"Arial Narrow\",sans-serif;color:#982d50}.ds-lesson__copy{display:flex;flex-direction:column;gap:4px}.ds-lesson__meta{font-size:11.5px;color:#42505c}.ds-lesson strong{font:900 1.4rem/1.28 \"Chiron GoRound TC\",\"PingFang TC\",sans-serif;letter-spacing:-.025em}.ds-lesson__go{display:grid;place-items:center;width:36px;height:36px;border:1px solid #0b1825;border-radius:50%;transition:background .2s,color .2s}.ds-lesson:hover{background:rgba(244,238,228,.65)}.ds-lesson:hover .ds-lesson__go{background:#0b1825;color:#f4eee4}.ds-lesson:focus-visible{outline:3px solid #0b1825;outline-offset:4px}"
+    },
+    {
+      "name": "Blog Post Card",
+      "kind": "card",
+      "description": "Index entry: 16:9 photograph left, category tag, date/reading meta, Chiron title, muted summary, underline arrow.",
+      "html": "<article class=\"ds-post\"><div class=\"ds-post__img\" aria-hidden=\"true\">16:9 photograph</div><div><span class=\"ds-post__tag\">AI MV</span><p class=\"ds-post__meta\">2026.12.21 · 約 4 分鐘</p><h2><a href=\"/blog/\">由一首歌到 52 個鏡頭</a></h2><p>文章摘要放在這裡，兩行內。</p><a class=\"ds-post__more\" href=\"/blog/\">讀這篇 →</a></div></article>",
+      "css": ".ds-post{display:grid;grid-template-columns:minmax(0,.79fr) minmax(0,1.21fr);gap:28px;align-items:start;padding:28px 0;border-top:1px solid rgba(11,24,37,.17);font-family:\"Noto Sans TC\",\"PingFang TC\",sans-serif;color:#0b1825}.ds-post__img{aspect-ratio:16/9;background:#132a3b;border:1px solid rgba(11,24,37,.17);box-shadow:0 16px 30px rgba(11,24,37,.14)}.ds-post__tag{display:inline-block;padding:4px 9px;border-radius:999px;background:#0b1825;color:#f4eee4;font-size:11.5px}.ds-post__meta{font-size:12px;color:#42505c;margin:8px 0 10px}.ds-post h2{margin:0 0 10px;font:900 clamp(1.48rem,2.5vw,2.12rem)/1.23 \"Chiron GoRound TC\",\"PingFang TC\",sans-serif;letter-spacing:-.025em}.ds-post h2 a{color:inherit;text-decoration:none}.ds-post h2 a:hover{color:#982d50;text-decoration:underline}.ds-post p{color:#42505c;font-size:14.5px;line-height:1.85}.ds-post__more{font-size:12.5px;color:#982d50;text-decoration:none}"
+    },
+    {
+      "name": "Lesson Code Block",
+      "kind": "custom",
+      "description": "Ink code block with a 37px top bar, language label, aqua focus rule and copy button; pre is focusable for keyboard scroll.",
+      "html": "<div class=\"ds-code\"><div class=\"ds-code__bar\"><span>bash</span><button type=\"button\">複製</button></div><pre tabindex=\"0\"><code>ffmpeg -i source.mp4 -crf 27 website.mp4</code></pre></div>",
+      "css": ".ds-code{margin:1.6em 0;border:1px solid #0b1825;background:#0b1825;color:#f4eee4;box-shadow:0 18px 38px rgba(11,24,37,.16);overflow:hidden}.ds-code__bar{display:flex;justify-content:space-between;align-items:center;min-height:37px;padding:0 14px;background:#132a3b;border-bottom:1px solid rgba(244,238,228,.14);color:#a6e8e0;font:11px ui-monospace,Menlo,monospace;text-transform:uppercase}.ds-code__bar button{border:0;background:transparent;color:#f4eee4;font:11.5px \"Noto Sans TC\",sans-serif}.ds-code pre{margin:0;padding:16px 18px 18px;overflow-x:auto;font:13.25px/1.7 ui-monospace,Menlo,monospace;tab-size:2}.ds-code pre:focus-visible{outline:3px solid #a6e8e0;outline-offset:-4px}"
+    },
+    {
+      "name": "Work Card",
+      "kind": "card",
+      "description": "Original-work shelf card: 4:3 photograph, 01 / type metadata, Chiron H3, berry subtitle, summary, badge and underlined action.",
+      "html": "<article class=\"ds-work\"><div class=\"ds-work__img\" aria-hidden=\"true\">4:3 photograph</div><p class=\"ds-work__meta\">02 / 音樂影像 / 2026 / 1:15</p><h3><a href=\"/works/\">75 秒・雨夜精華</a></h3><p class=\"ds-work__sub\">《雨の街で》直式版本</p><p>把同一場雨壓縮成 75 秒的 9:16 版本。</p><div class=\"ds-work__foot\"><span>9:16</span><a href=\"/works/\">看直式精華 →</a></div></article>",
+      "css": ".ds-work{display:flex;flex-direction:column;min-width:0;padding-top:12px;border-top:1px solid rgba(11,24,37,.17);font-family:\"Noto Sans TC\",\"PingFang TC\",sans-serif;color:#0b1825}.ds-work__img{aspect-ratio:4/3;border:1px solid rgba(11,24,37,.17);background:#132a3b}.ds-work__meta{margin:14px 0 0;color:#42505c;font-size:11.5px}.ds-work h3{margin:9px 0 5px;font:900 clamp(1.42rem,2.2vw,1.96rem)/1.22 \"Chiron GoRound TC\",\"PingFang TC\",sans-serif;letter-spacing:-.025em}.ds-work h3 a{color:inherit;text-decoration:none}.ds-work h3 a:hover{color:#982d50;text-decoration:underline}.ds-work__sub{margin:0 0 10px;color:#982d50;font-size:12px}.ds-work p{font-size:14px;line-height:1.82;color:#42505c}.ds-work__foot{display:flex;justify-content:space-between;gap:12px;margin-top:auto;padding-top:8px;font-size:12.5px}.ds-work__foot span{padding:4px 9px;border:1px solid #0b1825;border-radius:999px;background:#d9eee8}.ds-work__foot a{color:#0b1825;border-bottom:1px solid;text-decoration:none}"
+    },
+    {
+      "name": "Photo Essay Plate",
+      "kind": "custom",
+      "description": "Square-edged plate in a two-column contact sheet; first and last span both columns with a 2.15:1 crop; berry number + caption below.",
+      "html": "<figure class=\"ds-photo\"><div class=\"ds-photo__img\" aria-hidden=\"true\">16:9 photograph</div><figcaption><span>01</span>她在透明傘下等；雨把街燈拉得很長。</figcaption></figure>",
+      "css": ".ds-photo{margin:0;font-family:\"Noto Sans TC\",\"PingFang TC\",sans-serif;color:#42505c}.ds-photo__img{aspect-ratio:2.15/1;border:1px solid rgba(11,24,37,.17);background:#0b1825;box-shadow:0 18px 38px rgba(11,24,37,.14)}.ds-photo figcaption{display:flex;align-items:baseline;gap:10px;margin-top:9px;font-size:12.5px;line-height:1.65}.ds-photo figcaption span{color:#982d50;font:700 15px/1.2 \"Barlow Condensed\",\"Arial Narrow\",sans-serif;letter-spacing:.06em}"
     }
   ],
   "narrative": {
     "northStar": "The Midnight Film Programme",
-    "overview": "This is a personal home for a virtual singer who exists between two weather conditions: a neon-lit rain night and a warm-gold memory. The interface behaves like a late-night film programme folded into a record sleeve — a poster first, then a programme of listening, reading and looking. Photographs carry the atmosphere; type carries the point of view. The reader should feel they have walked past a glowing cinema window, not opened a template.\n\nThe system moves between full-bleed ink photo plates and generous warm-paper reading spreads. Sugar pink is the emotional punctuation: the wavy underline beneath 雨裡, the play button, whole fields for the compare and share rituals. Cool rain-aqua is reserved for timestamps, credits and the quiet \"now showing\" thread. Corners, rules and captions borrow from printed programme ephemera; the video and comparison slider are the two places where the page becomes properly tactile. Nothing glassy, no luminous gradient headline, no rounded card grid.",
+    "overview": "This is a personal home for a virtual singer who exists between two weather conditions: a neon-lit rain night and a warm-gold memory. The interface behaves like a late-night film programme folded into a record sleeve — a poster first, then a programme of listening, reading and looking. Photographs carry the atmosphere; type carries the point of view. From 2026-12-21 the programme extends into a free working notebook: 糖糖教室, a Markdown-driven blog of making-of lessons, and an original-works library. The reader should feel they have walked past a glowing cinema window, not opened a template.\n\nThe system moves between full-bleed ink photo plates and generous warm-paper reading spreads. Sugar pink is the emotional punctuation: the wavy underline beneath 雨裡, the play button, whole fields for the compare and share rituals. Cool rain-aqua is reserved for timestamps, credits and the quiet \"now showing\" thread. Corners, rules and captions borrow from printed programme ephemera; the video and comparison slider are the two places where the page becomes properly tactile. The classroom adds one pale aqua-wash field: the same family doing the teaching job. Nothing glassy, no luminous gradient headline, no rounded card grid.",
     "keyCharacteristics": [
       "Ink and warm paper as weather cuts, not a light/dark theme switch.",
       "Rounded Chiron display against upright Shippori Mincho for quoted Japanese.",
       "Asymmetric film spreads with square photographic edges, cream borders and rotated paper captions.",
       "Motion lives in the stamp, equalizer, reveal and lyric swap; the reading surface stays calm.",
-      "Every action is a real manipulation: play, seek, drag, pick, copy, share."
+      "Every action is a real manipulation: play, seek, drag, pick, copy, share.",
+      "An aqua-wash classroom band and index where the latest lessons read as large typographic rows.",
+      "A 760px lesson column with focusable code blocks, callouts, tables and a sticky contents rail.",
+      "An original-works catalogue of square plates, berry badges and a photo-essay contact sheet."
     ],
     "rules": [
       {
@@ -456,6 +542,16 @@
         "name": "The Round-the-Action Rule",
         "body": "Pills and circles belong to actions, seals and play discs. Do not round editorial photographs, chapters, facts or the ticket.",
         "section": "shapes"
+      },
+      {
+        "name": "The Aqua Classroom Rule",
+        "body": "Use Aqua Wash only for teaching contexts: the homepage classroom band, blog/lesson/photo heroes, callout boxes and badges. It is the classroom, not a second generic background.",
+        "section": "colors"
+      },
+      {
+        "name": "The True-Pixel Rule",
+        "body": "Sensitive works only ship as real pixelated derivatives. Do not rely on a player overlay; do not publish the uncensored master or a private YouTube upload.",
+        "section": "media"
       }
     ],
     "dos": [
@@ -464,7 +560,11 @@
       "Do give every pressable object a visible hover and focus state; keep the 3px outline and offset intact.",
       "Do keep the page readable with JavaScript off: all lyrics and captions are in HTML and the video falls back to native controls.",
       "Do label character-setting facts (e.g. 設定年齡 22) and quote source copy rather than inventing social proof.",
-      "Do honour prefers-reduced-motion: no equalizer, stamp spin, lyric fade or scroll transition."
+      "Do honour prefers-reduced-motion: no equalizer, stamp spin, lyric fade or scroll transition.",
+      "Do use Aqua Wash only for teaching contexts (classroom band, blog hero, lesson callouts, badges).",
+      "Do edit posts in content/blog/*.md and works in content/works.json, then run npm run build:content; generated HTML, feed and sitemap stay in sync.",
+      "Do put lesson commands in ink code blocks with copy actions and make every still carry meaningful alt text.",
+      "Do mark a work censored: true only after its cover and video are real pixelated derivatives."
     ],
     "donts": [
       "Don't add a new accent hue or turn sugar pink into a glowing shadow; the palette is ink, paper, sugar, aqua and berry only.",
@@ -472,7 +572,10 @@
       "Don't use gradient-filled text, glass panels, neon glow edges, hard offset block shadows or emoji as interface icons.",
       "Don't autoplay the film, auto-run the ticker, or hide essential copy until an entrance animation completes.",
       "Don't make the reference site's exact blue/lime palette, its copy, or its offers the visual system; it is a craft bar, not the brand.",
-      "Don't use Mincho for long Chinese paragraphs or italic display type."
+      "Don't use Mincho for long Chinese paragraphs or italic display type.",
+      "Don't publish uncensored sensitive works, link private YouTube uploads, or hide an uncensored master behind a player overlay.",
+      "Don't add rounded card shadows to blog/works lists; keep hairline rules, square plates and the film-programme hierarchy.",
+      "Don't hand-edit generated blog/, works/, feed.xml or sitemap.xml; change content/ and rebuild."
     ]
   }
 }

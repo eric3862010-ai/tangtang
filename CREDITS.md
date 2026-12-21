@@ -33,6 +33,8 @@ All derived images are resized/cropped with Pillow and encoded as WebP with `met
 | `og-image.jpg` | `mv/out/cover.jpg` | Centre crop to 1200 × 630, JPEG quality 88. |
 | `bball-court-760.webp`, `bball-court-1280.webp` | frame at 00:00:29.0 of `muse_bball/final_30s.mp4` | 760 / 1280 px wide, quality 82. |
 | `bball-smile-560.webp`, `bball-smile-960.webp` | frame at 00:00:04.9 of `muse_bball/final_30s.mp4` | 560 / 960 px wide, quality 82. |
+| `memory-twirl-800.webp`, `memory-twirl-1600.webp` | `mv/stills/shot15.png` | 800 / 1600 px wide, quality 82; used in the rain-night photo essay. |
+| `post-mosaic-demo-1600.webp` | `mv/stills/shot20.png` run through `scripts/mosaic.py image` on two background signs (`300:20:260:170`, `1630:20:180:150`, block 24), then 1600×900 WebP | **Technique demonstration only** for the pixelation lesson: the cover shows working mosaic on background signage, not a claim that any character content is sensitive. |
 | `assets/favicon.svg` | authored for this site | Drop + glint; ink ground, sugar-pink drop. |
 
 ## Shipped video & captions
@@ -53,16 +55,18 @@ Self-hosted, text-subset WOFF2 files in `assets/fonts/`. Licences are included i
 | Barlow Condensed | 600, 700 | <https://fonts.google.com/specimen/Barlow+Condensed> | SIL OFL 1.1 |
 | Noto Sans TC | 400, 500, 700 | <https://fonts.google.com/specimen/Noto+Sans+TC> | SIL OFL 1.1 |
 
-`scripts/build-fonts.py` reads the shipped page copy, requests the exact character subset from Google Fonts and writes WOFF2 with fontTools. Fonts are the only third-party visual assets; they are served from this repo.
+`scripts/build-fonts.py` reads the shipped HTML and runtime JS, splits the new larger character set into chunks (Google Fonts' `text=` URL limit), downloads a small subset per chunk, writes WOFF2 with fontTools and generates `assets/fonts/fonts.css` with `unicode-range` rules. Fonts are the only third-party visual assets; they are served from this repo.
 
 ## Code & copy
 
-- Site structure, styles and interaction code were written for this project.
+- Site structure, styles and interaction code were written for this project. The runtime scripts (`app.js`, `content.js`) are dependency-free; the build-time content generator uses the public npm packages `marked` (Markdown) and `yaml` (front matter).
 - Editorial copy is based only on the sources above. The stated age (22) is the character setting and appears next to 「設定年齡」 in the profile. Claims of awards, clients, social accounts, ticket sales, pricing or release status were intentionally not invented.
-- JavaScript is dependency-free and has no analytics, cookies or network calls.
+- Four initial lessons in `content/blog/` were written from `mv/README.md`, `mv/SHOTLIST.md`, `song/full/FULL_jp.srt`, the actual web encodes and the existing `capture/redact.py` pixelation method. The long-form tutorial information architecture was referenced from <https://www.freedidi.com/22567.html>; no text, images, layout or code were copied from it.
+- Runtime JavaScript has no analytics, cookies or network calls. `scripts/mosaic.py` uses ffmpeg/ffprobe (subprocess) for video and Pillow for stills.
 
 ## Notes for future edits
 
-- If a new font glyph is added to the visible copy, re-run `scripts/build-fonts.py` so the exact subset includes it.
+- If a new font glyph is added to the visible copy, re-run `scripts/build-fonts.py` so the chunked subsets and `fonts.css` include it, then `npm run build:content`.
 - If a photograph or video is replaced, update this file in the same change with its source, transformation and rights status.
 - Character/world canon lives in `../mv/SHOTLIST.md`, `../mv/README.md`, `../song/full/FULL_jp.srt` and `../muse_bball/SHOTLIST.md`; treat those as the source of truth over this marketing copy.
+- New content workflow and works schema: see `README.md` sections 「不斷更新 Blog 教學」 and 「更新原創作品」.

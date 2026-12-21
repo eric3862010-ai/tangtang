@@ -1,0 +1,80 @@
+---
+title: "401 MB 的 MV，怎樣變成 28 MB 的網站影片？"
+slug: "mv-to-web-720p"
+date: "2026-12-21"
+order: 3
+category: "網站製作"
+tags: ["FFmpeg", "Web", "影片壓縮", "字幕"]
+cover: "assets/images/film-poster-1600.webp"
+coverAlt: "《雨の街で》雨夜劇照，糖糖望向畫外。"
+summary: "把 1080p 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。"
+---
+
+> 原始 1080p 母帶是 401 MB。網站用的 720p 版是約 28 MB，3:53.75 一秒都沒有少；9:16 的 75 秒精華則是約 12 MB。以下是這次實際用過、也實測過的做法。
+
+## 1. 為什麼不直接播 401 MB？
+
+手機用戶不需要為了一個 4 分鐘的 MV 下載 400 MB。網頁版只需要令 390px 闊的手機和 1440px 的電腦看起來清楚；H.264 720p 配 CRF 27 已經足夠。保留原本的 24fps，不重新插幀。
+
+| 版本 | 解像度 | 大小 | 長度 |
+|---|---|---:|---:|
+| 1080p 原始母帶（保留作存檔） | 1920×1080 | 約 401 MB | 3:53.75 |
+| 網站 720p 版 | 1280×720 | 約 28 MB | 3:53.75 |
+| 9:16 精華 | 720×1280 | 約 12 MB | 1:14.67 |
+
+## 2. 一條 FFmpeg 命令搞定
+
+```bash
+ffmpeg -i source_1080p.mp4 \
+  -map 0:v:0 -map 0:a:0 \
+  -vf "scale=1280:720:flags=lanczos" \
+  -c:v libx264 -preset medium -crf 27 \
+  -pix_fmt yuv420p -profile:v high -level 4.0 \
+  -c:a aac -b:a 160k -ac 2 \
+  -movflags +faststart \
+  website_720p.mp4
+```
+
+- `scale=1280:720:flags=lanczos`：用 Lanczos 由 1080p 縮到 720p。
+- `-crf 27`：不看固定 bitrate，按畫面需要分配流量。畫面簡單的雨夜街景會比想像中更省。
+- `-movflags +faststart`：把 `moov` atom 放到檔頭，瀏覽器可以邊下載邊開始播。
+- 9:16 版只需把 scale 改成 `720:1280`，音訊用 `-b:a 128k`。
+
+## 3. 保留字幕的兩種方法
+
+原始母帶本身有燒入畫面的日文原文＋繁中翻譯，網站版直接沿用，不用重新對時間。我們另外把 SRT 轉了一份 WebVTT，作為**完整版的可選字幕軌**。兩者不衝突：燒入字幕永遠在，字幕軌可以經播放器 CC 開關。9:16 精華只用燒入字幕。
+
+## 4. 開啟 Range，章節跳轉才會 work
+
+在 GitHub Pages，影片支援 HTTP Range（回 `206 Partial Content`），所以可以跳去 00:57 這一幕。本機預覽時，如果用沒有 Range 的伺服器，seek 可能會失敗。專案已附：
+
+```bash
+node scripts/serve.cjs
+```
+
+它會回 `Accept-Ranges: bytes`。
+
+## 5. 不要在載入時就 download 兩條片
+
+`<video preload="metadata">`、自訂 poster、用戶按 play 才開始載入正片；75 秒版只在按下「75 秒精華」時才更換 source。這樣首頁未睇片之前，不會先下載 40 MB。
+
+另外：
+
+- 不要自動播放
+- 不要在首屏放兩條大影片
+- 讓原生 controls 負責音量、全螢幕、字幕
+- 影片未播之前用一張 1280px 闊的 still 做 poster
+
+## 6. 圖片也順手瘦身
+
+網站圖片全部轉成 WebP，並提供 1x 與 2x 的 `srcset`；hero 圖 1800px 闊的版本只約 89 KB。如果 hero 圖用了 `<link rel="preload">`，記得 `imagesrcset` 和 `imagesizes` 要跟 `<picture>` 一致，否則會 preload 錯檔案。
+
+## 結果
+
+- 完整版 MV：約 28 MB，3:53.75
+- 75 秒 9:16：約 12 MB
+- 章節 seek 在線上實測可跳到 00:57 並繼續播放
+
+如果你都想在自己的網站放長片，這套做法可以照抄；先用一條小片試，在手機流動網絡和 Wi-Fi 各試一次，再換上正式母帶。
+
+看實際成品：[回網站看《雨の街で》](../../#film)。

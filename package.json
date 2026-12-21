@@ -1,0 +1,17 @@
+{
+  "name": "tangtang-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "糖糖 TONG TONG 個人網站 — static site + Markdown classroom builder",
+  "scripts": {
+    "serve": "node scripts/serve.cjs",
+    "build:content": "node scripts/build-content.mjs",
+    "check:content": "node scripts/build-content.mjs --check",
+    "new:post": "node scripts/new-post.mjs"
+  },
+  "dependencies": {
+    "marked": "18.4.2",
+    "yaml": "2.9.1"
+  }
+}

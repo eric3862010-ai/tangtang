@@ -1,0 +1,53 @@
+{
+  "slug": "rain-night-vol-01",
+  "title": "雨夜，一個人。",
+  "label": "原創作品 / 影像集",
+  "pageLabel": "《雨の街で》影像集 Vol.01",
+  "description": "六張來自《雨の街で》的定格：同一場雨、同一個她，冷暖兩種溫度。",
+  "intro": "六張定格，全部來自《雨の街で》音樂影像。沒有另外拍攝，只有同一場雨裡，不同溫度的糖糖。",
+  "photos": [
+    {
+      "src": "assets/images/about-umbrella-1400.webp",
+      "alt": "透明雨傘下，糖糖側臉望向雨夜街頭。",
+      "caption": "她在透明傘下等；雨把街燈拉得很長。",
+      "width": 1400,
+      "height": 788
+    },
+    {
+      "src": "assets/images/hero-rain-1800.webp",
+      "alt": "糖糖在雨夜霓虹街頭的正面近鏡。",
+      "caption": "正面望住鏡頭，像忽然被叫住。",
+      "width": 1800,
+      "height": 1012
+    },
+    {
+      "src": "assets/images/world-rain-1600.webp",
+      "alt": "雨夜街頭，糖糖側臉望向遠方，臉上帶著雨水。",
+      "caption": "雨水滑過臉頰；她望住畫外。",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "assets/images/lyric-eyes-1200.webp",
+      "alt": "雨夜裡，糖糖閉上眼睛的近鏡。",
+      "caption": "閉上眼，讓雨聲成為旋律。",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "src": "assets/images/world-memory-1600.webp",
+      "alt": "暖金回憶裡，糖糖回頭笑著的近鏡。",
+      "caption": "同一場雨，另一種溫度；回憶是暖金色。",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "assets/images/memory-twirl-1600.webp",
+      "alt": "暖金回憶裡，糖糖張開雙手回頭笑著。",
+      "caption": "她回頭笑，像雨從沒有下過。",
+      "width": 1600,
+      "height": 900
+    }
+  ],
+  "after": "想知這六張定格怎樣變成 52 個鏡頭？可以讀[《雨の街で》MV 製作流程](../../blog/rainy-street-mv-breakdown/)。"
+}

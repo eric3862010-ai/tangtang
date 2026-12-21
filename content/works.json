@@ -1,0 +1,66 @@
+{
+  "items": [
+    {
+      "id": "rainy-street-film",
+      "type": "music",
+      "typeLabel": "音樂影像",
+      "title": "雨の街で",
+      "subtitle": "糖糖 · 音樂影像",
+      "year": "2026",
+      "duration": "3:53",
+      "cover": "assets/images/film-poster-1600.webp",
+      "coverAlt": "《雨の街で》劇照：糖糖在雨夜街頭望向畫外。",
+      "description": "霓虹街頭、透明傘、一個還在回憶裡的人。由 52 個鏡頭組成的雨夜電影，日文原文與繁體中文字幕。",
+      "href": "../#film",
+      "action": "看完整版",
+      "badge": "網站放映中",
+      "featured": true
+    },
+    {
+      "id": "rainy-street-short",
+      "type": "music",
+      "typeLabel": "音樂影像",
+      "title": "75 秒・雨夜精華",
+      "subtitle": "《雨の街で》直式版本",
+      "year": "2026",
+      "duration": "1:15",
+      "cover": "assets/images/short-poster-720.webp",
+      "coverAlt": "《雨の街で》75 秒直式精華的雨夜畫面。",
+      "description": "把同一場雨壓縮成 75 秒的 9:16 版本，適合在手機直向觀看。",
+      "href": "../?watch=short#film",
+      "action": "看直式精華",
+      "badge": "9:16",
+      "coverClass": "work-cover--tall"
+    },
+    {
+      "id": "rain-night-vol-01",
+      "type": "photos",
+      "typeLabel": "影像集",
+      "title": "雨夜，一個人。",
+      "subtitle": "《雨の街で》影像集 Vol.01",
+      "year": "2026",
+      "duration": "6 張",
+      "cover": "assets/images/lyric-eyes-1200.webp",
+      "coverAlt": "雨夜裡，糖糖閉上眼睛的近鏡。",
+      "description": "六張來自同一支音樂影像的定格：傘下、街口、閉眼、回頭。同一場雨，兩種溫度。",
+      "href": "rain-night-vol-01/",
+      "action": "走入影像集",
+      "badge": "6 張定格"
+    },
+    {
+      "id": "streetball-7",
+      "type": "street",
+      "typeLabel": "街場短片",
+      "title": "街場・7 號",
+      "subtitle": "糖糖 × Jun · 製作中預告",
+      "year": "2026",
+      "duration": "短片系列",
+      "cover": "assets/images/bball-court-1280.webp",
+      "coverAlt": "黃昏的街場上，糖糖與 Jun 對望，籃球在半空。",
+      "description": "換上 7 號球衣，糖糖在日落街場遇上 Jun。輸了要請食飯的賭約，和一句很地道的廣東話。",
+      "href": "../#side-b",
+      "action": "看角色預告",
+      "badge": "製作中"
+    }
+  ]
+}
