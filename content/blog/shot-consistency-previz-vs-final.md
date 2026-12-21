@@ -161,7 +161,8 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
 
 角色一致同鏡頭一致，其實係同一份功課：**少啲變數，多啲檢查。** 有咗 previz，生成唔係盲盒；你可以逐格指出「唔係呢條街」、「唔係呢個方向」、「接唔到」。唔合格那段，就唔收貨。
 
-[上一篇：同一個糖糖，點樣唔換樣？角色一致性的 6 個實戰規則](../same-tangtang-character-consistency/)  
+[上一篇：同一個糖糖，點樣唔換樣？角色一致性的 6 個實戰規則](../same-tangtang-character-consistency/)
+
 [再看：《雨の街で》初稿：由一首歌到 52 個鏡頭，再到一鏡到底](../rainy-street-mv-breakdown/)
 
 > 比較片來源：`previz` 是該段生成時的實際 video reference；右邊是公開 1080p safe master。今次只做剪接及排版，冇新生成影片。所有 previz 檔案、4K 母片、job 紀錄、upscale metadata 均在本地專案；本頁只展示比較用嘅安全版。
