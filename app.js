@@ -147,7 +147,9 @@
           ? "播放《雨の街で》音樂影像"
           : currentMode === "vertical"
             ? "播放《雨の街で》9:16 完整版"
-            : "播放《雨の街で》75 秒精華";
+            : currentMode === "draft"
+              ? "播放《雨の街で》初稿版 MV"
+              : "播放《雨の街で》75 秒精華";
       cover.setAttribute("aria-label", `${visibleLabel} — ${action}`);
     };
 
@@ -166,6 +168,7 @@
       currentMode = mode;
       currentConfig = { ...button.dataset };
       player.classList.toggle("is-short", mode === "short" || mode === "vertical");
+      player.classList.toggle("is-draft", mode === "draft");
 
       modes.forEach((item) => {
         const active = item === button;
@@ -255,6 +258,7 @@
       const requestedWatch = new URLSearchParams(window.location.search).get("watch");
       if (requestedWatch === "short") applyMode("short");
       if (requestedWatch === "vertical") applyMode("vertical");
+      if (requestedWatch === "draft") applyMode("draft");
     }
   }
 

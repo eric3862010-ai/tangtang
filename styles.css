@@ -3148,3 +3148,35 @@ h3 {
     transition: none;
   }
 }
+
+/* Draft MV mode ---------------------------------------------------------- */
+
+.player__draft-note {
+  display: none;
+  margin: 16px 0 0;
+  color: var(--muted-light);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.player.is-draft .player__draft-note {
+  display: block;
+}
+
+.player.is-draft .film__details,
+.player.is-draft .transcript {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .player__modes {
+    flex-wrap: wrap;
+    width: 100%;
+    border-radius: 20px;
+  }
+
+  .mode-btn {
+    flex: 1 1 calc(50% - 4px);
+    justify-content: center;
+  }
+}
