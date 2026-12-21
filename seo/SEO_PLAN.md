@@ -2,7 +2,7 @@
 
 日期：2026-12-21  
 站點：<https://tangtangtongtong.ai/>  
-相關：[seo/README.md](README.md)
+相關：[seo/README.md](README.md) · [ROUND2.md](ROUND2.md)（2026-12-21 晚 1–6 完成紀錄）
 
 ## 1. Baseline（改動之前，live audit）
 
@@ -81,16 +81,15 @@
 | `/works/` | 糖糖 作品、雨の街で 完整版 | 糖糖 影像集 |
 | `/works/rain-night-vol-01/` | 糖糖 寫真、雨夜 影像集 | 糖糖 雨夜 |
 
-## 4. 下一步（要人手／之後做）
+## 4. 2026-12-21 晚 Round 2 之後
 
-1. **Google Search Console — 2026-12-21 已連接**：URL 前綴資源已用 `googleef422a5f73e48cfb.html` 驗證；`sitemap.xml` 提交成功（8 URLs discovered）；首頁已 request indexing。`/blog/` 提交時 GSC 彈「糟糕！發生錯誤」要遲啲再試；其餘 6 URL 等 sitemap 處理。詳見 [GSC.md](GSC.md)。
-2. **Search Console API — 暫時 blocked**：OAuth token（webmasters + siteverification）有，但 API 未喺 OAuth project `622988481608` enable，account 又冇該 GCP project 權限（403）。要開新 GCP project／新 OAuth client 才可自動拉 query / pages / CTR / position。之後可加 weekly report。
-3. **Bing Webmaster Tools**（可選）：IndexNow 已覆蓋；可加驗證看 Bing 的 query report。
-4. **每週自動 audit**：已設 DSH scheduled task `schedule-50bdadeb-ad6c-412c-863a-d43fad4d7d99`（每週一 09:00 HKT，2026-12-28 起，新 session）跑 `seo-audit.mjs --live --report --snapshot`。等有 GitHub workflow scope（gh token 現在只有 gist/read:org/repo）就加 `.github/workflows/seo.yml`（push + 每週 schedule）；手動即時檢查用 `npm run seo:postdeploy`。
-5. **Content / backlinks**：
-   - 在 YouTube 頻道 About 的 links 加 `https://tangtangtongtong.ai/`（需用戶批准，因為會公開改頻道）。
-   - IG bio 已經可能有 link；確認。
-   - Skool about 已有 link。
-6. **Search Console 有數據後**：用 queries 寫針對性文章（e.g.「AI MV 教學」、「AI 角色一致」）；內部連結已有 related posts，可再加 article → relevant works 的 CTA。
-7. **PageSpeed / CWV**：未跑（PSI anonymous quota 429）。要 PSI API key 或 local Lighthouse；audit 已 static-check img dims、HTML size。可之後加 CrUX/GSC CWV report。
-8. **Request indexing**: ✅ 2026-12-21 全部 8 個 URL 已成功要求建立索引（`/blog/` 第一次 transient error，之後重試成功）。
+**已做（詳見 [ROUND2.md](ROUND2.md)）**：AI MV 完整指南 hub；pixelate 497→1514 字、mv-to-web 724→1284 字＋FAQPage；`/about/`、作者 box、sameAs IG、發佈／最後更新日期；mobile Lighthouse **100/100/100/100**（LCP 1.7s）；Search Console API 啟用 + `seo-gsc.mjs`；Cloudflare Web Analytics；GitHub repo homepage 改為個人網站。
+
+### 仍待做
+
+1. **Request indexing**：`/about/` 已成功；`/blog/ai-mv-production-guide/` 遇到 GSC 單日 quota，明天再 request。`/blog/pixelate-sensitive-video/` 仍 Discovered - currently not indexed → 已擴充、20:51 重提交 sitemap，等 Google 重爬。
+2. **GSC 查詢數據**：query rows 仍 0（新站；要 1–7 日）。有數據後再寫針對性文章／改 title。
+3. **Bing Webmaster Tools**：未連接（Chrome 冇 Microsoft account session）；IndexNow 已覆蓋提交。
+4. **GitHub Actions**：仍未有 workflow scope；用 DSH 每週排程（已加入 `seo-gsc.mjs`）。
+5. **CWV field data**：Lighthouse lab 100；CrUX / GSC 體驗報表要等流量累積。
+6. **Backlink**：GitHub repo homepage 已改；YouTube／IG／Skool links 已做；其他 directories 待做。

@@ -1,0 +1,23 @@
+{
+  "url": "https://tangtangtongtong.ai/",
+  "formFactor": "mobile",
+  "generatedAt": "2026-12-21 (HKT)",
+  "lighthouseVersion": "13.9.1",
+  "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "metrics": {
+    "first-contentful-paint": "1.2 s",
+    "largest-contentful-paint": "1.7 s",
+    "total-blocking-time": "0 ms",
+    "cumulative-layout-shift": "0",
+    "speed-index": "1.5 s"
+  },
+  "notes": [
+    "Lab data (simulated mobile throttling). First cold run was 88 performance / LCP 3.9s; after font-subset rebuild & deployment: 100 / LCP 1.7s.",
+    "Non-blocking findings: GitHub Pages cache TTL 600s, unminified CSS 2 KiB, video poster 72 KiB oversized at 369px display, render-blocking 150ms."
+  ]
+}

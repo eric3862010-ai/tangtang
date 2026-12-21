@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T12:11:24.012Z",
-  "generatedAtHkt": "2026-12-21 20:11",
+  "generatedAt": "2026-12-21T12:40:29.881Z",
+  "generatedAtHkt": "2026-12-21 20:40",
   "mode": "live",
   "origin": "https://tangtangtongtong.ai",
   "pages": [
@@ -22,15 +22,36 @@
       "imagesMissingAlt": 0,
       "imagesEmptyAlt": 1,
       "imagesNoDimensions": 0,
+      "links": 35,
+      "htmlBytes": 70609
+    },
+    {
+      "url": "https://tangtangtongtong.ai/about/",
+      "path": "/about/",
+      "title": "關於糖糖 TONG TONG｜官方網站與創作紀錄",
+      "titleWidth": 38,
+      "descriptionWidth": 102,
+      "h1": 1,
+      "jsonLd": [
+        "WebSite",
+        "Organization",
+        "Person",
+        "AboutPage",
+        "BreadcrumbList"
+      ],
+      "images": 1,
+      "imagesMissingAlt": 0,
+      "imagesEmptyAlt": 0,
+      "imagesNoDimensions": 0,
       "links": 30,
-      "htmlBytes": 65824
+      "htmlBytes": 14141
     },
     {
       "url": "https://tangtangtongtong.ai/works/",
       "path": "/works/",
       "title": "原創作品｜音樂影像、影像集與街場故事｜糖糖 TONG TONG",
       "titleWidth": 52,
-      "descriptionWidth": 84,
+      "descriptionWidth": 96,
       "h1": 1,
       "jsonLd": [
         "WebSite",
@@ -39,12 +60,12 @@
         "CollectionPage",
         "ItemList"
       ],
-      "images": 4,
+      "images": 5,
       "imagesMissingAlt": 0,
-      "imagesEmptyAlt": 3,
+      "imagesEmptyAlt": 4,
       "imagesNoDimensions": 0,
-      "links": 32,
-      "htmlBytes": 18456
+      "links": 37,
+      "htmlBytes": 20621
     },
     {
       "url": "https://tangtangtongtong.ai/works/rain-night-vol-01/",
@@ -65,8 +86,8 @@
       "imagesMissingAlt": 0,
       "imagesEmptyAlt": 0,
       "imagesNoDimensions": 0,
-      "links": 23,
-      "htmlBytes": 16171
+      "links": 25,
+      "htmlBytes": 16762
     },
     {
       "url": "https://tangtangtongtong.ai/blog/",
@@ -82,19 +103,42 @@
         "CollectionPage",
         "Blog"
       ],
-      "images": 5,
+      "images": 6,
       "imagesMissingAlt": 0,
-      "imagesEmptyAlt": 5,
+      "imagesEmptyAlt": 6,
       "imagesNoDimensions": 0,
-      "links": 38,
-      "htmlBytes": 23266
+      "links": 43,
+      "htmlBytes": 25977
+    },
+    {
+      "url": "https://tangtangtongtong.ai/blog/ai-mv-production-guide/",
+      "path": "/blog/ai-mv-production-guide/",
+      "title": "AI MV 製作完整指南：《雨の街で》由歌到完成版｜糖糖教室",
+      "titleWidth": 54,
+      "descriptionWidth": 127,
+      "h1": 1,
+      "jsonLd": [
+        "WebSite",
+        "Organization",
+        "Person",
+        "WebPage",
+        "BreadcrumbList",
+        "BlogPosting",
+        "FAQPage"
+      ],
+      "images": 1,
+      "imagesMissingAlt": 0,
+      "imagesEmptyAlt": 0,
+      "imagesNoDimensions": 0,
+      "links": 70,
+      "htmlBytes": 30085
     },
     {
       "url": "https://tangtangtongtong.ai/blog/rainy-street-mv-breakdown/",
       "path": "/blog/rainy-street-mv-breakdown/",
       "title": "《雨の街で》初稿：由一首歌到 52 個鏡頭，再到一鏡到底｜糖糖教室",
       "titleWidth": 62,
-      "descriptionWidth": 123,
+      "descriptionWidth": 143,
       "h1": 1,
       "jsonLd": [
         "WebSite",
@@ -108,8 +152,8 @@
       "imagesMissingAlt": 0,
       "imagesEmptyAlt": 0,
       "imagesNoDimensions": 0,
-      "links": 51,
-      "htmlBytes": 25173
+      "links": 64,
+      "htmlBytes": 29655
     },
     {
       "url": "https://tangtangtongtong.ai/blog/same-tangtang-character-consistency/",
@@ -130,8 +174,8 @@
       "imagesMissingAlt": 0,
       "imagesEmptyAlt": 0,
       "imagesNoDimensions": 0,
-      "links": 48,
-      "htmlBytes": 26088
+      "links": 52,
+      "htmlBytes": 27732
     },
     {
       "url": "https://tangtangtongtong.ai/blog/mv-to-web-720p/",
@@ -146,21 +190,22 @@
         "Person",
         "WebPage",
         "BreadcrumbList",
-        "BlogPosting"
+        "BlogPosting",
+        "FAQPage"
       ],
       "images": 1,
       "imagesMissingAlt": 0,
       "imagesEmptyAlt": 0,
       "imagesNoDimensions": 0,
-      "links": 42,
-      "htmlBytes": 22369
+      "links": 54,
+      "htmlBytes": 31055
     },
     {
       "url": "https://tangtangtongtong.ai/blog/pixelate-sensitive-video/",
       "path": "/blog/pixelate-sensitive-video/",
       "title": "敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶｜糖糖教室",
       "titleWidth": 54,
-      "descriptionWidth": 92,
+      "descriptionWidth": 114,
       "h1": 1,
       "jsonLd": [
         "WebSite",
@@ -168,14 +213,15 @@
         "Person",
         "WebPage",
         "BreadcrumbList",
-        "BlogPosting"
+        "BlogPosting",
+        "FAQPage"
       ],
       "images": 1,
       "imagesMissingAlt": 0,
       "imagesEmptyAlt": 0,
       "imagesNoDimensions": 0,
-      "links": 35,
-      "htmlBytes": 20909
+      "links": 51,
+      "htmlBytes": 31808
     },
     {
       "url": "https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/",
@@ -196,8 +242,8 @@
       "imagesMissingAlt": 0,
       "imagesEmptyAlt": 0,
       "imagesNoDimensions": 0,
-      "links": 52,
-      "htmlBytes": 35991
+      "links": 56,
+      "htmlBytes": 37643
     }
   ],
   "findings": [],

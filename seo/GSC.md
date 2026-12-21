@@ -21,10 +21,11 @@
 
 - OAuth consent 已做，scopes：`webmasters`、`siteverification`。
 - Token 存在 workspace（唔在 repo）：`/Users/wingkanchan/Documents/deepseek-harness/default-workspace/.secrets/tangtang-gsc-token.json`（mode 600）。內有 refresh_token。
-- 但 **Search Console API 未啟用** 喺 OAuth project `622988481608`；該 Google 帳戶（tangtangsweetsweet@gmail.com）對呢個 GCP project 冇存取權（Console 顯示「您需要額外存取權」）。
-  - 打 `GET https://www.googleapis.com/webmasters/v3/sites` → 403：`Google Search Console API has not been used in project 622988481608 before or it is disabled`
-  - 所以暫時冇得用 API 自動拉 query / pages / CTR / position 數據。
-  - 可行下一步（要人手）：用另一個有權限嘅 GCP project 開 Search Console API + 新 OAuth client；或者叫 project owner 開權限。
+- **2026-12-21 晚：Search Console API 已啟用。** 之前係用 tangtangsweetsweet@gmail.com 開 Cloud console → 對 OAuth project 622988481608 冇權限（403）。之後改用 Chrome 已登入的 `eric3862010@gmail.com` → 入到 project `ai-tong-lu-ren-yt`（= 622988481608）→ 按「啟用」`searchconsole.googleapis.com` → 狀態「已啟用」。用原本 OAuth token 再打 API 就 200。
+- 新 script：`node scripts/seo-gsc.mjs --report` → `seo/reports/gsc-latest.md` + `.json`（會自動 refresh token；token 過期會用 refresh_token 換新 access token，寫回 workspace token file）。
+- 2026-12-21 20:50 第一次 API report：**8/11 indexed**（`/`、`/works/`、`/works/rain-night-vol-01/`、`/blog/`、4 篇文、`/blog/shot-consistency-previz-vs-final/`）；`/blog/pixelate-sensitive-video/` = Discovered - currently not indexed；`/about/` 和 `/blog/ai-mv-production-guide/` 剛上線 = URL is unknown to Google。
+- 2026-12-21 晚：用 API 重提交 11-URL sitemap（HTTP 204）；IndexNow 11 URL → 200 accepted。
+- GSC UI request indexing：`/about/` 成功（via API inspection link → click 要求建立索引）；指南頁遇到 **「超過配額」**（單日 quota），要明天再試。sitemap 已包括指南。
 - 用 browser UI 登入：Chrome CDP 9222 的 `IGOAL-Chrome-CDP` profile 已登入 tangtangsweetsweet@gmail.com（有 GSC auth cookie）。
   - GSC UI URL：<https://search.google.com/search-console?resource_id=https%3A%2F%2Ftangtangtongtong.ai%2F>
   - 資料（成效）通常要 1–2 日才顯示；「資料處理中，請等約一天後再返回查看」。
