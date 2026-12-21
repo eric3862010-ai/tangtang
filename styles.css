@@ -1891,7 +1891,7 @@ h3 {
   margin-bottom: 26px;
 }
 
-.closing__copy > p:not(.section-title) {
+.closing__copy > p:not(.section-title):not(.closing__channel) {
   max-width: 31em;
   margin-bottom: 30px;
   font-size: clamp(1.05rem, 1.35vw, 1.22rem);
@@ -2780,7 +2780,7 @@ h3 {
     gap: 46px;
   }
 
-  .closing__copy > p:not(.section-title) {
+  .closing__copy > p:not(.section-title):not(.closing__channel) {
     margin-bottom: 25px;
     font-size: 16px;
     line-height: 1.85;
@@ -2867,6 +2867,77 @@ h3 {
 
   .hero__copy {
     margin-top: -40px;
+  }
+}
+
+/* No-JavaScript fallback: keep native media controls and all navigation paths. */
+
+.no-js .player__cover,
+.no-js .player__modes,
+.no-js .film__chapters,
+.no-js .lyrics__controls,
+.no-js [data-share],
+.no-js .compare__range,
+.no-js .compare__handle,
+.no-js .worlds__hint {
+  display: none;
+}
+
+.no-js .film__details {
+  grid-template-columns: 1fr;
+}
+
+.no-js .lyrics__slides {
+  display: block;
+}
+
+.no-js .lyric[hidden] {
+  display: block;
+}
+
+.no-js .lyric + .lyric {
+  margin-top: 26px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line-dark);
+}
+
+@media (max-width: 960px) {
+  .no-js .site-header__inner {
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    padding-block: 11px;
+  }
+
+  .no-js .menu-toggle {
+    display: none;
+  }
+
+  .no-js .site-nav {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 16px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    font-size: 13px;
+  }
+
+  .no-js .site-nav > a:not(.nav-cta) {
+    padding: 5px 0;
+    border: 0;
+  }
+
+  .no-js .nav-cta {
+    min-height: 36px;
+    margin-top: 0;
+    padding-inline: 14px;
+    font-size: 12px;
   }
 }
 
