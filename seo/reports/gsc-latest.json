@@ -1,0 +1,205 @@
+{
+  "generatedAt": "2026-12-21T12:38:40.408Z",
+  "generatedAtHkt": "2026-12-21 20:38",
+  "siteUrl": "https://tangtangtongtong.ai/",
+  "range": {
+    "startDate": "2026-11-23",
+    "endDate": "2026-12-21"
+  },
+  "sites": [
+    {
+      "siteUrl": "https://tangtangtongtong.ai/",
+      "permissionLevel": "siteOwner"
+    }
+  ],
+  "sitemap": {
+    "path": "https://tangtangtongtong.ai/sitemap.xml",
+    "lastSubmitted": "2026-12-21T12:30:54.169Z",
+    "lastDownloaded": "2026-12-21T10:54:44.788Z",
+    "errors": "0",
+    "warnings": "0",
+    "contents": [
+      {
+        "type": "web",
+        "submitted": "8",
+        "indexed": "0"
+      },
+      {
+        "type": "image",
+        "submitted": "27",
+        "indexed": "0"
+      }
+    ]
+  },
+  "performance": {
+    "queries": [],
+    "pages": [],
+    "totals": []
+  },
+  "inspections": [
+    {
+      "url": "https://tangtangtongtong.ai/",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-12-21T11:13:55Z",
+      "googleCanonical": "https://tangtangtongtong.ai/",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "richResultTypes": [
+        "Videos"
+      ],
+      "richVerdict": "PASS",
+      "inspectionLink": "https://search.google.com/search-console/inspect?resource_id=https://tangtangtongtong.ai/&id=d-v6-z43aV-ENNKzPJIVjQ&utm_medium=link&utm_source=api"
+    },
+    {
+      "url": "https://tangtangtongtong.ai/about/",
+      "coverageState": "URL is unknown to Google",
+      "verdict": "NEUTRAL",
+      "lastCrawlTime": null,
+      "googleCanonical": null,
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "richResultTypes": [],
+      "richVerdict": null,
+      "inspectionLink": "https://search.google.com/search-console/inspect?resource_id=https://tangtangtongtong.ai/&id=K8-jABHMLDrMrjS5BhhfEA&utm_medium=link&utm_source=api"
+    },
+    {
+      "url": "https://tangtangtongtong.ai/works/",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-12-21T11:14:26Z",
+      "googleCanonical": "https://tangtangtongtong.ai/works/",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "richResultTypes": [],
+      "richVerdict": null,
+      "inspectionLink": "https://search.google.com/search-console/inspect?resource_id=https://tangtangtongtong.ai/&id=A1nXyQV2dsUuq3JDeFBwkw&utm_medium=link&utm_source=api"
+    },
+    {
+      "url": "https://tangtangtongtong.ai/works/rain-night-vol-01/",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-12-21T12:00:40Z",
+      "googleCanonical": "https://tangtangtongtong.ai/works/rain-night-vol-01/",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "richResultTypes": [
+        "Breadcrumbs"
+      ],
+      "richVerdict": "PASS",
+      "inspectionLink": "https://search.google.com/search-console/inspect?resource_id=https://tangtangtongtong.ai/&id=QScsx5Dy3Dj5hl6v0Q0Q7w&utm_medium=link&utm_source=api"
+    },
+    {
+      "url": "https://tangtangtongtong.ai/blog/",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-12-21T11:58:30Z",
+      "googleCanonical": "https://tangtangtongtong.ai/blog/",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "richResultTypes": [],
+      "richVerdict": null,
+      "inspectionLink": "https://search.google.com/search-console/inspect?resource_id=https://tangtangtongtong.ai/&id=vsuXncZ8eM9YjeLSt5ThSg&utm_medium=link&utm_source=api"
+    },
+    {
+      "url": "https://tangtangtongtong.ai/blog/ai-mv-production-guide/",
+      "coverageState": "URL is unknown to Google",
+      "verdict": "NEUTRAL",
+      "lastCrawlTime": null,
+      "googleCanonical": null,
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "richResultTypes": [],
+      "richVerdict": null,
+      "inspectionLink": "https://search.google.com/search-console/inspect?resource_id=https://tangtangtongtong.ai/&id=_WM8xXA-83gu0INW1ot7Vw&utm_medium=link&utm_source=api"
+    },
+    {
+      "url": "https://tangtangtongtong.ai/blog/rainy-street-mv-breakdown/",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-12-21T11:59:35Z",
+      "googleCanonical": "https://tangtangtongtong.ai/blog/rainy-street-mv-breakdown/",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "richResultTypes": [
+        "Breadcrumbs"
+      ],
+      "richVerdict": "PASS",
+      "inspectionLink": "https://search.google.com/search-console/inspect?resource_id=https://tangtangtongtong.ai/&id=1rmo_T08GiELimwLVyEbrw&utm_medium=link&utm_source=api"
+    },
+    {
+      "url": "https://tangtangtongtong.ai/blog/same-tangtang-character-consistency/",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-12-21T12:27:07Z",
+      "googleCanonical": "https://tangtangtongtong.ai/blog/same-tangtang-character-consistency/",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "richResultTypes": [
+        "Breadcrumbs"
+      ],
+      "richVerdict": "PASS",
+      "inspectionLink": "https://search.google.com/search-console/inspect?resource_id=https://tangtangtongtong.ai/&id=U0mJQQkKLZD0R9AuwVehdw&utm_medium=link&utm_source=api"
+    },
+    {
+      "url": "https://tangtangtongtong.ai/blog/mv-to-web-720p/",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-12-21T12:08:45Z",
+      "googleCanonical": "https://tangtangtongtong.ai/blog/mv-to-web-720p/",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "richResultTypes": [
+        "Breadcrumbs"
+      ],
+      "richVerdict": "PASS",
+      "inspectionLink": "https://search.google.com/search-console/inspect?resource_id=https://tangtangtongtong.ai/&id=BPFYoFb-w05BvnW7YBLzDw&utm_medium=link&utm_source=api"
+    },
+    {
+      "url": "https://tangtangtongtong.ai/blog/pixelate-sensitive-video/",
+      "coverageState": "Discovered - currently not indexed",
+      "verdict": "NEUTRAL",
+      "lastCrawlTime": null,
+      "googleCanonical": null,
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "richResultTypes": [],
+      "richVerdict": null,
+      "inspectionLink": "https://search.google.com/search-console/inspect?resource_id=https://tangtangtongtong.ai/&id=ryWFIHttMIM7SNqmntaLkA&utm_medium=link&utm_source=api"
+    },
+    {
+      "url": "https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-12-21T11:48:15Z",
+      "googleCanonical": "https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "richResultTypes": [
+        "Breadcrumbs"
+      ],
+      "richVerdict": "PASS",
+      "inspectionLink": "https://search.google.com/search-console/inspect?resource_id=https://tangtangtongtong.ai/&id=2cbu_XIZCo0V6xC_RT8XdQ&utm_medium=link&utm_source=api"
+    }
+  ],
+  "summary": {
+    "total": 11,
+    "indexed": 8,
+    "notIndexed": [
+      "https://tangtangtongtong.ai/about/",
+      "https://tangtangtongtong.ai/blog/ai-mv-production-guide/",
+      "https://tangtangtongtong.ai/blog/pixelate-sensitive-video/"
+    ]
+  }
+}

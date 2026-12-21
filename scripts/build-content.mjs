@@ -28,8 +28,10 @@ import {
   blogPostingNode,
   breadcrumbNode,
   entityNodes,
+  faqPageNode,
   graph,
   homeGraph,
+  IDENTITY,
   imageGalleryNode,
   webPageNode,
   worksItemListNode,
@@ -136,6 +138,15 @@ function loadPosts() {
     if (!localExists(cover)) fail(`${filename}: cover not found — ${cover}`);
     const coverAlt = requireString(data.coverAlt, `${filename}: coverAlt`);
     const tags = Array.isArray(data.tags) ? data.tags.map(String) : [];
+    if (data.updated && !/^\d{4}-\d{2}-\d{2}$/.test(String(data.updated))) {
+      fail(`${filename}: updated must be YYYY-MM-DD`);
+    }
+    const faq = Array.isArray(data.faq)
+      ? data.faq.map((entry, index) => ({
+          q: requireString(entry?.q, `${filename}: faq[${index}].q`),
+          a: requireString(entry?.a, `${filename}: faq[${index}].a`),
+        }))
+      : [];
 
     const rendered = renderMarkdown(body);
     posts.push({
@@ -148,13 +159,14 @@ function loadPosts() {
       updated: data.updated ? String(data.updated) : date,
       order: Number.isFinite(Number(data.order)) ? Number(data.order) : 9999,
       tags,
+      faq,
       cover,
       coverAlt,
       body,
       html: rendered.html,
       toc: rendered.toc,
       reading: readingMinutes(body),
-      wordCount: countWords(body),
+      wordCount: countWords(body + faq.map((entry) => `${entry.q} ${entry.a}`).join(" ")),
       seoTitle: data.seoTitle ? String(data.seoTitle).trim() : "",
       search: [title, summary, category, ...tags].join(" ").toLowerCase(),
     });
@@ -415,7 +427,8 @@ function buildArticle(post, index, posts) {
             </nav>
             <div class="lesson-hero__meta">
               <span class="tag tag--category">${escapeHtml(post.category)}</span>
-              <time datetime="${post.date}">${post.dateLabel}</time>
+              <span>發佈 <time datetime="${post.date}">${post.dateLabel}</time></span>
+              <span>最後更新 <time datetime="${post.updated}">${dateLabel(post.updated)}</time></span>
               <span>約 ${post.reading} 分鐘</span>
             </div>
             <h1>${titleHtml(post.title)}</h1>
@@ -439,10 +452,30 @@ function buildArticle(post, index, posts) {
               ${post.html}
             </div>
 
+            ${
+              post.faq.length
+                ? `<section class="lesson-faq" aria-labelledby="lesson-faq-title">
+              <h2 id="lesson-faq-title">常見問題</h2>
+              ${post.faq
+                .map(
+                  (entry) =>
+                    `<details class="lesson-faq__item"><summary>${escapeHtml(entry.q)}</summary><p>${escapeHtml(entry.a)}</p></details>`
+                )
+                .join("\n              ")}
+            </section>`
+                : ""
+            }
+
             <footer class="lesson-foot">
               <div class="lesson-foot__tags" role="group" aria-label="文章標籤">${tagsHtml(post.tags)}</div>
               <button class="copy-link" type="button" data-copy-link>複製文章連結 ${icon("i-copy")}</button>
             </footer>
+
+            <aside class="lesson-author" aria-label="關於作者">
+              <p class="lesson-author__label">關於作者</p>
+              <p><strong>糖糖 TONG TONG</strong> — 原創虛擬歌手，以日文歌唱，用廣東話說日常。這裡記錄《雨の街で》的製作過程與 AI 創作筆記。</p>
+              <a class="text-link" href="../../about/">關於糖糖與這個網站 ${icon("i-arrow-right")}</a>
+            </aside>
 
             ${pager}
           </div>
@@ -469,6 +502,15 @@ function buildArticle(post, index, posts) {
                 <p>去看糖糖的音樂影像、影像集與街場故事。</p>
                 <a class="text-link" href="../../works/">看作品 ${icon("i-arrow-right")}</a>
               </div>
+              ${
+                post.slug === "ai-mv-production-guide"
+                  ? ""
+                  : `<div class="lesson-aside__card">
+                <h2>完整指南</h2>
+                <p>由歌到一鏡到底，將 5 篇教學串成一個流程。</p>
+                <a class="text-link" href="../ai-mv-production-guide/">AI MV 製作完整指南 ${icon("i-arrow-right")}</a>
+              </div>`
+              }
             </div>
           </aside>
         </div>
@@ -494,6 +536,7 @@ function buildArticle(post, index, posts) {
       { name: post.title, url: canonical },
     ]),
     blogPostingNode(post),
+    ...(post.faq.length ? [faqPageNode(canonical, post.faq)] : []),
   ]);
 
   return page({
@@ -825,6 +868,7 @@ function sitemapXml(posts, photoSeries) {
   const newest = posts[0].updated || posts[0].date;
   const pages = [
     { file: "index.html", loc: "", lastmod: newest },
+    { file: "about/index.html", loc: "about/", lastmod: newest },
     { file: "works/index.html", loc: "works/", lastmod: newest },
     { file: `works/${photoSeries.slug}/index.html`, loc: `works/${photoSeries.slug}/`, lastmod: newest },
     { file: "blog/index.html", loc: "blog/", lastmod: newest },
@@ -867,6 +911,7 @@ function llmsTxt(posts, works, series) {
     "## 主要頁面",
     "",
     `- [首頁](${absolute("")}): 簡介、音樂影像《雨の街で》與最新教學`,
+    `- [關於糖糖與這個網站](${absolute("about/")}): 糖糖是誰、網站內容、資料來源與最後更新`,
     `- [原創作品](${absolute("works/")}): 音樂影像、75 秒直式精華、影像集與街場故事`,
     `- [雨夜，一個人。影像集](${absolute(`works/${series.slug}/`)}): 六張《雨の街で》完成版定格`,
     `- [Blog 教室](${absolute("blog/")}): AI 音樂影像、角色一致性、聲音與網站製作的實戰筆記`,
@@ -889,6 +934,7 @@ function llmsTxt(posts, works, series) {
     `- [Sitemap](${absolute("sitemap.xml")})`,
     `- [Atom Feed](${absolute("blog/feed.xml")})`,
     `- [YouTube](${SITE.channel})`,
+    `- [Instagram](${SITE.instagram})`,
     "",
   ];
   return lines.join("\n");
@@ -899,6 +945,89 @@ function setOutput(relativePath, content) {
   let text = content.replace(/[ \t]+$/gm, "");
   if (relativePath.endsWith(".html")) text = addImageDimensions(text, file);
   outputs.set(file, text);
+}
+
+function buildAboutPage() {
+  const base = "../";
+  const url = absolute("about/");
+  const description =
+    "關於糖糖 TONG TONG：原創虛擬歌手是誰、這個網站有什麼，以及糖糖教室的製作紀錄如何在實際作品中整理而成。";
+  const main = `
+      <article class="lesson about-page">
+        <header class="lesson-hero">
+          <div class="wrap lesson-hero__inner">
+            <nav class="breadcrumb" aria-label="麵包屑">
+              <a href="../">首頁</a><span aria-hidden="true">/</span><span aria-current="page">關於糖糖</span>
+            </nav>
+            <h1>關於糖糖，<br />和這個網站。</h1>
+            <p class="lesson-hero__summary">糖糖 TONG TONG 是一位住在雨聲裡的虛擬歌手。這是她的官方網站，也是《雨の街で》與糖糖教室的起點。</p>
+            <p class="lesson-hero__byline">最後更新：2026.12.21</p>
+          </div>
+        </header>
+
+        <div class="wrap lesson-layout">
+          <div class="lesson-body">
+            <figure class="lesson-cover">
+              <img src="../assets/images/about-umbrella-1400.webp" alt="透明雨傘下，糖糖以側臉望向雨夜的街頭。" decoding="async" fetchpriority="high" />
+            </figure>
+
+            <div class="prose" data-prose>
+              <h2>糖糖是誰？</h2>
+              <p>糖糖 TONG TONG 是一位住在雨聲裡的虛擬歌手：黑色短髮、米色針織、駝色大衣，還有一把透明傘。她唱日文，也講廣東話；她的故事，由一場雨開始。</p>
+              <p>她不是真人演員。糖糖是原創虛擬角色，作品由歌曲、3D previz、逐段生成的影像、字幕與剪接組成。這個網站公開的，是她的作品，也是每一部作品怎樣做出來的紀錄。</p>
+
+              <h2>這個網站有什麼？</h2>
+              <ul>
+                <li><a href="../#film">《雨の街で》音樂影像</a> — 3 分 58.87 秒的完成版，由 00:26 起一鏡到底；另有 52 鏡初稿與 75 秒直式精華。</li>
+                <li><a href="../works/">原創作品</a> — 音樂影像、影像集與街場故事。</li>
+                <li><a href="../blog/">糖糖教室</a> — AI 音樂影像、角色一致性、鏡頭設計與網站製作的實戰筆記。</li>
+                <li><a href="../blog/ai-mv-production-guide/">AI MV 製作完整指南</a> — 由歌到一鏡到底的流程入口，串連全部教學。</li>
+              </ul>
+
+              <h2>糖糖教室的內容是怎樣來的？</h2>
+              <p>糖糖教室的文章由實際製作紀錄整理：時間線、工具、輸出檔、失敗與修正。文章只寫能核實的數字，並以繁體中文（香港）書寫；每篇文章都會顯示發佈日與最後更新日。</p>
+              <p>如果有錯漏，會在原文更正。想由頭開始讀，可以由 <a href="../blog/ai-mv-production-guide/">AI MV 製作完整指南</a> 入手。</p>
+
+              <h2>追蹤糖糖</h2>
+              <ul>
+                <li><a href="${SITE.channel}" target="_blank" rel="noopener noreferrer">YouTube @tangtang.tongtong</a></li>
+                <li><a href="${SITE.instagram}" target="_blank" rel="noopener noreferrer">Instagram @tangtang.tongtong</a></li>
+                <li><a href="${SITE.skool}" target="_blank" rel="noopener noreferrer">糖糖研究所 TONG TONG LAB</a></li>
+              </ul>
+              <p>本站以糖糖 TONG TONG 的名義發佈，內容來自《雨の街で》的製作紀錄。</p>
+            </div>
+          </div>
+        </div>
+      </article>`;
+
+  const jsonLd = graph([
+    ...entityNodes(),
+    {
+      ...webPageNode({
+        url,
+        name: "關於糖糖 TONG TONG",
+        description,
+        pageType: "AboutPage",
+        image: absolute("assets/images/about-umbrella-1400.webp"),
+      }),
+      mainEntity: { "@id": IDENTITY.person },
+    },
+    breadcrumbNode(url, [
+      { name: "首頁", url: `${SITE.origin}/` },
+      { name: "關於糖糖", url },
+    ]),
+  ]);
+
+  return page({
+    title: "關於糖糖",
+    fullTitle: "關於糖糖 TONG TONG｜官方網站與創作紀錄",
+    description,
+    base,
+    canonicalPath: "about/",
+    active: "",
+    extraHead: jsonLd,
+    main,
+  });
 }
 
 /**
@@ -935,6 +1064,7 @@ function main() {
   setOutput("blog/feed.xml", feedXml(posts));
   setOutput("works/index.html", buildWorksIndex(works));
   setOutput(`works/${photos.slug}/index.html`, buildPhotoSeries(photos));
+  setOutput("about/index.html", buildAboutPage());
   setOutput("llms.txt", llmsTxt(posts, works, photos));
 
   const homePath = path.join(ROOT, "index.html");

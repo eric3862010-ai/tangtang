@@ -6,9 +6,15 @@ export const SITE = {
   origin: "https://tangtangtongtong.ai",
   channel: "https://www.youtube.com/@tangtang.tongtong",
   channelLabel: "@tangtang.tongtong",
+  instagram: "https://www.instagram.com/tangtang.tongtong/",
+  skool: "https://www.skool.com/tong-tong-lab-2945/about",
   description:
     "糖糖 TONG TONG 的個人網站：音樂影像、原創作品、糖糖教室 Blog 教學。",
 };
+
+// Cloudflare Web Analytics — cookieless page views + Core Web Vitals (set up 2026-12-21).
+export const CLOUDFLARE_ANALYTICS =
+  `<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4df8648fe273441eb523e0a14c7e2757"}'></script>`;
 
 export function escapeHtml(value = "") {
   return String(value)
@@ -109,6 +115,8 @@ export function footer(base = "") {
             <a href="${base}#side-b">另一個她</a>
             <a href="${base}works/">作品</a>
             <a href="${base}blog/">Blog 教室</a>
+            <a href="${base}blog/ai-mv-production-guide/">AI MV 指南</a>
+            <a href="${base}about/">關於本站</a>
             <a href="${SITE.channel}" target="_blank" rel="noopener noreferrer">YouTube ${icon("i-arrow-up-right")}</a>
             <a href="${base}blog/feed.xml">RSS</a>
           </nav>
@@ -195,6 +203,9 @@ export function page({
 ${main}
     </main>
     ${footer(base)}
+    <!-- Cloudflare Web Analytics -->
+    ${CLOUDFLARE_ANALYTICS}
+    <!-- End Cloudflare Web Analytics -->
   </body>
 </html>
 `;

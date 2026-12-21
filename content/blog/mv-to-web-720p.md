@@ -8,9 +8,23 @@ tags: ["FFmpeg", "Web", "影片壓縮", "字幕"]
 cover: "assets/images/film-poster-1600.webp"
 coverAlt: "《雨の街で》完成版劇照：糖糖撐著透明雨傘，在雨夜抬起頭。"
 summary: "把 4K 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。"
+updated: "2026-12-21"
+faq:
+  - q: "網站影片一定要 720p 嗎？"
+    a: "不一定。720p 是實測後對手機和桌面都夠清楚的設定；如果畫面文字多或你想保留更多細節，可試 1080p，但檔案會大很多。用同一片段試看再決定。"
+  - q: "為什麼用 H.264，而不是 AV1 或 HEVC？"
+    a: "H.264 + AAC 在多數瀏覽器、手機和系統播放器都直接支援；AV1／HEVC 的支援因裝置而異，作為唯一版本風險較高。"
+  - q: "為什麼用 -crf 27 而不是固定 bitrate？"
+    a: "CRF 按畫面複雜度分配流量：簡單的雨景用少啲、複雜嘅雨同燈光用多啲。相同視覺質素下，檔案通常比固定 bitrate 更細。"
+  - q: "字幕可以完全外掛嗎？"
+    a: "可以，但完成版本身有燒入字幕；我們另加可選嘅雙語 WebVTT 軌，兩者不衝突。"
+  - q: "為什麼上傳後章節 seek 不 work？"
+    a: "多半是主機不支援 HTTP Range。GitHub Pages 支援；本機預覽要用 scripts/serve.cjs，用 Python 預設的 http.server 可能 seek 不到。"
+  - q: "4K 母片要唔要放上網站？"
+    a: "唔需要。4K 母片保留作存檔和必要時重新輸出；網站用 720p，令手機用戶不用下載 1 GB。"
 ---
 
-> 原始 4K 母帶是約 1.05 GB。網站用的 720p 版是約 37 MB，3:58.87 一秒都沒有少；9:16 的 75 秒精華則是約 12 MB。公開版本先用 FFmpeg 打格、烘焙成安全母帶；以下是實際用過、也實測過的做法。
+> 原始 4K 母帶是約 1.05 GB。網站用的 720p 版是約 37 MB，3:58.87 一秒都沒有少；9:16 的 75 秒精華則是約 12 MB。網站版本由完成版 4K 母片直接轉檔（無格）；以下是實際用過、也實測過的做法。
 
 ## 1. 為什麼不直接播 1.05 GB？
 
@@ -19,14 +33,14 @@ summary: "把 4K 母帶變成手機也載入得快的 720p 版本：CRF、fastst
 | 版本 | 解像度 | 大小 | 長度 |
 |---|---|---:|---:|
 | 4K 原始母帶（保留作存檔） | 3840×2160 | 約 1.05 GB | 3:58.87 |
-| 1080p 打格安全母帶 | 1920×1080 | 約 83 MB | 3:58.87 |
+| 1080p 母帶 | 1920×1080 | 約 83 MB | 3:58.87 |
 | 網站 720p 版 | 1280×720 | 約 37 MB | 3:58.87 |
 | 9:16 精華 | 720×1280 | 約 12 MB | 1:15.00 |
 
 ## 2. 一條 FFmpeg 命令搞定
 
 ```bash
-ffmpeg -i source_1080_safe.mp4 \
+ffmpeg -i source_1080.mp4 \
   -map 0:v:0 -map 0:a:0 \
   -vf "scale=1280:720:flags=lanczos" \
   -c:v libx264 -preset medium -crf 27 \
@@ -36,7 +50,7 @@ ffmpeg -i source_1080_safe.mp4 \
   website_720p.mp4
 ```
 
-- `scale=1280:720:flags=lanczos`：用 Lanczos 由 1080p 打格安全母帶縮到 720p。
+- `scale=1280:720:flags=lanczos`：用 Lanczos 由 1080p 母帶縮到 720p。
 - `-crf 27`：不看固定 bitrate，按畫面需要分配流量。畫面簡單的雨夜街景會比想像中更省。
 - `-movflags +faststart`：把 `moov` atom 放到檔頭，瀏覽器可以邊下載邊開始播。
 - 9:16 版由完成版 2:40–3:55 裁出，scale 改成 `720:1280`，音訊用 `-b:a 128k`。
@@ -75,6 +89,46 @@ node scripts/serve.cjs
 - 完整版 MV：約 37 MB，3:58.87
 - 75 秒 9:16：約 12 MB
 - 章節 seek 在線上實測可跳到 01:27 並繼續播放
+
+## 上線前 checklist
+
+- [ ] `ffprobe` 確認片長是 3:58.87（9:16 版 1:15.00）
+- [ ] 檔案大小與版本正確（720p 約 37 MB）
+- [ ] `preload="metadata"`、`poster`、`controls`、`playsinline` 都有
+- [ ] HTTP Range 回 `206 Partial Content`
+- [ ] 雙語 WebVTT 字幕軌可在播放器開關
+- [ ] 手機流動網絡、Wi-Fi 各試播一次
+- [ ] OG image、頁面 title、description 與影片一致
+
+## 驗片 3 條命令
+
+```bash
+# 1. 片長、尺寸、frame rate
+ffprobe -v error -show_entries format=duration,size \
+  -show_entries stream=codec_name,width,height,r_frame_rate \
+  -of json website_720p.mp4
+
+# 2. 確認 Range 回 206 Partial Content
+curl -sI -H 'Range: bytes=0-1023' \
+  https://tangtangtongtong.ai/assets/video/rainy-street-film-720p.mp4 | head -5
+
+# 3. 本機預覽（有 Range）
+node scripts/serve.cjs
+```
+
+## 想再細啲，可以點做？
+
+每次只改一個變數試：CRF 由 27 調到 28／29、音訊 bitrate 減到 128k，或者把解像度降到 960×540。每次輸出後在手機和 Wi-Fi 各試播一次；不要一次過改三個，否則唔知邊個改動有效。亦唔好為咗幾 MB 犧牲畫面文字和雨景細節。
+
+## 名詞小抄
+
+| 名詞 | 意思 |
+|---|---|
+| CRF | Constant Rate Factor；按畫面需要分配流量，數字越細質素越高 |
+| `faststart` | 把 `moov` atom 放到檔頭，讓瀏覽器邊下載邊播 |
+| HTTP Range | 只用 `206 Partial Content` 回指定片段，章節跳轉才 work |
+| WebVTT | 網頁字幕格式，可在播放器開關 |
+| `preload="metadata"` | 只先載入影片資料，未按 Play 不下載整條片 |
 
 如果你都想在自己的網站放長片，這套做法可以照抄；先用一條小片試，在手機流動網絡和 Wi-Fi 各試一次，再換上正式母帶。
 

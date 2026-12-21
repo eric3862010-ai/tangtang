@@ -18,6 +18,8 @@ export const LANG = "zh-Hant-HK";
 export const DEFAULT_ROBOTS =
   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
 
+const SOCIAL_PROFILES = [SITE.channel, SITE.instagram];
+
 export const IDENTITY = {
   website: `${ORIGIN}/#website`,
   organization: `${ORIGIN}/#organization`,
@@ -55,7 +57,7 @@ export function entityNodes() {
       "@id": IDENTITY.organization,
       name: "糖糖 TONG TONG",
       url: `${ORIGIN}/`,
-      sameAs: [SITE.channel],
+      sameAs: SOCIAL_PROFILES,
     },
     {
       "@type": "Person",
@@ -64,13 +66,15 @@ export function entityNodes() {
       alternateName: "糖糖",
       url: `${ORIGIN}/`,
       description: "糖糖——住在雨聲裡的虛擬歌手，用日文唱未說出口的心事，用廣東話說日常。",
+      jobTitle: "虛擬歌手・原創角色",
+      knowsAbout: ["AI 音樂影像", "角色一致性", "鏡頭設計", "AI 歌聲", "網站製作"],
       image: {
         "@type": "ImageObject",
         url: `${ORIGIN}/assets/images/og-image.jpg`,
         width: 1200,
         height: 630,
       },
-      sameAs: [SITE.channel],
+      sameAs: SOCIAL_PROFILES,
     },
   ];
 }
@@ -148,7 +152,7 @@ export function blogPostingNode(post) {
       "@id": IDENTITY.organization,
       name: "糖糖 TONG TONG",
       url: `${ORIGIN}/`,
-      sameAs: [SITE.channel],
+      sameAs: SOCIAL_PROFILES,
     },
     image: [absolute(post.cover)],
     keywords: post.tags.join(", "),
@@ -158,6 +162,18 @@ export function blogPostingNode(post) {
     isAccessibleForFree: true,
     isPartOf: { "@id": IDENTITY.blog },
     breadcrumb: { "@id": `${url}#breadcrumb` },
+  };
+}
+
+export function faqPageNode(url, faq) {
+  return {
+    "@type": "FAQPage",
+    "@id": `${url}#faq`,
+    mainEntity: faq.map((entry) => ({
+      "@type": "Question",
+      name: entry.q,
+      acceptedAnswer: { "@type": "Answer", text: entry.a },
+    })),
   };
 }
 

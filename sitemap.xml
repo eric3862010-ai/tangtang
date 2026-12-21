@@ -33,6 +33,14 @@
     </image:image>
   </url>
   <url>
+    <loc>https://tangtangtongtong.ai/about/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/about-umbrella-1400.webp</image:loc>
+      <image:caption>透明雨傘下，糖糖以側臉望向雨夜的街頭。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://tangtangtongtong.ai/works/</loc>
     <lastmod>2026-12-21</lastmod>
     <image:image>
@@ -84,19 +92,27 @@
     <loc>https://tangtangtongtong.ai/blog/</loc>
     <lastmod>2026-12-21</lastmod>
     <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/film-poster-1600.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://tangtangtongtong.ai/assets/images/hero-rain-1800.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tangtangtongtong.ai/assets/images/world-memory-1600.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tangtangtongtong.ai/assets/images/film-poster-1600.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://tangtangtongtong.ai/assets/images/post-mosaic-demo-1600.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tangtangtongtong.ai/blog/ai-mv-production-guide/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/film-poster-1600.webp</image:loc>
+      <image:caption>《雨の街で》完成版劇照：糖糖撐著透明雨傘，在雨夜抬起頭。</image:caption>
     </image:image>
   </url>
   <url>

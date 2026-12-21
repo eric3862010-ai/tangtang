@@ -13,7 +13,9 @@
     "seo:audit:live": "node scripts/seo-audit.mjs --live",
     "seo:audit:report": "node scripts/seo-audit.mjs --report",
     "seo:indexnow": "node scripts/seo-indexnow.mjs",
-    "seo:postdeploy": "node scripts/seo-audit.mjs --live --wait-for-deploy --report && node scripts/seo-indexnow.mjs --wait"
+    "seo:postdeploy": "node scripts/seo-audit.mjs --live --wait-for-deploy --report && node scripts/seo-indexnow.mjs --wait",
+    "seo:gsc": "node scripts/seo-gsc.mjs",
+    "seo:gsc:report": "node scripts/seo-gsc.mjs --report"
   },
   "dependencies": {
     "marked": "18.4.2",

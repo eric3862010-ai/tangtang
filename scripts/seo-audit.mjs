@@ -259,6 +259,7 @@ function internalPaths(doc) {
 
 const EXPECTED_SCHEMA = (pathname) => {
   if (pathname === "/") return ["WebSite", "Organization", "Person", "WebPage", "VideoObject"];
+  if (pathname === "/about/") return ["AboutPage", "BreadcrumbList", "Person"];
   if (pathname === "/blog/") return ["CollectionPage", "Blog"];
   if (pathname === "/works/") return ["CollectionPage", "ItemList"];
   if (/^\/blog\/[^/]+\/$/.test(pathname)) return ["BlogPosting", "BreadcrumbList"];
@@ -272,6 +273,7 @@ const REQUIRED_FIELDS = {
   VideoObject: ["name", "thumbnailUrl", "uploadDate"],
   WebSite: ["name", "url"],
   Person: ["name"],
+  AboutPage: ["name", "url"],
   ItemList: ["itemListElement"],
   ImageGallery: ["image"],
 };

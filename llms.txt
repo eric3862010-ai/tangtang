@@ -6,12 +6,14 @@
 ## 主要頁面
 
 - [首頁](https://tangtangtongtong.ai/): 簡介、音樂影像《雨の街で》與最新教學
+- [關於糖糖與這個網站](https://tangtangtongtong.ai/about/): 糖糖是誰、網站內容、資料來源與最後更新
 - [原創作品](https://tangtangtongtong.ai/works/): 音樂影像、75 秒直式精華、影像集與街場故事
 - [雨夜，一個人。影像集](https://tangtangtongtong.ai/works/rain-night-vol-01/): 六張《雨の街で》完成版定格
 - [Blog 教室](https://tangtangtongtong.ai/blog/): AI 音樂影像、角色一致性、聲音與網站製作的實戰筆記
 
 ## 糖糖教室文章
 
+- [AI MV 製作完整指南：《雨の街で》由歌到完成版](https://tangtangtongtong.ai/blog/ai-mv-production-guide/): 由一首歌到 3:58.87 的一鏡到底：《雨の街で》由分鏡、角色一致、鏡頭 previz、生成、剪接，到網站播放的完整流程，串連 5 篇實戰教學。
 - [《雨の街で》初稿：由一首歌到 52 個鏡頭，再到一鏡到底](https://tangtangtongtong.ai/blog/rainy-street-mv-breakdown/): 先有 52 個鏡頭、兩個世界的初稿，才有 00:26 起一鏡到底的完成版。這篇拆開初稿的製作流程，現在可以重溫初稿完整版，以及睇初稿 vs 完成版的全長對照。
 - [同一個糖糖，點樣唔換樣？角色一致性的 6 個實戰規則](https://tangtangtongtong.ai/blog/same-tangtang-character-consistency/): 不是一句 magic prompt，而是一組減少變數的規則：同一個身份、同一組記憶點、同一個世界觀、同一套檢查方法。附 Higgsfield Soul ID B_JP 的實際資料、參考圖與收片檢查板。
 - [1.05 GB 的 4K MV，怎樣變成 37 MB 的網站影片？](https://tangtangtongtong.ai/blog/mv-to-web-720p/): 把 4K 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。
@@ -36,3 +38,4 @@
 - [Sitemap](https://tangtangtongtong.ai/sitemap.xml)
 - [Atom Feed](https://tangtangtongtong.ai/blog/feed.xml)
 - [YouTube](https://www.youtube.com/@tangtang.tongtong)
+- [Instagram](https://www.instagram.com/tangtang.tongtong/)

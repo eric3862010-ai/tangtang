@@ -56,7 +56,7 @@ class TextExtractor(HTMLParser):
 
 def page_text() -> str:
     html_files = [ROOT / "index.html"]
-    for folder in ("blog", "works"):
+    for folder in ("blog", "works", "about"):
         directory = ROOT / folder
         if directory.exists():
             html_files += sorted(directory.rglob("*.html"))
