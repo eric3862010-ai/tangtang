@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-21T16:30:00+08:00",
+  "title": "Design System: 糖糖 TONG TONG — Personal Home",
+  "extensions": {
+    "colorMeta": {
+      "midnight-ink": {
+        "role": "primary",
+        "displayName": "Midnight Ink",
+        "canonical": "#0b1825",
+        "roleDescription": "Night field, ink buttons, body text on paper.",
+        "tonalRamp": [
+          "#111f2c",
+          "#1c3e5f",
+          "#2b5d90",
+          "#397dc0",
+          "#669cd2",
+          "#97bbe0",
+          "#c7dbee",
+          "#f8fafc"
+        ]
+      },
+      "sugar-pink": {
+        "role": "primary",
+        "displayName": "Sugar Pink",
+        "canonical": "#ff9fbb",
+        "roleDescription": "Emotional accent field, play disc, wavy underline, primary CTA.",
+        "tonalRamp": [
+          "#370614",
+          "#7c0024",
+          "#bb0036",
+          "#f90049",
+          "#ff3973",
+          "#ff779f",
+          "#ffb6cb",
+          "#fef6f8"
+        ]
+      },
+      "berry-text": {
+        "role": "primary",
+        "displayName": "Berry Text",
+        "canonical": "#982d50",
+        "roleDescription": "Emphasis copy and metadata on paper only.",
+        "tonalRamp": [
+          "#2c111a",
+          "#601c32",
+          "#902b4c",
+          "#c03965",
+          "#d26689",
+          "#e096af",
+          "#eec7d4",
+          "#fcf8f9"
+        ]
+      },
+      "rain-aqua": {
+        "role": "secondary",
+        "displayName": "Rain Aqua",
+        "canonical": "#a6e8e0",
+        "roleDescription": "Timestamps, film facts, focus rings on ink.",
+        "tonalRamp": [
+          "#102d2a",
+          "#19625a",
+          "#269487",
+          "#33c6b4",
+          "#62d6c8",
+          "#93e3d9",
+          "#c5f0eb",
+          "#f7fcfc"
+        ]
+      },
+      "ink-raised": {
+        "role": "tertiary",
+        "displayName": "Ink Raised",
+        "canonical": "#132a3b",
+        "roleDescription": "Raised night panel and photo backdrop.",
+        "tonalRamp": [
+          "#12202b",
+          "#1e435e",
+          "#2d648d",
+          "#3d86bc",
+          "#69a4cf",
+          "#98c0de",
+          "#c8dded",
+          "#f8fafc"
+        ]
+      },
+      "ink-hover": {
+        "role": "tertiary",
+        "displayName": "Ink Hover",
+        "canonical": "#1e3748",
+        "roleDescription": "Hover destination for ink actions.",
+        "tonalRamp": [
+          "#152129",
+          "#244357",
+          "#376584",
+          "#4986b0",
+          "#73a4c5",
+          "#9fc1d7",
+          "#ccddea",
+          "#f8fafc"
+        ]
+      },
+      "warm-paper": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "canonical": "#f4eee4",
+        "roleDescription": "Reading field, slates and ticket.",
+        "tonalRamp": [
+          "#292114",
+          "#584424",
+          "#856736",
+          "#b18a48",
+          "#c6a672",
+          "#d8c29f",
+          "#eadecb",
+          "#fcfaf8"
+        ]
+      },
+      "sugar-pink-soft": {
+        "role": "neutral",
+        "displayName": "Sugar Pink Soft",
+        "canonical": "#ffc6d5",
+        "roleDescription": "Hover state for sugar-pink actions.",
+        "tonalRamp": [
+          "#370613",
+          "#7c0021",
+          "#bb0031",
+          "#f90042",
+          "#ff396d",
+          "#ff779b",
+          "#ffb6c9",
+          "#fef6f8"
+        ]
+      },
+      "muted-on-paper": {
+        "role": "neutral",
+        "displayName": "Muted on Paper",
+        "canonical": "#42505c",
+        "roleDescription": "Secondary copy on paper.",
+        "tonalRamp": [
+          "#1b1f23",
+          "#343f48",
+          "#4e5e6d",
+          "#687e91",
+          "#8c9dac",
+          "#b0bcc6",
+          "#d5dbe1",
+          "#f9fafb"
+        ]
+      },
+      "muted-on-ink": {
+        "role": "neutral",
+        "displayName": "Muted on Ink",
+        "canonical": "#c6d2d8",
+        "roleDescription": "Secondary copy on ink.",
+        "tonalRamp": [
+          "#1a2023",
+          "#32424a",
+          "#4c636f",
+          "#658494",
+          "#89a2ae",
+          "#afbfc8",
+          "#d4dde1",
+          "#f9fafb"
+        ]
+      },
+      "rule-on-paper": {
+        "role": "neutral",
+        "displayName": "Rule on Paper",
+        "canonical": "rgba(11, 24, 37, 0.17)",
+        "roleDescription": "Profile and paper separators."
+      },
+      "rule-on-ink": {
+        "role": "neutral",
+        "displayName": "Rule on Ink",
+        "canonical": "rgba(244, 238, 228, 0.21)",
+        "roleDescription": "Chapter, facts and transcript rules."
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Section Display",
+        "purpose": "Two-line section headline; Chiron 900."
+      },
+      "hero-masthead": {
+        "displayName": "Hero Masthead",
+        "purpose": "The 糖糖 wordmark, once per page."
+      },
+      "hero-line": {
+        "displayName": "Hero Line",
+        "purpose": "The page promise; 雨裡 carries the only wavy underline."
+      },
+      "japanese-quote": {
+        "displayName": "Japanese Quote",
+        "purpose": "Lyrics, film title and ticket title in Shippori Mincho."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading copy on paper; 30–37em measure."
+      },
+      "small-label": {
+        "displayName": "Film Slate",
+        "purpose": "Condensed Latin metadata, durations and credits."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Photo captions and small factual metadata."
+      }
+    },
+    "shadows": [
+      {
+        "name": "action-sugar",
+        "value": "0 12px 26px rgba(0, 0, 0, 0.22)",
+        "purpose": "Lift under sugar-pink primary action on ink."
+      },
+      {
+        "name": "action-ink",
+        "value": "0 14px 26px rgba(11, 24, 37, 0.16)",
+        "purpose": "Lift under ink primary action on pink."
+      },
+      {
+        "name": "header-scroll",
+        "value": "0 12px 30px rgba(11, 24, 37, 0.08)",
+        "purpose": "Sticky header after 14px scroll."
+      },
+      {
+        "name": "loose-slate",
+        "value": "0 16px 32px rgba(0, 0, 0, 0.24)",
+        "purpose": "Hero caption slate."
+      },
+      {
+        "name": "reading-lift",
+        "value": "0 30px 64px rgba(11, 24, 37, 0.22)",
+        "purpose": "Profile portrait on paper."
+      },
+      {
+        "name": "screen",
+        "value": "0 32px 74px rgba(0, 0, 0, 0.36)",
+        "purpose": "Film player shell on ink."
+      },
+      {
+        "name": "play-disc",
+        "value": "0 18px 40px rgba(0, 0, 0, 0.34)",
+        "purpose": "Play disc floating on a still."
+      },
+      {
+        "name": "compare",
+        "value": "0 30px 72px rgba(11, 24, 37, 0.24)",
+        "purpose": "Compare frame on sugar pink."
+      },
+      {
+        "name": "drag-handle",
+        "value": "0 10px 24px rgba(11, 24, 37, 0.32)",
+        "purpose": "Drag handle on a still."
+      },
+      {
+        "name": "lyric-figure",
+        "value": "0 26px 58px rgba(11, 24, 37, 0.18)",
+        "purpose": "Lyric portrait on paper."
+      },
+      {
+        "name": "programme-print",
+        "value": "0 30px 60px rgba(0, 0, 0, 0.32)",
+        "purpose": "Rotated Side B print."
+      },
+      {
+        "name": "programme-small",
+        "value": "0 22px 44px rgba(0, 0, 0, 0.34)",
+        "purpose": "Small overlapping Side B print."
+      },
+      {
+        "name": "ticket",
+        "value": "0 30px 60px rgba(11, 24, 37, 0.24)",
+        "purpose": "Closing memento ticket on sugar pink."
+      },
+      {
+        "name": "toast",
+        "value": "0 16px 36px rgba(0, 0, 0, 0.25)",
+        "purpose": "Clipboard / share confirmation pill."
+      },
+      {
+        "name": "mobile-menu",
+        "value": "0 20px 36px rgba(11, 24, 37, 0.10)",
+        "purpose": "Open navigation panel under 960px."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-editorial",
+        "value": "cubic-bezier(0.22, 0.72, 0.24, 1)",
+        "purpose": "Default reveal, hover lift and lyric entrance easing."
+      },
+      {
+        "name": "micro-state",
+        "value": "0.2s–0.25s ease",
+        "purpose": "Colour and border changes on links, buttons and tabs."
+      },
+      {
+        "name": "scroll-reveal",
+        "value": "0.85s ease-editorial, optional var(--delay)",
+        "purpose": "Quiet upward reveal, skipped when prefers-reduced-motion is set."
+      },
+      {
+        "name": "lyric-swap",
+        "value": "0.5s ease-editorial",
+        "purpose": "One lyric exit/enter per user choice."
+      },
+      {
+        "name": "stamp-spin",
+        "value": "36s linear infinite",
+        "purpose": "Slow rotation of the hero circular seal; disabled for reduced motion."
+      },
+      {
+        "name": "equalizer",
+        "value": "1.15s ease-in-out infinite alternate",
+        "purpose": "Five-bar playing indicator in hero foot; disabled for reduced motion."
+      },
+      {
+        "name": "play-hover",
+        "value": "0.35s ease-editorial",
+        "purpose": "Play disc scales to 1.06 on hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1180px",
+        "purpose": "Slightly compact header and hero minimum heights."
+      },
+      {
+        "name": "tablet",
+        "value": "960px",
+        "purpose": "Single-column editorial layouts; menu trigger; hero art above copy; sticky header 68px."
+      },
+      {
+        "name": "phone",
+        "value": "660px",
+        "purpose": "Single-column chapters/facts, 4:5 compare, stacked actions; header 64px."
+      },
+      {
+        "name": "narrow",
+        "value": "370px",
+        "purpose": "Tightest display and lyric sizes."
+      },
+      {
+        "name": "compact",
+        "value": "340px",
+        "purpose": "Reduce hero art height so primary action stays in a 320×568 fold."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Sugar Primary Button",
+      "kind": "button",
+      "refersTo": "button-sugar",
+      "description": "The one loud action on an ink or paper field.",
+      "html": "<a class=\"ds-btn ds-btn--sugar\" href=\"#film\"><span>看《雨の街で》</span><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8.2 5.2v13.6L19 12 8.2 5.2Z\" fill=\"currentColor\"/></svg></a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border:1.5px solid transparent;border-radius:999px;font:700 16px/1.2 \"Noto Sans TC\",\"PingFang TC\",sans-serif;text-decoration:none;white-space:nowrap;transition:transform .25s cubic-bezier(.22,.72,.24,1),background-color .25s ease}.ds-btn:hover{transform:translateY(-2px)}.ds-btn:focus-visible{outline:3px solid #a6e8e0;outline-offset:4px}.ds-btn--sugar{background:#ff9fbb;color:#0b1825;box-shadow:0 12px 26px rgba(0,0,0,.22)}.ds-btn--sugar:hover{background:#ffc6d5}"
+    },
+    {
+      "name": "Ink Primary Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "The main action when the field is sugar pink.",
+      "html": "<a class=\"ds-btn ds-btn--ink\" href=\"#film\">再看《雨の街で》 <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8.2 5.2v13.6L19 12 8.2 5.2Z\" fill=\"currentColor\"/></svg></a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border:1.5px solid transparent;border-radius:999px;font:700 16px/1.2 \"Noto Sans TC\",\"PingFang TC\",sans-serif;text-decoration:none;white-space:nowrap;transition:transform .25s cubic-bezier(.22,.72,.24,1),background-color .25s ease}.ds-btn:hover{transform:translateY(-2px)}.ds-btn:focus-visible{outline:3px solid #a6e8e0;outline-offset:4px}.ds-btn--ink{background:#0b1825;color:#f4eee4;box-shadow:0 14px 26px rgba(11,24,37,.16)}.ds-btn--ink:hover{background:#1e3748}.ds-btn--ink:focus-visible{outline-color:#0b1825}"
+    },
+    {
+      "name": "Mode Toggle",
+      "kind": "button",
+      "refersTo": "mode-toggle-active",
+      "description": "Programme tabs inside the film player; controlled by aria-pressed.",
+      "html": "<div class=\"ds-modes\" role=\"group\" aria-label=\"選擇影片版本\"><button type=\"button\" class=\"ds-mode\" aria-pressed=\"false\">完整版 <span>3:53</span></button><button type=\"button\" class=\"ds-mode ds-mode--active\" aria-pressed=\"true\">75 秒精華 <span>9:16</span></button></div>",
+      "css": ".ds-modes{display:inline-flex;gap:4px;padding:4px;border:1px solid rgba(244,238,228,.21);border-radius:999px;background:#0b1825}.ds-mode{display:inline-flex;align-items:center;gap:7px;min-height:37px;padding:0 15px;border:0;border-radius:999px;background:transparent;color:#c6d2d8;font:500 13px/1.2 \"Noto Sans TC\",sans-serif}.ds-mode span{font-family:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;font-size:15px;font-weight:600;letter-spacing:.04em}.ds-mode:hover{color:#f4eee4}.ds-mode--active{background:#f4eee4;color:#0b1825}.ds-mode:focus-visible{outline:3px solid #a6e8e0;outline-offset:3px}"
+    },
+    {
+      "name": "Chapter Jump",
+      "kind": "button",
+      "refersTo": "chapter-jump",
+      "description": "Square film-slate buttons that seek the trailer/film.",
+      "html": "<div class=\"ds-chapters\"><button type=\"button\" class=\"ds-chapter\"><span>00:57</span>金色的回憶</button><button type=\"button\" class=\"ds-chapter\"><span>02:32</span>雨越下越大</button></div>",
+      "css": ".ds-chapters{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:620px}.ds-chapter{display:flex;align-items:center;gap:12px;min-height:48px;padding:9px 13px;border:1px solid rgba(244,238,228,.21);border-radius:2px;background:transparent;color:#f4eee4;font:500 13.5px/1.4 \"Noto Sans TC\",sans-serif;text-align:left}.ds-chapter span{color:#a6e8e0;font-family:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;font-size:15px;font-weight:700;letter-spacing:.04em}.ds-chapter:hover{border-color:#a6e8e0;background:rgba(244,238,228,.07)}.ds-chapter:focus-visible{outline:3px solid #a6e8e0;outline-offset:3px}"
+    },
+    {
+      "name": "Weather Comparison",
+      "kind": "custom",
+      "description": "Signature draggable rain-night × warm-memory frame; real range input overlaid transparently. Placeholder colour fields stand in for two photographs.",
+      "html": "<div class=\"ds-compare\" style=\"--split:62%\"><span class=\"ds-compare__warm\" aria-hidden=\"true\"></span><span class=\"ds-compare__line\" aria-hidden=\"true\"></span><span class=\"ds-compare__handle\" aria-hidden=\"true\">‹ ›</span><input class=\"ds-compare__range\" type=\"range\" min=\"0\" max=\"100\" value=\"62\" aria-label=\"拖動比較雨夜與暖金回憶\"></div>",
+      "css": ".ds-compare{position:relative;aspect-ratio:16/9;overflow:hidden;border:1px solid rgba(11,24,37,.38);background:linear-gradient(110deg,#0b1825,#285164 54%,#a6e8e0);box-shadow:0 30px 72px rgba(11,24,37,.24);--split:50%}.ds-compare__warm{position:absolute;inset:0;background:linear-gradient(110deg,#5f4431,#c59361 62%,#f4d09e);clip-path:inset(0 calc(100% - var(--split)) 0 0)}.ds-compare__line{position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:#f4eee4;box-shadow:0 0 0 1px rgba(11,24,37,.28);transform:translateX(-1px)}.ds-compare__handle{position:absolute;top:50%;left:var(--split);display:grid;place-items:center;width:50px;height:50px;border:2px solid #f4eee4;border-radius:50%;background:#0b1825;color:#f4eee4;font:700 20px/1 sans-serif;transform:translate(-50%,-50%)}.ds-compare__range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}.ds-compare:focus-within{outline:3px solid #0b1825;outline-offset:5px}.ds-compare__range:focus-visible{outline:none}"
+    },
+    {
+      "name": "Lyric Browser",
+      "kind": "custom",
+      "description": "One lyric exchange at a time in upright Mincho, with circular arrows and underlined text actions.",
+      "html": "<div class=\"ds-lyric\"><div class=\"ds-lyric__copy\"><p class=\"ds-lyric__jp\" lang=\"ja\">雨の街で<br>君を待ってた</p><p class=\"ds-lyric__zh\">在雨中的街道，我一直等著你。</p></div><div class=\"ds-lyric__controls\"><button class=\"ds-lyric__arrow\" type=\"button\" aria-label=\"上一句歌詞\">←</button><span class=\"ds-lyric__count\">01 / 06</span><button class=\"ds-lyric__arrow\" type=\"button\" aria-label=\"下一句歌詞\">→</button><button class=\"ds-lyric__text\" type=\"button\">替我選一句</button></div></div>",
+      "css": ".ds-lyric{max-width:760px;background:#f4eee4;color:#0b1825;font-family:\"Noto Sans TC\",\"PingFang TC\",sans-serif}.ds-lyric__jp{margin:0 0 22px;font:700 clamp(2.1rem,4vw,4.1rem)/1.38 \"Shippori Mincho\",\"Hiragino Mincho ProN\",serif}.ds-lyric__zh{margin:0 0 28px;font-size:19px;line-height:1.8;color:#0b1825}.ds-lyric__controls{display:flex;align-items:center;gap:13px;padding-top:20px;border-top:1px solid rgba(11,24,37,.17)}.ds-lyric__arrow{display:grid;place-items:center;width:44px;height:44px;border:1px solid #0b1825;border-radius:50%;background:transparent;color:#0b1825}.ds-lyric__arrow:hover{background:#0b1825;color:#f4eee4}.ds-lyric__count{min-width:64px;font:600 20px/1 \"Barlow Condensed\",\"Arial Narrow\",sans-serif;letter-spacing:.06em;text-align:center}.ds-lyric__text{margin-left:auto;padding:0 0 4px;border:0;border-bottom:1px solid #0b1825;background:transparent;color:#0b1825;font:500 13.5px/1.45 \"Noto Sans TC\",sans-serif}.ds-lyric__text:hover{color:#982d50;border-color:#982d50}.ds-lyric button:focus-visible{outline:3px solid #982d50;outline-offset:4px}"
+    },
+    {
+      "name": "Closing Ticket",
+      "kind": "card",
+      "description": "The rotated warm-paper memento in the closing field.",
+      "html": "<div class=\"ds-ticket\"><div class=\"ds-ticket__head\"><span>TONG TONG</span><span>FILM / 2026</span></div><div class=\"ds-ticket__jp\" lang=\"ja\">雨の街で</div><div class=\"ds-ticket__name\">糖糖</div><div class=\"ds-ticket__perf\" aria-hidden=\"true\"></div><div class=\"ds-ticket__foot\"><span>一場雨 · 兩種天氣</span><span>3:53</span></div></div>",
+      "css": ".ds-ticket{box-sizing:border-box;width:min(100%,500px);padding:32px;border:1px solid #0b1825;background:#f4eee4;color:#0b1825;box-shadow:0 30px 60px rgba(11,24,37,.24);transform:rotate(3.2deg);font-family:\"Noto Sans TC\",\"PingFang TC\",sans-serif}.ds-ticket__head,.ds-ticket__foot{display:flex;justify-content:space-between;gap:20px;font-family:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;font-weight:600;letter-spacing:.08em}.ds-ticket__head{padding-bottom:12px;border-bottom:1px solid #0b1825;font-size:14px;font-weight:700;letter-spacing:.12em}.ds-ticket__jp{padding-top:26px;font:700 clamp(2.7rem,5.4vw,4.9rem)/1.12 \"Shippori Mincho\",\"Hiragino Mincho ProN\",serif}.ds-ticket__name{padding-top:12px;color:#982d50;font:900 30px/1.2 \"Chiron GoRound TC\",\"PingFang TC\",sans-serif;letter-spacing:.08em}.ds-ticket__perf{margin:28px 0 11px;padding-top:10px;border-top:1px dashed rgba(11,24,37,.48)}.ds-ticket__foot{font-size:17px}"
+    },
+    {
+      "name": "Brand Lockup",
+      "kind": "nav",
+      "description": "Chiron 糖糖, condensed TONG TONG and one raised berry dot.",
+      "html": "<a class=\"ds-brand\" href=\"#top\" aria-label=\"糖糖 TONG TONG\"><span class=\"ds-brand__name\">糖糖</span><span class=\"ds-brand__latin\">TONG TONG</span><span class=\"ds-brand__dot\" aria-hidden=\"true\"></span></a>",
+      "css": ".ds-brand{display:inline-flex;align-items:baseline;gap:9px;color:#0b1825;text-decoration:none}.ds-brand__name{font:900 30px/1 \"Chiron GoRound TC\",\"PingFang TC\",sans-serif;letter-spacing:-.04em}.ds-brand__latin{font:700 14px/1 \"Barlow Condensed\",\"Arial Narrow\",sans-serif;letter-spacing:.15em}.ds-brand__dot{width:7px;height:7px;border-radius:50%;background:#982d50;transform:translateY(-10px)}.ds-brand:focus-visible{outline:3px solid #982d50;outline-offset:5px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Midnight Film Programme",
+    "overview": "This is a personal home for a virtual singer who exists between two weather conditions: a neon-lit rain night and a warm-gold memory. The interface behaves like a late-night film programme folded into a record sleeve — a poster first, then a programme of listening, reading and looking. Photographs carry the atmosphere; type carries the point of view. The reader should feel they have walked past a glowing cinema window, not opened a template.\n\nThe system moves between full-bleed ink photo plates and generous warm-paper reading spreads. Sugar pink is the emotional punctuation: the wavy underline beneath 雨裡, the play button, whole fields for the compare and share rituals. Cool rain-aqua is reserved for timestamps, credits and the quiet \"now showing\" thread. Corners, rules and captions borrow from printed programme ephemera; the video and comparison slider are the two places where the page becomes properly tactile. Nothing glassy, no luminous gradient headline, no rounded card grid.",
+    "keyCharacteristics": [
+      "Ink and warm paper as weather cuts, not a light/dark theme switch.",
+      "Rounded Chiron display against upright Shippori Mincho for quoted Japanese.",
+      "Asymmetric film spreads with square photographic edges, cream borders and rotated paper captions.",
+      "Motion lives in the stamp, equalizer, reveal and lyric swap; the reading surface stays calm.",
+      "Every action is a real manipulation: play, seek, drag, pick, copy, share."
+    ],
+    "rules": [
+      {
+        "name": "The Weather-Cut Rule",
+        "body": "Colours own whole regions: ink is the film theatre, paper is the reading room, sugar pink is the moment for feeling and sharing. Do not scatter accent glows or tinted cards across a neutral field.",
+        "section": "colors"
+      },
+      {
+        "name": "The Berry-on-Paper Rule",
+        "body": "Berry is always text or a small detail on paper. If a detail needs to be pink at full field scale, it is Sugar Pink with ink text. Contrast is checked before a colour is used as text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Voices Rule",
+        "body": "Chinese display copy is rounded gothic; Japanese quoted song text is upright Mincho. Do not set Mincho as body copy, and do not set a Japanese lyric in Chiron to make it \"match\".",
+        "section": "typography"
+      },
+      {
+        "name": "The Upright Rule",
+        "body": "No italic display type and no gradient text. Emphasis comes from size, colour and one authorised wavy underline on 雨裡.",
+        "section": "typography"
+      },
+      {
+        "name": "The Poster-First Rule",
+        "body": "The first viewport is one composition, not a navigation dashboard. At 390×844 the primary action must finish above the fold; the hero is allowed to compress at very short 320px screens, never to lose its action.",
+        "section": "layout"
+      },
+      {
+        "name": "The Neutral Shadow Rule",
+        "body": "Every shadow keeps a visible downward offset and uses ink or neutral black. A coloured blur behind a control is decoration and is not part of this world.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Round-the-Action Rule",
+        "body": "Pills and circles belong to actions, seals and play discs. Do not round editorial photographs, chapters, facts or the ticket.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do use the weather-cut fields at section scale: ink, paper and sugar pink each own a full region.",
+      "Do let photographs run edge-to-edge or fill their plate; use real production stills and write their provenance in CREDITS.md.",
+      "Do give every pressable object a visible hover and focus state; keep the 3px outline and offset intact.",
+      "Do keep the page readable with JavaScript off: all lyrics and captions are in HTML and the video falls back to native controls.",
+      "Do label character-setting facts (e.g. 設定年齡 22) and quote source copy rather than inventing social proof.",
+      "Do honour prefers-reduced-motion: no equalizer, stamp spin, lyric fade or scroll transition."
+    ],
+    "donts": [
+      "Don't add a new accent hue or turn sugar pink into a glowing shadow; the palette is ink, paper, sugar, aqua and berry only.",
+      "Don't put display headings into rounded cards or repeat a three-card icon grid from a generic landing template.",
+      "Don't use gradient-filled text, glass panels, neon glow edges, hard offset block shadows or emoji as interface icons.",
+      "Don't autoplay the film, auto-run the ticker, or hide essential copy until an entrance animation completes.",
+      "Don't make the reference site's exact blue/lime palette, its copy, or its offers the visual system; it is a craft bar, not the brand.",
+      "Don't use Mincho for long Chinese paragraphs or italic display type."
+    ]
+  }
+}

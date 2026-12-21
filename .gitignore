@@ -1,0 +1,12 @@
+# local tooling and build raw (the site itself has no build step)
+.cache/
+node_modules/
+.DS_Store
+.tmp-tt/
+
+# Impeccable working artefacts that are not part of the published site
+.impeccable/review/
+.impeccable/build/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/live/
