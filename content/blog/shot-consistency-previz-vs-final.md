@@ -2,12 +2,13 @@
 title: "鏡頭一致性：8 段 previz vs 生成，每格約 30 秒"
 slug: "shot-consistency-previz-vs-final"
 date: "2026-12-21"
+updated: "2026-12-22"
 order: 5
 category: "鏡頭設計"
-tags: ["鏡頭一致", "Previz", "Seedance 2.5", "Topaz", "Upscale", "Lanczos"]
+tags: ["鏡頭一致", "Previz", "Seedance 2.5", "Topaz", "Upscale", "Lanczos", "ComfyUI", "ReCaVSR"]
 cover: "assets/images/previz-vs-final-cover-1600.webp"
 coverAlt: "《雨の街で》鏡頭一致性比較：左邊是 3D previz 白模，右邊是 Seedance 2.5 生成完成版。"
-summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale 和四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K）。"
+summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale、四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K），加測 ComfyUI ReCaVSR 本地 upscale。"
 ---
 
 > 角色一致是同一張臉；鏡頭一致是同一條街、同一個方向、同一個速度。
@@ -202,6 +203,49 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
 </figure>
 
 **結論：唔係愈清愈好。** Starlight Precise 2.5 的確最銳，但佢會重畫細節 —— 當時 C5 用 Starlight 4K 之後，樣貌有少少變，最後我哋將 A、E3、F5、G6 重出成 4K native；A0、B2、C5、D3 才保留 Starlight 2.5 版本。Lanczos 同普通 Topaz 最安全，但唔會返到 4K 的細節；Seedance 4K native 唔係 upscale，係重新生成一個新 take。VOSR 2.0 只是 1× 局部細節 pass（仍然 480p），所以不在呢組 4K upscale 方法入面。
+
+
+## 加測：ComfyUI + ReCaVSR 本地 upscale
+
+除咗上面嘅四個 4K 做法，2026-12-14 亦用 **ComfyUI + ComfyUI-ReCaVSR v2.0.0** 做過本地 upscale 測試：Windows RTX 4070 SUPER 12GB、ComfyUI 0.48.2，輸入係 D3 開頭 6 秒（854×480、24fps、146 幀，無聲）——係另一段，唔係上面 A0 30 秒那一條，亦唔係最後 4K 剪接用嘅方法。
+
+同一段 6 秒、同一部 Windows：
+
+| 方法 | 輸出 | 時間 |
+|---|---|---:|
+| Lanczos 3×（baseline） | 2562×1440 | — |
+| Real-ESRGAN x4 → Lanczos 1440p | 2562×1440 | 180 秒 |
+| ComfyUI + ReCaVSR 3×（12GB workflow） | 2562×1440 | **50.1 秒**（包第一次 load 6.3GB model） |
+
+ReCaVSR 設定：`transformer_int8_convrot`、`scale 3.0`、`color_fix none`、seed 42、`flashdecoder`、`kernels fast`、`kv_offload true`、`encoder auto`。質素上，ReCaVSR 明顯更銳：頭髮絲、大褸織紋、雨傘骨、招牌結構都多咗 detail；Real-ESRGAN 就平滑、乾淨，但頭髮／布料偏「塑膠」，細節主要靠銳化。要留意 ReCaVSR 嘅 detail 係模型補出嚟：招牌細字會變「似字但唔係字」，面部微結構（鼻、眼、嘴角）都會有少少偏移，所以唔會當成原片真 detail，亦要逐段睇臉。
+
+<figure class="shot-compare" id="upscale-comfyui-reca-vsr">
+  <video controls playsinline preload="metadata" poster="../../assets/images/upscale-comfyui-reca-vsr-3up-960.webp" width="1920" height="404" aria-label="ComfyUI ReCaVSR upscale 比較：同一段 D3 6 秒，左邊 Lanczos 3×、中間 Real-ESRGAN x4 → 1440p、右邊 ComfyUI ReCaVSR 3×。">
+    <source src="../../assets/video/upscale-comfyui-reca-vsr-3up.mp4" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/upscale-comfyui-reca-vsr-3up.mp4">下載這段比較 MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">COMFYUI UPSCALE · D3 · 6s · 24fps · 無聲</span>
+    <strong class="shot-compare__title">Lanczos vs Real-ESRGAN vs ReCaVSR</strong>
+    <span class="shot-compare__note">左：Lanczos 3× baseline；中：Real-ESRGAN x4 → 1440p；右：ComfyUI ReCaVSR 3×（12GB workflow）。</span>
+    <span class="shot-compare__tech">三段都係 854×480 → 2562×1440 的同一段 6 秒 D3；Windows RTX 4070 SUPER 12GB、ComfyUI 0.48.2、ComfyUI-ReCaVSR v2.0.0。</span>
+  </figcaption>
+</figure>
+
+<figure class="shot-compare" id="upscale-comfyui-reca-vsr-face">
+  <video controls playsinline preload="metadata" poster="../../assets/images/upscale-comfyui-reca-vsr-face-960.webp" width="1600" height="748" aria-label="ComfyUI ReCaVSR 與 Real-ESRGAN 的面部 1:1 crop 比較：左邊 Real-ESRGAN，右邊 ReCaVSR。">
+    <source src="../../assets/video/upscale-comfyui-reca-vsr-face.mp4" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/upscale-comfyui-reca-vsr-face.mp4">下載這段比較 MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">COMFYUI UPSCALE · FACE 1:1 CROP · 6s · 24fps · 無聲</span>
+    <strong class="shot-compare__title">面部 1:1 crop：Real-ESRGAN｜ReCaVSR</strong>
+    <span class="shot-compare__note">左：Real-ESRGAN x4 → 1440p；右：ComfyUI ReCaVSR 3×。兩邊都係同一個 100% crop。</span>
+    <span class="shot-compare__tech">同上面同一段 D3 6 秒；用嚟睇頭髮、眼、鼻、嘴角同皮膚 texture 嘅分別。</span>
+  </figcaption>
+</figure>
+
+**4×／4K 補充**：同一個 Windows 12GB 卡再將 ReCaVSR scale 改 4.0，出到 3416×1920、70.1 秒；4.5（3843×2160）會 CUDA out of memory。Mac Studio 64GB 嘅 ReCaVSR app 就真係出到 3842×2160，但要 590 秒。呢啲都係 2026-12-14 嘅本地測試，最後 4K cut 冇用 ReCaVSR；上面四種才係 final 前嘅候選。
 
 ## 看片時對什麼
 

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content="tangtang-content-builder" />
     <title>鏡頭一致性：8 段 previz vs 生成，每格約 30 秒｜糖糖教室</title>
-    <meta name="description" content="角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale 和四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K）。" />
+    <meta name="description" content="角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale、四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K），加測 ComfyUI ReCaVSR 本地 upscale。" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="author" content="糖糖 TONG TONG" />
     <meta name="theme-color" content="#0b1825" />
@@ -17,14 +17,14 @@
     <meta property="og:site_name" content="糖糖 TONG TONG" />
     <meta property="og:locale" content="zh_HK" />
     <meta property="og:title" content="鏡頭一致性：8 段 previz vs 生成，每格約 30 秒｜糖糖教室" />
-    <meta property="og:description" content="角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale 和四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K）。" />
+    <meta property="og:description" content="角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale、四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K），加測 ComfyUI ReCaVSR 本地 upscale。" />
     <meta property="og:image" content="https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp" />
     <meta property="og:image:width" content="1600" />
     <meta property="og:image:height" content="900" />
     <meta property="og:image:alt" content="《雨の街で》鏡頭一致性比較：左邊是 3D previz 白模，右邊是 Seedance 2.5 生成完成版。" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="鏡頭一致性：8 段 previz vs 生成，每格約 30 秒｜糖糖教室" />
-    <meta name="twitter:description" content="角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale 和四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K）。" />
+    <meta name="twitter:description" content="角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale、四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K），加測 ComfyUI ReCaVSR 本地 upscale。" />
     <meta name="twitter:image" content="https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp" />
     <meta name="twitter:image:alt" content="《雨の街で》鏡頭一致性比較：左邊是 3D previz 白模，右邊是 Seedance 2.5 生成完成版。" />
     <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
@@ -37,9 +37,9 @@
     </script>
     <script src="../../app.js" defer></script>
     <script src="../../content.js" defer></script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tangtangtongtong.ai/#website","url":"https://tangtangtongtong.ai/","name":"糖糖 TONG TONG","alternateName":"糖糖教室","description":"糖糖 TONG TONG 的個人網站：音樂影像、原創作品、糖糖教室 Blog 教學。","inLanguage":"zh-Hant-HK","publisher":{"@id":"https://tangtangtongtong.ai/#organization"}},{"@type":"Organization","@id":"https://tangtangtongtong.ai/#organization","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/","sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/","https://www.threads.com/@tangtang.tongtong","https://www.skool.com/tong-tong-lab-2945/about"]},{"@type":"Person","@id":"https://tangtangtongtong.ai/#person","name":"糖糖 TONG TONG","alternateName":"糖糖","url":"https://tangtangtongtong.ai/","description":"糖糖——住在雨聲裡的虛擬歌手，用日文唱未說出口的心事，用廣東話說日常。","jobTitle":"虛擬歌手・原創角色","knowsAbout":["AI 音樂影像","角色一致性","鏡頭設計","AI 歌聲","網站製作"],"image":{"@type":"ImageObject","url":"https://tangtangtongtong.ai/assets/images/og-image.jpg","width":1200,"height":630},"sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/","https://www.threads.com/@tangtang.tongtong","https://www.skool.com/tong-tong-lab-2945/about"]},{"@type":"WebPage","@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#webpage","url":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/","name":"鏡頭一致性：8 段 previz vs 生成，每格約 30 秒","description":"角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale 和四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K）。","inLanguage":"zh-Hant-HK","isPartOf":{"@id":"https://tangtangtongtong.ai/#website"},"about":{"@id":"https://tangtangtongtong.ai/#person"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp"},"breadcrumb":{"@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://tangtangtongtong.ai/"},{"@type":"ListItem","position":2,"name":"Blog 教室","item":"https://tangtangtongtong.ai/blog/"},{"@type":"ListItem","position":3,"name":"鏡頭一致性：8 段 previz vs 生成，每格約 30 秒","item":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/"}]},{"@type":"BlogPosting","@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#article","headline":"鏡頭一致性：8 段 previz vs 生成，每格約 30 秒","description":"角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale 和四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K）。","url":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/","mainEntityOfPage":{"@type":"WebPage","@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#webpage"},"datePublished":"2026-12-21T00:00:00+08:00","dateModified":"2026-12-21T00:00:00+08:00","inLanguage":"zh-Hant-HK","author":{"@type":"Person","@id":"https://tangtangtongtong.ai/#person","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/"},"publisher":{"@type":"Organization","@id":"https://tangtangtongtong.ai/#organization","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/","sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/","https://www.threads.com/@tangtang.tongtong","https://www.skool.com/tong-tong-lab-2945/about"]},"image":["https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp"],"keywords":"鏡頭一致, Previz, Seedance 2.5, Topaz, Upscale, Lanczos","articleSection":"鏡頭設計","wordCount":1985,"timeRequired":"PT15M","isAccessibleForFree":true,"isPartOf":{"@id":"https://tangtangtongtong.ai/blog/#blog"},"breadcrumb":{"@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#breadcrumb"}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tangtangtongtong.ai/#website","url":"https://tangtangtongtong.ai/","name":"糖糖 TONG TONG","alternateName":"糖糖教室","description":"糖糖 TONG TONG 的個人網站：音樂影像、原創作品、糖糖教室 Blog 教學。","inLanguage":"zh-Hant-HK","publisher":{"@id":"https://tangtangtongtong.ai/#organization"}},{"@type":"Organization","@id":"https://tangtangtongtong.ai/#organization","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/","sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/","https://www.threads.com/@tangtang.tongtong","https://www.skool.com/tong-tong-lab-2945/about"]},{"@type":"Person","@id":"https://tangtangtongtong.ai/#person","name":"糖糖 TONG TONG","alternateName":"糖糖","url":"https://tangtangtongtong.ai/","description":"糖糖——住在雨聲裡的虛擬歌手，用日文唱未說出口的心事，用廣東話說日常。","jobTitle":"虛擬歌手・原創角色","knowsAbout":["AI 音樂影像","角色一致性","鏡頭設計","AI 歌聲","網站製作"],"image":{"@type":"ImageObject","url":"https://tangtangtongtong.ai/assets/images/og-image.jpg","width":1200,"height":630},"sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/","https://www.threads.com/@tangtang.tongtong","https://www.skool.com/tong-tong-lab-2945/about"]},{"@type":"WebPage","@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#webpage","url":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/","name":"鏡頭一致性：8 段 previz vs 生成，每格約 30 秒","description":"角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale、四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K），加測 ComfyUI ReCaVSR 本地 upscale。","inLanguage":"zh-Hant-HK","isPartOf":{"@id":"https://tangtangtongtong.ai/#website"},"about":{"@id":"https://tangtangtongtong.ai/#person"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp"},"breadcrumb":{"@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://tangtangtongtong.ai/"},{"@type":"ListItem","position":2,"name":"Blog 教室","item":"https://tangtangtongtong.ai/blog/"},{"@type":"ListItem","position":3,"name":"鏡頭一致性：8 段 previz vs 生成，每格約 30 秒","item":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/"}]},{"@type":"BlogPosting","@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#article","headline":"鏡頭一致性：8 段 previz vs 生成，每格約 30 秒","description":"角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale、四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K），加測 ComfyUI ReCaVSR 本地 upscale。","url":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/","mainEntityOfPage":{"@type":"WebPage","@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#webpage"},"datePublished":"2026-12-21T00:00:00+08:00","dateModified":"2026-12-22T00:00:00+08:00","inLanguage":"zh-Hant-HK","author":{"@type":"Person","@id":"https://tangtangtongtong.ai/#person","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/"},"publisher":{"@type":"Organization","@id":"https://tangtangtongtong.ai/#organization","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/","sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/","https://www.threads.com/@tangtang.tongtong","https://www.skool.com/tong-tong-lab-2945/about"]},"image":["https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp"],"keywords":"鏡頭一致, Previz, Seedance 2.5, Topaz, Upscale, Lanczos, ComfyUI, ReCaVSR","articleSection":"鏡頭設計","wordCount":2462,"timeRequired":"PT18M","isAccessibleForFree":true,"isPartOf":{"@id":"https://tangtangtongtong.ai/blog/#blog"},"breadcrumb":{"@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#breadcrumb"}}]}</script>
     <meta property="article:published_time" content="2026-12-21T00:00:00+08:00" />
-    <meta property="article:modified_time" content="2026-12-21T00:00:00+08:00" />
+    <meta property="article:modified_time" content="2026-12-22T00:00:00+08:00" />
     <meta property="article:section" content="鏡頭設計" />
     <meta property="article:tag" content="鏡頭一致" />
     <meta property="article:tag" content="Previz" />
@@ -47,6 +47,8 @@
     <meta property="article:tag" content="Topaz" />
     <meta property="article:tag" content="Upscale" />
     <meta property="article:tag" content="Lanczos" />
+    <meta property="article:tag" content="ComfyUI" />
+    <meta property="article:tag" content="ReCaVSR" />
   </head>
   <body id="top">
     <a class="skip-link" href="#main-content">跳至主要內容</a>
@@ -119,11 +121,11 @@
             <div class="lesson-hero__meta">
               <span class="tag tag--category">鏡頭設計</span>
               <span>發佈 <time datetime="2026-12-21">2026.12.21</time></span>
-              <span>最後更新 <time datetime="2026-12-21">2026.12.21</time></span>
-              <span>約 15 分鐘</span>
+              <span>最後更新 <time datetime="2026-12-22">2026.12.22</time></span>
+              <span>約 18 分鐘</span>
             </div>
             <h1>鏡頭一致性：8 段 previz vs 生成，每格約 30 秒</h1>
-            <p class="lesson-hero__summary">角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale 和四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K）。</p>
+            <p class="lesson-hero__summary">角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale、四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K），加測 ComfyUI ReCaVSR 本地 upscale。</p>
             <p class="lesson-hero__byline">文／糖糖 TONG TONG · 糖糖教室</p>
           </div>
         </header>
@@ -136,7 +138,7 @@
 
             <details class="lesson-toc-inline">
               <summary>本文目錄 <span aria-hidden="true">＋</span></summary>
-              <nav aria-label="文章目錄（流動版）"><ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">先看數據：8 段、resolution、upscale</a></li><li class="toc-level-2"><a href="#sec-2">最後用什麼 upscale？</a></li><li class="toc-level-2"><a href="#sec-3">8 格逐段比較</a></li><li class="toc-level-2"><a href="#sec-4">有 upscale vs 冇 upscale</a></li><li class="toc-level-2"><a href="#sec-5">同場：四種 upscale 方法</a></li><li class="toc-level-2"><a href="#sec-6">看片時對什麼</a></li></ol></nav>
+              <nav aria-label="文章目錄（流動版）"><ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">先看數據：8 段、resolution、upscale</a></li><li class="toc-level-2"><a href="#sec-2">最後用什麼 upscale？</a></li><li class="toc-level-2"><a href="#sec-3">8 格逐段比較</a></li><li class="toc-level-2"><a href="#sec-4">有 upscale vs 冇 upscale</a></li><li class="toc-level-2"><a href="#sec-5">同場：四種 upscale 方法</a></li><li class="toc-level-2"><a href="#sec-6">加測：ComfyUI + ReCaVSR 本地 upscale</a></li><li class="toc-level-2"><a href="#sec-7">看片時對什麼</a></li></ol></nav>
             </details>
 
             <div class="prose" data-prose>
@@ -402,7 +404,58 @@
     <span class="shot-compare__tech">所有 panel 係同一格、同一秒、同一個 840×460 crop。無 upscale 是由 480p 的 187×102 原像素放大；4K 版直接取原像素。Seedance 2.5 · 854×480 輸入 · 24fps。</span>
   </figcaption>
 </figure><p><strong>結論：唔係愈清愈好。</strong> Starlight Precise 2.5 的確最銳，但佢會重畫細節 —— 當時 C5 用 Starlight 4K 之後，樣貌有少少變，最後我哋將 A、E3、F5、G6 重出成 4K native；A0、B2、C5、D3 才保留 Starlight 2.5 版本。Lanczos 同普通 Topaz 最安全，但唔會返到 4K 的細節；Seedance 4K native 唔係 upscale，係重新生成一個新 take。VOSR 2.0 只是 1× 局部細節 pass（仍然 480p），所以不在呢組 4K upscale 方法入面。</p>
-<h2 id="sec-6">看片時對什麼</h2>
+<h2 id="sec-6">加測：ComfyUI + ReCaVSR 本地 upscale</h2>
+<p>除咗上面嘅四個 4K 做法，2026-12-14 亦用 <strong>ComfyUI + ComfyUI-ReCaVSR v2.0.0</strong> 做過本地 upscale 測試：Windows RTX 4070 SUPER 12GB、ComfyUI 0.48.2，輸入係 D3 開頭 6 秒（854×480、24fps、146 幀，無聲）——係另一段，唔係上面 A0 30 秒那一條，亦唔係最後 4K 剪接用嘅方法。</p>
+<p>同一段 6 秒、同一部 Windows：</p>
+<section class="prose-table" aria-label="資料表 3" tabindex="0"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>輸出</th>
+<th class="align-right">時間</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Lanczos 3×（baseline）</td>
+<td>2562×1440</td>
+<td class="align-right">—</td>
+</tr>
+<tr>
+<td>Real-ESRGAN x4 → Lanczos 1440p</td>
+<td>2562×1440</td>
+<td class="align-right">180 秒</td>
+</tr>
+<tr>
+<td>ComfyUI + ReCaVSR 3×（12GB workflow）</td>
+<td>2562×1440</td>
+<td class="align-right"><strong>50.1 秒</strong>（包第一次 load 6.3GB model）</td>
+</tr>
+</tbody></table></section>
+<p>ReCaVSR 設定：<code>transformer_int8_convrot</code>、<code>scale 3.0</code>、<code>color_fix none</code>、seed 42、<code>flashdecoder</code>、<code>kernels fast</code>、<code>kv_offload true</code>、<code>encoder auto</code>。質素上，ReCaVSR 明顯更銳：頭髮絲、大褸織紋、雨傘骨、招牌結構都多咗 detail；Real-ESRGAN 就平滑、乾淨，但頭髮／布料偏「塑膠」，細節主要靠銳化。要留意 ReCaVSR 嘅 detail 係模型補出嚟：招牌細字會變「似字但唔係字」，面部微結構（鼻、眼、嘴角）都會有少少偏移，所以唔會當成原片真 detail，亦要逐段睇臉。</p>
+<figure class="shot-compare" id="upscale-comfyui-reca-vsr">
+  <video controls playsinline preload="metadata" poster="../../assets/images/upscale-comfyui-reca-vsr-3up-960.webp" width="1920" height="404" aria-label="ComfyUI ReCaVSR upscale 比較：同一段 D3 6 秒，左邊 Lanczos 3×、中間 Real-ESRGAN x4 → 1440p、右邊 ComfyUI ReCaVSR 3×。">
+    <source src="../../assets/video/upscale-comfyui-reca-vsr-3up.mp4" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/upscale-comfyui-reca-vsr-3up.mp4">下載這段比較 MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">COMFYUI UPSCALE · D3 · 6s · 24fps · 無聲</span>
+    <strong class="shot-compare__title">Lanczos vs Real-ESRGAN vs ReCaVSR</strong>
+    <span class="shot-compare__note">左：Lanczos 3× baseline；中：Real-ESRGAN x4 → 1440p；右：ComfyUI ReCaVSR 3×（12GB workflow）。</span>
+    <span class="shot-compare__tech">三段都係 854×480 → 2562×1440 的同一段 6 秒 D3；Windows RTX 4070 SUPER 12GB、ComfyUI 0.48.2、ComfyUI-ReCaVSR v2.0.0。</span>
+  </figcaption>
+</figure><figure class="shot-compare" id="upscale-comfyui-reca-vsr-face">
+  <video controls playsinline preload="metadata" poster="../../assets/images/upscale-comfyui-reca-vsr-face-960.webp" width="1600" height="748" aria-label="ComfyUI ReCaVSR 與 Real-ESRGAN 的面部 1:1 crop 比較：左邊 Real-ESRGAN，右邊 ReCaVSR。">
+    <source src="../../assets/video/upscale-comfyui-reca-vsr-face.mp4" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/upscale-comfyui-reca-vsr-face.mp4">下載這段比較 MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">COMFYUI UPSCALE · FACE 1:1 CROP · 6s · 24fps · 無聲</span>
+    <strong class="shot-compare__title">面部 1:1 crop：Real-ESRGAN｜ReCaVSR</strong>
+    <span class="shot-compare__note">左：Real-ESRGAN x4 → 1440p；右：ComfyUI ReCaVSR 3×。兩邊都係同一個 100% crop。</span>
+    <span class="shot-compare__tech">同上面同一段 D3 6 秒；用嚟睇頭髮、眼、鼻、嘴角同皮膚 texture 嘅分別。</span>
+  </figcaption>
+</figure><p><strong>4×／4K 補充</strong>：同一個 Windows 12GB 卡再將 ReCaVSR scale 改 4.0，出到 3416×1920、70.1 秒；4.5（3843×2160）會 CUDA out of memory。Mac Studio 64GB 嘅 ReCaVSR app 就真係出到 3842×2160，但要 590 秒。呢啲都係 2026-12-14 嘅本地測試，最後 4K cut 冇用 ReCaVSR；上面四種才係 final 前嘅候選。</p>
+<h2 id="sec-7">看片時對什麼</h2>
 <ul>
 <li><strong>方向</strong>：鏡頭由背面去正面，靠的是相機繞，不是她突然轉身。</li>
 <li><strong>速度</strong>：30 秒內幾時到正面、幾時升到俯視，都要跟 previz 的拍子。</li>
@@ -421,7 +474,7 @@
 
 
             <footer class="lesson-foot">
-              <div class="lesson-foot__tags" role="group" aria-label="文章標籤"><span class="tag">鏡頭一致</span><span class="tag">Previz</span><span class="tag">Seedance 2.5</span><span class="tag">Topaz</span><span class="tag">Upscale</span><span class="tag">Lanczos</span></div>
+              <div class="lesson-foot__tags" role="group" aria-label="文章標籤"><span class="tag">鏡頭一致</span><span class="tag">Previz</span><span class="tag">Seedance 2.5</span><span class="tag">Topaz</span><span class="tag">Upscale</span><span class="tag">Lanczos</span><span class="tag">ComfyUI</span><span class="tag">ReCaVSR</span></div>
               <button class="copy-link" type="button" data-copy-link>複製文章連結 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button>
             </footer>
 
@@ -441,7 +494,7 @@
             <div class="lesson-aside__sticky">
               <nav class="lesson-toc" aria-label="本文目錄">
                 <h2>本文目錄</h2>
-                <ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">先看數據：8 段、resolution、upscale</a></li><li class="toc-level-2"><a href="#sec-2">最後用什麼 upscale？</a></li><li class="toc-level-2"><a href="#sec-3">8 格逐段比較</a></li><li class="toc-level-2"><a href="#sec-4">有 upscale vs 冇 upscale</a></li><li class="toc-level-2"><a href="#sec-5">同場：四種 upscale 方法</a></li><li class="toc-level-2"><a href="#sec-6">看片時對什麼</a></li></ol>
+                <ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">先看數據：8 段、resolution、upscale</a></li><li class="toc-level-2"><a href="#sec-2">最後用什麼 upscale？</a></li><li class="toc-level-2"><a href="#sec-3">8 格逐段比較</a></li><li class="toc-level-2"><a href="#sec-4">有 upscale vs 冇 upscale</a></li><li class="toc-level-2"><a href="#sec-5">同場：四種 upscale 方法</a></li><li class="toc-level-2"><a href="#sec-6">加測：ComfyUI + ReCaVSR 本地 upscale</a></li><li class="toc-level-2"><a href="#sec-7">看片時對什麼</a></li></ol>
               </nav>
               <nav class="lesson-more" aria-label="更多教學">
                 <h2>更多教學</h2>

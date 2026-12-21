@@ -57,8 +57,8 @@
     <link rel="alternate" type="text/html" href="https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/" />
     <id>https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/</id>
     <published>2026-12-21T00:00:00+08:00</published>
-    <updated>2026-12-21T00:00:00+08:00</updated>
-    <summary>角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale 和四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K）。</summary>
+    <updated>2026-12-22T00:00:00+08:00</updated>
+    <summary>角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale、四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K），加測 ComfyUI ReCaVSR 本地 upscale。</summary>
     <category term="鏡頭設計" />
   </entry>
   <entry>
