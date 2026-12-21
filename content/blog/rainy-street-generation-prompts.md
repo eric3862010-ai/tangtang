@@ -338,4 +338,3 @@ No other people, no text, no signage lettering. 35mm anamorphic, subtle grain.
 - 原始 prompt 檔在 `mv/v2/prompts/`；reference 檔複製自 `mv/v2/refs/` 同 `mv/v2/previz/`，全部放喺 `assets/references/rainy-street/`。
 - step 的 final take：`sampleA0_1080`、`sampleA4k`、`sampleB2`、`sampleC5`、`sampleD3`、`sampleE4k`、`sampleF4k`、`sampleG7_4k`。最終 4K 剪接另用 CapCut 做分段、速度同片尾處理；上面列的是 8 段生成拍攝的原始設定。
 - 全部是 text prompt、圖、vocal 切片及 three.js previz；呢頁冇再生成新影片。
-
