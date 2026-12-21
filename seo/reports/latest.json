@@ -1,0 +1,187 @@
+{
+  "generatedAt": "2026-12-21T10:49:56.252Z",
+  "generatedAtHkt": "2026-12-21 18:49",
+  "mode": "live",
+  "origin": "https://tangtangtongtong.ai",
+  "pages": [
+    {
+      "url": "https://tangtangtongtong.ai/",
+      "path": "/",
+      "title": "糖糖 TONG TONG｜有些話，只在雨裡說。",
+      "titleWidth": 36,
+      "descriptionWidth": 135,
+      "h1": 1,
+      "jsonLd": [
+        "WebSite",
+        "Organization",
+        "Person",
+        "WebPage",
+        "VideoObject"
+      ],
+      "images": 7,
+      "imagesMissingAlt": 0,
+      "imagesEmptyAlt": 1,
+      "imagesNoDimensions": 0,
+      "links": 30,
+      "htmlBytes": 38683
+    },
+    {
+      "url": "https://tangtangtongtong.ai/works/",
+      "path": "/works/",
+      "title": "原創作品｜音樂影像、影像集與街場故事｜糖糖 TONG TONG",
+      "titleWidth": 52,
+      "descriptionWidth": 84,
+      "h1": 1,
+      "jsonLd": [
+        "WebSite",
+        "Organization",
+        "Person",
+        "CollectionPage",
+        "ItemList"
+      ],
+      "images": 4,
+      "imagesMissingAlt": 0,
+      "imagesEmptyAlt": 3,
+      "imagesNoDimensions": 0,
+      "links": 32,
+      "htmlBytes": 18456
+    },
+    {
+      "url": "https://tangtangtongtong.ai/works/rain-night-vol-01/",
+      "path": "/works/rain-night-vol-01/",
+      "title": "雨夜，一個人。｜原創作品｜糖糖 TONG TONG",
+      "titleWidth": 40,
+      "descriptionWidth": 74,
+      "h1": 1,
+      "jsonLd": [
+        "WebSite",
+        "Organization",
+        "Person",
+        "WebPage",
+        "BreadcrumbList",
+        "ImageGallery"
+      ],
+      "images": 6,
+      "imagesMissingAlt": 0,
+      "imagesEmptyAlt": 0,
+      "imagesNoDimensions": 0,
+      "links": 23,
+      "htmlBytes": 16171
+    },
+    {
+      "url": "https://tangtangtongtong.ai/blog/",
+      "path": "/blog/",
+      "title": "Blog 教室｜糖糖教室：把魔法拆開來看",
+      "titleWidth": 35,
+      "descriptionWidth": 85,
+      "h1": 1,
+      "jsonLd": [
+        "WebSite",
+        "Organization",
+        "Person",
+        "CollectionPage",
+        "Blog"
+      ],
+      "images": 4,
+      "imagesMissingAlt": 0,
+      "imagesEmptyAlt": 4,
+      "imagesNoDimensions": 0,
+      "links": 35,
+      "htmlBytes": 21077
+    },
+    {
+      "url": "https://tangtangtongtong.ai/blog/rainy-street-mv-breakdown/",
+      "path": "/blog/rainy-street-mv-breakdown/",
+      "title": "《雨の街で》初稿：由一首歌到 52 個鏡頭，再到一鏡到底｜糖糖教室",
+      "titleWidth": 62,
+      "descriptionWidth": 123,
+      "h1": 1,
+      "jsonLd": [
+        "WebSite",
+        "Organization",
+        "Person",
+        "WebPage",
+        "BreadcrumbList",
+        "BlogPosting"
+      ],
+      "images": 2,
+      "imagesMissingAlt": 0,
+      "imagesEmptyAlt": 0,
+      "imagesNoDimensions": 0,
+      "links": 49,
+      "htmlBytes": 24840
+    },
+    {
+      "url": "https://tangtangtongtong.ai/blog/same-tangtang-character-consistency/",
+      "path": "/blog/same-tangtang-character-consistency/",
+      "title": "同一個糖糖，點樣唔換樣？角色一致性的 6 個實戰規則｜糖糖教室",
+      "titleWidth": 59,
+      "descriptionWidth": 103,
+      "h1": 1,
+      "jsonLd": [
+        "WebSite",
+        "Organization",
+        "Person",
+        "WebPage",
+        "BreadcrumbList",
+        "BlogPosting"
+      ],
+      "images": 2,
+      "imagesMissingAlt": 0,
+      "imagesEmptyAlt": 0,
+      "imagesNoDimensions": 0,
+      "links": 44,
+      "htmlBytes": 21806
+    },
+    {
+      "url": "https://tangtangtongtong.ai/blog/mv-to-web-720p/",
+      "path": "/blog/mv-to-web-720p/",
+      "title": "1.05 GB 的 4K MV，怎樣變成 37 MB 的網站影片？｜糖糖教室",
+      "titleWidth": 55,
+      "descriptionWidth": 101,
+      "h1": 1,
+      "jsonLd": [
+        "WebSite",
+        "Organization",
+        "Person",
+        "WebPage",
+        "BreadcrumbList",
+        "BlogPosting"
+      ],
+      "images": 1,
+      "imagesMissingAlt": 0,
+      "imagesEmptyAlt": 0,
+      "imagesNoDimensions": 0,
+      "links": 42,
+      "htmlBytes": 22369
+    },
+    {
+      "url": "https://tangtangtongtong.ai/blog/pixelate-sensitive-video/",
+      "path": "/blog/pixelate-sensitive-video/",
+      "title": "敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶｜糖糖教室",
+      "titleWidth": 54,
+      "descriptionWidth": 92,
+      "h1": 1,
+      "jsonLd": [
+        "WebSite",
+        "Organization",
+        "Person",
+        "WebPage",
+        "BreadcrumbList",
+        "BlogPosting"
+      ],
+      "images": 1,
+      "imagesMissingAlt": 0,
+      "imagesEmptyAlt": 0,
+      "imagesNoDimensions": 0,
+      "links": 34,
+      "htmlBytes": 20455
+    }
+  ],
+  "findings": [],
+  "summary": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "notes": []
+}

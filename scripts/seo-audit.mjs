@@ -409,9 +409,7 @@ function renderMarkdown(report) {
   lines.push(`- 模式：${report.mode}`);
   lines.push(`- 網址：${report.origin}/`);
   lines.push(`- 頁面：${report.pages.length} 頁`);
-  lines.push(
-    `- 結果：**${report.summary.errors} errors · ${report.summary.warnings} warnings** · ${report.summary.checks} checks`
-  );
+  lines.push(`- 結果：**${report.summary.errors} errors · ${report.summary.warnings} warnings**`);
   lines.push("");
 
   const errors = report.findings.filter((finding) => finding.level === "error");
@@ -466,7 +464,6 @@ function writeReport(report) {
         pages: report.pages.length,
         errors: report.summary.errors,
         warnings: report.summary.warnings,
-        checks: report.summary.checks,
       }) + "\n"
     );
   }
@@ -691,7 +688,7 @@ async function main() {
     origin: ORIGIN,
     pages: goodPages,
     findings: findings.sort((a, b) => (a.level === b.level ? 0 : a.level === "error" ? -1 : 1)),
-    summary: { errors: errorCount, warnings: warningCount, checks: findings.length },
+    summary: { errors: errorCount, warnings: warningCount },
     notes: [],
   };
 
