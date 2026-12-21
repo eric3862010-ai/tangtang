@@ -1,9 +1,9 @@
 # 糖糖 TONG TONG — SEO audit
 
-- 時間：2026-12-21 19:02（HKT）
+- 時間：2026-12-21 20:11（HKT）
 - 模式：live
 - 網址：https://tangtangtongtong.ai/
-- 頁面：8 頁
+- 頁面：9 頁
 - 結果：**0 errors · 0 warnings**
 
 ## ❌ Errors
@@ -21,10 +21,11 @@
 | / | 36 | 135 | 1 | WebSite, Organization, Person, WebPage, VideoObject | 7 (0) |
 | /works/ | 52 | 84 | 1 | WebSite, Organization, Person, CollectionPage, ItemList | 4 (0) |
 | /works/rain-night-vol-01/ | 40 | 74 | 1 | WebSite, Organization, Person, WebPage, BreadcrumbList, ImageGallery | 6 (0) |
-| /blog/ | 35 | 85 | 1 | WebSite, Organization, Person, CollectionPage, Blog | 4 (0) |
+| /blog/ | 35 | 85 | 1 | WebSite, Organization, Person, CollectionPage, Blog | 5 (0) |
 | /blog/rainy-street-mv-breakdown/ | 62 | 123 | 1 | WebSite, Organization, Person, WebPage, BreadcrumbList, BlogPosting | 2 (0) |
 | /blog/same-tangtang-character-consistency/ | 59 | 162 | 1 | WebSite, Organization, Person, WebPage, BreadcrumbList, BlogPosting | 5 (0) |
 | /blog/mv-to-web-720p/ | 55 | 101 | 1 | WebSite, Organization, Person, WebPage, BreadcrumbList, BlogPosting | 1 (0) |
 | /blog/pixelate-sensitive-video/ | 54 | 92 | 1 | WebSite, Organization, Person, WebPage, BreadcrumbList, BlogPosting | 1 (0) |
+| /blog/shot-consistency-previz-vs-final/ | 55 | 152 | 1 | WebSite, Organization, Person, WebPage, BreadcrumbList, BlogPosting | 1 (0) |
 
 _由 `npm run seo:audit` 產生；有 error 會 exit 1。_
