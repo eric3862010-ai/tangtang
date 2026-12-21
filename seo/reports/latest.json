@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T10:49:56.252Z",
-  "generatedAtHkt": "2026-12-21 18:49",
+  "generatedAt": "2026-12-21T11:02:40.926Z",
+  "generatedAtHkt": "2026-12-21 19:02",
   "mode": "live",
   "origin": "https://tangtangtongtong.ai",
   "pages": [
@@ -87,7 +87,7 @@
       "imagesEmptyAlt": 4,
       "imagesNoDimensions": 0,
       "links": 35,
-      "htmlBytes": 21077
+      "htmlBytes": 21240
     },
     {
       "url": "https://tangtangtongtong.ai/blog/rainy-street-mv-breakdown/",
@@ -108,15 +108,15 @@
       "imagesMissingAlt": 0,
       "imagesEmptyAlt": 0,
       "imagesNoDimensions": 0,
-      "links": 49,
-      "htmlBytes": 24840
+      "links": 50,
+      "htmlBytes": 25018
     },
     {
       "url": "https://tangtangtongtong.ai/blog/same-tangtang-character-consistency/",
       "path": "/blog/same-tangtang-character-consistency/",
       "title": "同一個糖糖，點樣唔換樣？角色一致性的 6 個實戰規則｜糖糖教室",
       "titleWidth": 59,
-      "descriptionWidth": 103,
+      "descriptionWidth": 162,
       "h1": 1,
       "jsonLd": [
         "WebSite",
@@ -126,12 +126,12 @@
         "BreadcrumbList",
         "BlogPosting"
       ],
-      "images": 2,
+      "images": 5,
       "imagesMissingAlt": 0,
       "imagesEmptyAlt": 0,
       "imagesNoDimensions": 0,
-      "links": 44,
-      "htmlBytes": 21806
+      "links": 47,
+      "htmlBytes": 25958
     },
     {
       "url": "https://tangtangtongtong.ai/blog/mv-to-web-720p/",

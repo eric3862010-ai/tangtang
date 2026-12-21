@@ -1,6 +1,6 @@
 # 糖糖 TONG TONG — SEO audit
 
-- 時間：2026-12-21 18:49（HKT）
+- 時間：2026-12-21 19:02（HKT）
 - 模式：live
 - 網址：https://tangtangtongtong.ai/
 - 頁面：8 頁
@@ -23,7 +23,7 @@
 | /works/rain-night-vol-01/ | 40 | 74 | 1 | WebSite, Organization, Person, WebPage, BreadcrumbList, ImageGallery | 6 (0) |
 | /blog/ | 35 | 85 | 1 | WebSite, Organization, Person, CollectionPage, Blog | 4 (0) |
 | /blog/rainy-street-mv-breakdown/ | 62 | 123 | 1 | WebSite, Organization, Person, WebPage, BreadcrumbList, BlogPosting | 2 (0) |
-| /blog/same-tangtang-character-consistency/ | 59 | 103 | 1 | WebSite, Organization, Person, WebPage, BreadcrumbList, BlogPosting | 2 (0) |
+| /blog/same-tangtang-character-consistency/ | 59 | 162 | 1 | WebSite, Organization, Person, WebPage, BreadcrumbList, BlogPosting | 5 (0) |
 | /blog/mv-to-web-720p/ | 55 | 101 | 1 | WebSite, Organization, Person, WebPage, BreadcrumbList, BlogPosting | 1 (0) |
 | /blog/pixelate-sensitive-video/ | 54 | 92 | 1 | WebSite, Organization, Person, WebPage, BreadcrumbList, BlogPosting | 1 (0) |
 
