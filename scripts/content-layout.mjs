@@ -92,6 +92,8 @@ export function header(base, active = "") {
           <a href="${base}#about">關於糖糖</a>
           <a href="${base}#film">音樂影像</a>
           <a class="site-nav__external" href="${SITE.channel}" target="_blank" rel="noopener noreferrer" aria-label="糖糖 TONG TONG 的 YouTube 頻道（另開新視窗）">YouTube ${icon("i-arrow-up-right")}</a>
+          <a class="site-nav__external" href="${SITE.instagram}" target="_blank" rel="noopener noreferrer" aria-label="糖糖 TONG TONG 的 Instagram（另開新視窗）">Instagram ${icon("i-arrow-up-right")}</a>
+          <a class="site-nav__external" href="${SITE.skool}" target="_blank" rel="noopener noreferrer" aria-label="糖糖研究所 TONG TONG LAB 的 Skool 社群（另開新視窗）">Skool ${icon("i-arrow-up-right")}</a>
           <a class="nav-cta" href="${base}#film">看 MV ${icon("i-play")}</a>
         </nav>
       </div>
