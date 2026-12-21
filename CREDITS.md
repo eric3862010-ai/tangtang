@@ -99,3 +99,10 @@ Self-hosted, text-subset WOFF2 files in `assets/fonts/`. Licences are included i
 - If a photograph or video is replaced, update this file in the same change with its source, transformation and rights status.
 - Character/world canon lives in `../mv/SHOTLIST.md`, `../mv/README.md`, `../song/full/FULL_jp.srt` and `../muse_bball/SHOTLIST.md`; treat those as the source of truth over this marketing copy.
 - New content workflow and works schema: see `README.md` sections 「不斷更新 Blog 教學」 and 「更新原創作品」.
+
+## Generation prompt reference page (added 2026-12-21, evening)
+
+- New lesson `content/blog/rainy-street-generation-prompts.md` → `blog/rainy-street-generation-prompts/`. It lists the 8 final takes' actual Seedance 2.5 prompts with all flags: `--mode omni_reference --duration 30 --aspect_ratio 16:9 --generate_audio false`; `--resolution` differs by segment. Source: exact tool-call commands in the main v2 generation session; prompt files `mv/v2/prompts/{A0_v6,A4,B2,A3,D2,E4,F2,G8}.txt`.
+- Final-take mapping confirmed against the CapCut draft (text track/timelines) and visual SSIM: A0→`sampleA0_1080` (A0_v6, 1080p), A→`sampleA4k` (A4, 4K), B2→`sampleB2` (B2, 480p), C5→`sampleC5` (A3, 480p), D3→`sampleD3` (D2, 480p), E→`sampleE4k` (E4, 4K), F→`sampleF4k` (F2, 4K), G→`sampleG7_4k` (G8, 4K).
+- All 25 original reference files are copied (byte-identical) into `assets/references/rainy-street/`: 13 images, 8 previz MP4s, 4 vocal WAVs. 480px WebP thumbnails are in `thumbs/`. Machine-readable manifest: `assets/references/rainy-street/generation-prompts.json`. Source files came from `mv/v2/refs/` and `mv/v2/previz/`; the B2/C5 previz used the exact `mv/v2/refs/previz_*.mp4` versions submitted (B2 differs from the copy in `mv/v2/previz/`).
+- No new generation was run; this is a transcription of existing prompts, references and settings only.

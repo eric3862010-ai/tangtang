@@ -57,6 +57,7 @@ faq:
 「一鏡到底」不是一個 job 生成完：完成版由 8 段生成來源組成，每段先做 three.js previz 白模，再用 video reference 交給 Seedance 2.5。8 段之中 4 段是 4K native，4 段由 854×480 用 Topaz Starlight Precise 2.5 升到 4K。
 
 → 讀：[鏡頭一致性：8 段 previz vs 生成，每格約 30 秒](../shot-consistency-previz-vs-final/)
+→ 複製設定：[《雨の街で》8 段生成設定：prompt、references、Higgsfield 設定](../rainy-street-generation-prompts/)
 
 ### 5. 生成、剪接與聲音
 

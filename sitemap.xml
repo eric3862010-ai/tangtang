@@ -175,4 +175,12 @@
       <image:caption>《雨の街で》鏡頭一致性比較：左邊是 3D previz 白模，右邊是 Seedance 2.5 生成完成版。</image:caption>
     </image:image>
   </url>
+  <url>
+    <loc>https://tangtangtongtong.ai/blog/rainy-street-generation-prompts/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp</image:loc>
+      <image:caption>《雨の街で》8 段生成設定：prompt、references 同 Higgsfield 設定。</image:caption>
+    </image:image>
+  </url>
 </urlset>

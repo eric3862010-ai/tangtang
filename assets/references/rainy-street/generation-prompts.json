@@ -1,0 +1,153 @@
+{
+  "title": "《雨の街で》8 段生成設定",
+  "final": "3:58.87 4K final, 2026-12-18",
+  "settings": {
+    "model": "seedance_2_5",
+    "mode": "omni_reference",
+    "duration": 30,
+    "aspect_ratio": "16:9",
+    "generate_audio": false
+  },
+  "segments": [
+    {
+      "code": "A0",
+      "name": "俯視進場",
+      "final_take": "sampleA0_1080",
+      "prompt_file": "A0_v6.txt",
+      "prompt": "One continuous single take, photorealistic cinematic music video opening, a narrow Japanese shopping street seen from high above. TOTAL LENGTH 30 SECONDS.\n\nTHE PROVIDED START FRAME IS THE EXACT FIRST FRAME: a straight-down bird's-eye view of the rainy neon street at night — wet asphalt reflecting the lights, taxis and cars crawling along, umbrellas, low-rise shop buildings on both sides, dark roofs. Begin exactly there.\n\nCamera, one single continuous move at a CONSTANT, even speed from start to finish (no speeding up, no easing, no pause):\n- 0 to 10 seconds: high above the street, looking straight down, drifting slowly lower.\n- 10 to 20 seconds: the camera tilts up from that top-down view to look ALONG the street — parallel to the direction of travel — and keeps descending at the same steady speed between the buildings.\n- 20 to 28 seconds: still descending at the same speed, it continues straight down the street toward her — no turn into any alley — and settles into a close-up of her at 28 seconds.\n- 28 to 30 seconds: it settles and holds.\n\nWEATHER: a LIGHT THUNDERSTORM AT NIGHT for the whole shot — the street is already dark, rainy night from the first frame to the last. No sunny start, no sudden downpour, no brightening.\n- 0 to 10 seconds: steady light rain under dark heavy clouds; now and then a distant flash of lightning briefly lights the clouds; wet reflective asphalt, neon glowing, the street busy with umbrellas.\n- 10 to 20 seconds: the same light thunderstorm continues — steady rain, occasional soft thunder, rain streaks in the neon light.\n- 20 to 30 seconds: still night, still that light thunderstorm — wet neon, rain falling, distant lightning now and then.\n\nTHE PEOPLE on the street, far below: EVERY pedestrian has an open umbrella, walking at a NORMAL, ordinary walking pace — an even, everyday stride, neither hurrying nor strolling — men and women in dark coats walking along the pavements and crossing the street at a relaxed normal speed, umbrellas up against the light rain.\n\nTHE CARS: from the first frame taxis and cars crawl slowly down the street with their headlights and tail-lights on. They keep moving slowly, slowly, and from about 15 seconds they begin to fade and dissolve into drifting mist and smoke — thinning out, turning to vapour, and by 21 seconds they have completely vanished into the rain haze.\n\nTHE LAST THREE SECONDS MUST BE A TIGHT CLOSE-UP — her head and shoulders filling the frame — matching the PROVIDED END FRAME exactly: black bob, clear umbrella overhead, silver necklace, cream knit at the neck, night rain and neon behind her; she stands ON THE EAST SIDE OF THE CROSSING, just at the edge of the cross street — her body, head and eyes all turned to the RIGHT, looking at the brightly lit bookshop (sign OUR EPONTROVE EPOMRE) across the street; the camera ends on her profile, her face pointing to the RIGHT of the frame. The camera pushes IN to that tight close-up by 28 seconds and then holds, until 30 seconds. Do NOT end on a wider shot. From 28 to 30 seconds she is ALIVE and not frozen: she stands naturally in the rain, breathing, her head turning very slightly, gazing deeply — a living, longing look toward the bookshop.\n\nEverything else is the same neon street: wet asphalt, puddles, shop awnings, signs, cables, air-conditioning units, pedestrians hurrying under umbrellas far below, rain streaks. No cuts, no scene change, no text, no signage lettering, no title cards. 35mm anamorphic, subtle grain.",
+      "resolution": "1080p",
+      "references": {
+        "start_image": "A0_street_topdown_A4k_wide.png",
+        "end_image": "A4k_firstframe.jpg",
+        "image_references": [
+          "tangtang_sheet_full.png"
+        ],
+        "video_references": "previz_A0_30_v11.mp4",
+        "audio_references": null
+      }
+    },
+    {
+      "code": "A",
+      "name": "環繞開場",
+      "final_take": "sampleA4k",
+      "prompt_file": "A4.txt",
+      "prompt": "One continuous single take, photorealistic cinematic music video, night, light rain, a neon-lit Tokyo shopping street with wet asphalt.\n\nTHE PROVIDED START FRAME IS THE EXACT FIRST FRAME: a close-up of her profile from the side — black bob with bangs, clear umbrella overhead, silver necklace and cream knit at the neck. Her profile faces to the RIGHT of the frame. Begin exactly there.\n\nCamera: over the first fifteen seconds it SLOWLY and STEADILY pulls back from that close-up to a full-body distance while orbiting around her, arriving in FRONT of her — her face clearly visible — at about fifteen seconds. Then it keeps orbiting the same way until it is BEHIND her again at the end of the shot. One continuous camera move at an even speed, no cuts.\n\nA 22-year-old Japanese woman with a black bob and bangs, wearing a camel wool coat, walks slowly forward in the middle of the road holding a clear transparent umbrella. Slow, even footsteps. She does NOT sing: her mouth stays closed.\n\nHER FACE AND EYES: she is alive, not frozen. She blinks naturally — about once every three or four seconds — her eyelids softening as she looks. Her eyes are glossy from the rain and her gaze is soft, wistful and longing, as if she is remembering someone she misses. Subtle micro-expressions: a slow breath, a small swallow, a slight tilt of the head. Never a blank stare, never still eyes.\n\nAt the end of the shot the convenience store is ahead on the right, with a woman who has exactly the same face as her but is dressed differently, hugging a tall man in a navy coat — small in the background, matching the final frame. She never looks at them, they never look at her.\n\nKeep the same pace, same umbrella, same coat, same street, same lighting, same rain. One take. No text, no signage lettering. 35mm anamorphic, shallow depth of field, subtle grain.",
+      "resolution": "4k",
+      "references": {
+        "start_image": "A0_endframe_alley.png",
+        "end_image": "B_firstframe_1080.jpg",
+        "image_references": [
+          "tangtang_sheet_full.png"
+        ],
+        "video_references": "previz_A30_v5.mp4",
+        "audio_references": null
+      }
+    },
+    {
+      "code": "B2",
+      "name": "便利店擁抱",
+      "final_take": "sampleB2",
+      "prompt_file": "B2.txt",
+      "prompt": "One continuous single take, photorealistic cinematic music video, night, light rain, the SAME neon-lit Tokyo street and the SAME convenience store on the right.\n\nTHE PROVIDED START FRAME IS THE EXACT FIRST FRAME OF THIS SHOT. Begin exactly there: the woman seen from behind, clear umbrella, the couple embracing outside the convenience store on the right.\n\nA young Japanese woman with a black bob and bangs, camel wool coat, walks slowly forward away from camera for the whole shot, holding her clear umbrella. Her face is mostly hidden from camera; she glances once toward the couple on the right and then walks on.\n\nOutside the convenience store on the right, a second woman who has exactly the same face but is dressed differently — olive-green quilted jacket, cream knit scarf, blue jeans — is hugging a tall man in a navy wool overcoat and black turtleneck. They are completely absorbed in each other: her cheek against his chest, his arms around her, both looking down into the embrace. The two women NEVER look at each other, never make eye contact, never acknowledge each other. The hugging woman's attention stays entirely on her boyfriend.\n\nFrom the first frame the couple is already there, holding each other. From about sixteen seconds they slowly dissolve into drifting smoke and rain spray, breaking apart into soft wisps that rise and fade, until only the wet empty storefront remains. The walking woman never stops, never turns around.\n\nNo text, no signage lettering, no other people. Same street, same light, same rain, one take, 35mm anamorphic, shallow depth of field, subtle grain.",
+      "resolution": "480p",
+      "references": {
+        "start_image": "B_firstframe_1080.jpg",
+        "end_image": null,
+        "image_references": [
+          "tangtang_sheet_full.png",
+          "dup_tangtang.png",
+          "boyfriend.png"
+        ],
+        "video_references": "previz_B30.mp4",
+        "audio_references": null
+      }
+    },
+    {
+      "code": "C5",
+      "name": "背面到側面",
+      "final_take": "sampleC5",
+      "prompt_file": "A3.txt",
+      "prompt": "One continuous single take, photorealistic cinematic music video, night, light rain.\n\nTHE PROVIDED START FRAME IS THE EXACT FIRST FRAME OF THIS SHOT: the same woman seen from behind at full-body distance, clear umbrella, the same blue-white convenience store, the same street, the same light, the same rain. Begin exactly there and continue without cutting.\n\nThe SAME street as the previous shot: warm low light, the same blue-white convenience store, the same shopfronts, wet asphalt reflections, the same amount of rain.\n\nA 22-year-old Japanese woman with a black bob and bangs, wearing a camel wool coat, walks slowly forward in the middle of the road at a relaxed strolling pace with small steps. Her LEFT hand holds the clear transparent umbrella; her right hand is free and relaxed at her side.\n\nFor the first fifteen seconds she does not sing: her mouth is closed and calm. From fifteen seconds to the end of the shot she sings, her lips moving in sync with the vocal performance.\n\nCamera: it starts exactly like the end of the previous shot — BEHIND her at full-body distance — and slowly moves around her to her SIDE, reaching a full-body side profile at about fifteen seconds, then holds that side view for the rest of the shot. One continuous camera move, no cuts.\n\nKeep the same slow pace, the umbrella stays up, same street, same lighting, same rain. No cuts, no scene change. 35mm anamorphic, shallow depth of field, subtle grain.",
+      "resolution": "480p",
+      "references": {
+        "start_image": "B2_lastframe_1080.jpg",
+        "end_image": null,
+        "image_references": [
+          "tangtang_sheet_full.png"
+        ],
+        "video_references": "previz_C30_v6.mp4",
+        "audio_references": "vocal_C30_v2.wav"
+      }
+    },
+    {
+      "code": "D3",
+      "name": "咖啡店親嘴",
+      "final_take": "sampleD3",
+      "prompt_file": "D2.txt",
+      "prompt": "One continuous single take, photorealistic cinematic music video, night, light rain, the SAME neon-lit Tokyo street as the previous shot, same warm low light, same wet asphalt.\n\nTHE PROVIDED START FRAME IS THE EXACT FIRST FRAME OF THIS SHOT: the same woman seen from her side at full-body distance, clear umbrella, same street, same light, same rain. Begin exactly there.\n\nA 22-year-old Japanese woman with a black bob and bangs, camel wool coat, walks slowly forward holding her clear umbrella. She does NOT sing in this shot: her mouth stays closed, calm face.\n\nCamera: from the side view it moves behind her and slowly widens to a three-quarter/one-third body framing. From then on it stays BEHIND her for the entire shot and follows her walking pace. The camera NEVER pans away from her, NEVER turns toward the couple, and never lets the couple take over the frame.\n\nFrom about ten seconds, on the LEFT side of the street, outside a small cafe with a warm window and a red awning, a couple slowly fades into view out of the rain haze: a woman who has exactly the same face as her but is dressed differently — cream trench coat, burgundy knit scarf — kissing a tall man in a charcoal wool coat and grey turtleneck. They dissolve in softly over about a second and a half, as if a memory surfacing. They stay SMALL in the background on the left, kissing, never in close-up. She turns her head slightly to the left and glances toward them, but they never look at her.\n\nFrom about twenty-two seconds they dissolve away into drifting smoke and rain spray, breaking apart into soft wisps that rise and fade, until nothing is left but the wet empty cafe front. She keeps walking and passes that spot around twenty-six seconds.\n\nKeep the same pace, same umbrella, same coat, same street, same lighting, same rain. No cuts, no scene change, no lip sync, no singing, no text, no signage lettering. 35mm anamorphic, shallow depth of field, subtle grain.",
+      "resolution": "480p",
+      "references": {
+        "start_image": "C5_lastframe_1080.jpg",
+        "end_image": null,
+        "image_references": [
+          "tangtang_sheet_full.png",
+          "couple_kiss.png"
+        ],
+        "video_references": "previz_D30_v6.mp4",
+        "audio_references": "vocal_D30.wav"
+      }
+    },
+    {
+      "code": "E",
+      "name": "收傘／唱歌／升鏡",
+      "final_take": "sampleE4k",
+      "prompt_file": "E4.txt",
+      "prompt": "One continuous single take, photorealistic cinematic music video, night, light rain, the SAME neon-lit Tokyo street as the previous shot, same warm low light, same wet asphalt.\n\nTHE PROVIDED START FRAME IS THE EXACT FIRST FRAME OF THIS SHOT: the same woman seen from behind at full-body distance, clear umbrella, same street, same light. Begin exactly there.\n\nA 22-year-old Japanese woman with a black bob and bangs, camel wool coat, walks slowly forward. In the first seconds she lowers her clear umbrella down to her side. She reaches one hand out into the rain, her face wet, eyes filling with tears. For the first seven seconds she does NOT sing. From seven seconds to the end she sings, lips in sync with the vocal. Her face is alive: she blinks naturally, her gaze is soft and wistful, wet with rain and tears — a longing, aching look, never a blank stare, never frozen; subtle breathing and small head movements throughout.\n\nCamera: it starts BEHIND her and ORBITS AROUND her to her FRONT, then slowly rises up and over her toward a top-down overhead view while the rain gets heavier.\n\nSHE NEVER TURNS. She keeps facing the same direction and walking forward the whole shot — her body and face heading stay fixed. Only the CAMERA moves around her; it is the camera that reveals her face, not her turning round.\n\nFrom about four seconds, in the background on the RIGHT side of the street, a couple slowly dissolves into view out of the rain haze: a woman who has exactly the same face as her — cream trench coat, burgundy knit scarf — and a tall man in a charcoal wool coat. Their movement is ONE continuous playful action from four seconds to twenty-seven seconds, with no cut and no jump: they peek from behind a corner, then flow straight into a running chase across the road, passing in front of her around seventeen to twenty-one seconds, never stopping. They dissolve in softly as if a memory surfacing. From about twenty-four seconds they dissolve away into drifting smoke and rain spray, breaking into soft wisps that rise and fade, until nothing is left. They never look at her; they are completely absorbed in each other. She never looks straight at them.\n\nKeep the same street, same lighting, same rain, no cuts, no scene change, no extra people, no text, no signage lettering. 35mm anamorphic, shallow depth of field, subtle grain.",
+      "resolution": "4k",
+      "references": {
+        "start_image": "D3_lastframe_1080.jpg",
+        "end_image": "E3_lastframe_1080.jpg",
+        "image_references": [
+          "tangtang_sheet_full.png",
+          "couple_kiss.png"
+        ],
+        "video_references": "previz_E30_v6.mp4",
+        "audio_references": "vocal_E30.wav"
+      }
+    },
+    {
+      "code": "F",
+      "name": "俯視旋轉",
+      "final_take": "sampleF4k",
+      "prompt_file": "F2.txt",
+      "prompt": "One continuous single take, photorealistic cinematic music video, night, torrential rain, the SAME neon-lit Tokyo street as the previous shot.\n\nTHE PROVIDED START FRAME IS THE EXACT FIRST FRAME: the camera high above her looking straight down at the wet asphalt, her clear umbrella open on the ground beside her. Begin exactly there.\n\nA 22-year-old Japanese woman with a black bob whose FACE, EYE MAKEUP AND LIP COLOUR ARE EXACTLY AS IN THE REFERENCE — same face shape, same eyes, same soft brown eyeliner with no redness, same coral-pink lipstick, no extra blush; COMPLETELY DRENCHED: her hair is drenched and plastered to her cheeks and forehead, strands stuck to her face, water dripping from the ends, streams of water running down her face and from her hair onto her coat, her camel wool coat completely drenched — deep dark brown with water, the whole BACK of the coat visibly saturated and streaming, clinging to her body, the cream knit sweater soaked and stuck to her chest, jeans dark and wet, water splashing around her boots with every step, drops flying off her hair and sleeves as she turns. For the first twelve seconds she does NOT sing: her mouth stays closed. From twelve seconds to the end she sings, her lips in sync with the vocal.\n\nCamera: it stays directly overhead, looking straight down, slowly orbiting around her a half turn.\n\nTiming, follow it exactly. From 0 to 5 seconds she keeps walking slowly forward, arms at her sides. From 5 to 12 seconds she keeps walking while slowly opening both arms out to her sides. From 12 to 23 seconds she STOPS walking and, standing in the rain, turns a full 360 degrees on the spot at an even, unhurried pace, arms out. From 23 to 30 seconds she is facing forward again and walks on with her arms still open.\n\nLet her body move naturally like a real person dancing in the rain — the exact limb movement, weight shifts and footwork are yours to invent, keep it organic and human.\n\nThe clear umbrella is LARGE — about 110 cm across, bigger than her shoulders. In the first two seconds she slowly lowers it and lets it fall open onto the wet asphalt beside her — a slow, natural, unhurried movement, never a sudden drop or a jerky motion. It then lies open beside her feet for the whole shot, visible in frame — it must never vanish, never fly away, never change shape.\n\nThe shot must not repeat, loop or cut back to the opening frame at any point.\n\nRain is heavy, splashing on the asphalt, the neon reflections breaking up in the water. No cuts, no scene change, no other people. 35mm anamorphic, slow shutter, subtle grain.",
+      "resolution": "4k",
+      "references": {
+        "start_image": "E3_lastframe_1080.jpg",
+        "end_image": null,
+        "image_references": [
+          "tangtang_sheet_full.png"
+        ],
+        "video_references": "previz_F30_v9_block.mp4",
+        "audio_references": "vocal_F30_v2.wav"
+      }
+    },
+    {
+      "code": "G",
+      "name": "雨後彩虹",
+      "final_take": "sampleG7_4k",
+      "prompt_file": "G8.txt",
+      "prompt": "One continuous single take, photorealistic cinematic music video ending, starting on the SAME neon-lit Tokyo street at night in HEAVY rain.\n\nTHE PROVIDED START FRAME IS THE EXACT FIRST FRAME OF THIS SHOT: the woman standing in the middle of the rain-slicked street, arms open, face lifted, wet hair, the wide street receding behind her. Begin exactly there.\n\nA 22-year-old Japanese woman with a black bob whose FACE, EYE MAKEUP AND LIP COLOUR ARE EXACTLY AS IN THE REFERENCE — same face shape, same eyes, soft brown eyeliner with NO redness, same coral-pink lipstick, NO extra blush. She is SOAKED THROUGH, head to toe: her hair is drenched and plastered to her forehead, cheeks and neck, water running off the ends; her face is wet, water dripping from her chin and nose; her camel wool coat is DARK CHOCOLATE BROWN with water — the entire coat visibly saturated, heavy and clinging to her body, water dripping in continuous streams from the hem and sleeves; the cream knit sweater is completely soaked and sticks to her chest, the wet fabric turned semi-translucent so the outline of her underwear / bra strap is faintly visible through it; her jeans are wet and dark, water dripping from her sleeves. Rain is dripping from her hair, chin and sleeves the whole time. She stands in the middle of the road. She does NOT sing: her mouth stays closed. In the first six seconds she reaches one hand out into the rain, then slowly lowers it while she keeps walking forward. In the first seconds she slowly tilts her face UP toward the overhead camera and opens her eyes — her face turned up to the camera, eyes glistening, gazing up into the rain; all the while the camera keeps pulling up and back. One continuous movement, no jump and no cut.\n\nCamera: from the very first frame it pulls back and rises continuously and slowly — one unbroken move from close on her to a very wide, high view of the whole street, arriving at its widest by about twenty-two seconds and then holding almost still to the end; the frame ends above the rooftops with a large area of open sky filling the top, roughly one and a half building heights. Never cut, never jump.\n\nWEATHER CHANGE in real time, CONTINUOUS and GRADUAL — never a jump, never a sudden switch:\n- 0 to 8 seconds: HEAVY rain, dark night, neon glowing.\n- 8 to 14 seconds: the downpour slowly thins to scattered drops; the sky very slowly begins to lighten.\n- 14 to 19 seconds: the rain stops; flat grey overcast; the light keeps rising gradually; neon fades.\n- 19 to 23 seconds: the overcast gradually opens and warm low sunlight slowly breaks through behind the rooftops.\n- 23 seconds onward (to the end, 30 seconds): full daylight, soft blue sky with broken clouds, wet street gleaming, a few fine rain streaks still falling.\n\nTHE RAINBOW: a NATURAL, REALISTIC rainbow — soft translucent pastel bands, low in contrast, slightly misty and glowy, its ends fading into the cloud and haze, seen as if through fine drizzle; not saturated, not cartoon, not a hard graphic arc. It arcs high across the bright sky above the rooftops, from behind the buildings, forming from about 23 seconds and becoming fully visible by 26 seconds, staying until the end.\n\nTHE BUILDINGS, in daylight as well as at night: the SAME detailed low-rise Tokyo shopping street — every building has real architecture and clutter: tiled and plastered facades, rows of windows with frames and curtains, balconies and railings, awnings and canopies over the shop fronts, hairdressers' poles, vending machines, air-conditioning units, drainpipes, tangled cables, rooftop water tanks, potted plants, parked bicycles, faded signboards and hanging lanterns. Rich, lived-in detail on every facade — NEVER plain blank concrete boxes, NEVER flat empty walls, NEVER featureless blocks. The daylight reveals the same dense detail that the neon hid at night.\n\nShe slowly lowers her arm, looks up at the sky, and stands still, breathing.\n\nNo other people, no text, no signage lettering. 35mm anamorphic, subtle grain.",
+      "resolution": "4k",
+      "references": {
+        "start_image": "F5_lastframe_1080_v2.jpg",
+        "end_image": null,
+        "image_references": [
+          "tangtang_sheet_full.png"
+        ],
+        "video_references": "previz_G27_v11.mp4",
+        "audio_references": null
+      }
+    }
+  ]
+}

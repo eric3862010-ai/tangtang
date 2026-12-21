@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="zh-Hant" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content="tangtang-content-builder" />
+    <title>《雨の街で》8 段生成設定：prompt、references｜糖糖教室</title>
+    <meta name="description" content="《雨の街で》完成版 8 段生成用過的 prompt、start／end image、image／video／audio references 同 Higgsfield 設定，逐段照提交原文列出；全部 prompt 可以一鍵複製。" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="author" content="糖糖 TONG TONG" />
+    <meta name="theme-color" content="#0b1825" />
+    <link rel="canonical" href="https://tangtangtongtong.ai/blog/rainy-street-generation-prompts/" />
+    <link rel="alternate" hreflang="zh-Hant-HK" href="https://tangtangtongtong.ai/blog/rainy-street-generation-prompts/" />
+    <link rel="alternate" hreflang="x-default" href="https://tangtangtongtong.ai/blog/rainy-street-generation-prompts/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://tangtangtongtong.ai/blog/rainy-street-generation-prompts/" />
+    <meta property="og:site_name" content="糖糖 TONG TONG" />
+    <meta property="og:locale" content="zh_HK" />
+    <meta property="og:title" content="《雨の街で》8 段生成設定：prompt、references｜糖糖教室" />
+    <meta property="og:description" content="《雨の街で》完成版 8 段生成用過的 prompt、start／end image、image／video／audio references 同 Higgsfield 設定，逐段照提交原文列出；全部 prompt 可以一鍵複製。" />
+    <meta property="og:image" content="https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp" />
+    <meta property="og:image:width" content="1600" />
+    <meta property="og:image:height" content="900" />
+    <meta property="og:image:alt" content="《雨の街で》8 段生成設定：prompt、references 同 Higgsfield 設定。" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="《雨の街で》8 段生成設定：prompt、references｜糖糖教室" />
+    <meta name="twitter:description" content="《雨の街で》完成版 8 段生成用過的 prompt、start／end image、image／video／audio references 同 Higgsfield 設定，逐段照提交原文列出；全部 prompt 可以一鍵複製。" />
+    <meta name="twitter:image" content="https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp" />
+    <meta name="twitter:image:alt" content="《雨の街で》8 段生成設定：prompt、references 同 Higgsfield 設定。" />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/atom+xml" title="糖糖教室 Atom Feed" href="../../blog/feed.xml" />
+    <link rel="stylesheet" href="../../assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../../content.css" />
+    <script>
+      document.documentElement.classList.replace("no-js", "js");
+    </script>
+    <script src="../../app.js" defer></script>
+    <script src="../../content.js" defer></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tangtangtongtong.ai/#website","url":"https://tangtangtongtong.ai/","name":"糖糖 TONG TONG","alternateName":"糖糖教室","description":"糖糖 TONG TONG 的個人網站：音樂影像、原創作品、糖糖教室 Blog 教學。","inLanguage":"zh-Hant-HK","publisher":{"@id":"https://tangtangtongtong.ai/#organization"}},{"@type":"Organization","@id":"https://tangtangtongtong.ai/#organization","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/","sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/"]},{"@type":"Person","@id":"https://tangtangtongtong.ai/#person","name":"糖糖 TONG TONG","alternateName":"糖糖","url":"https://tangtangtongtong.ai/","description":"糖糖——住在雨聲裡的虛擬歌手，用日文唱未說出口的心事，用廣東話說日常。","jobTitle":"虛擬歌手・原創角色","knowsAbout":["AI 音樂影像","角色一致性","鏡頭設計","AI 歌聲","網站製作"],"image":{"@type":"ImageObject","url":"https://tangtangtongtong.ai/assets/images/og-image.jpg","width":1200,"height":630},"sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/"]},{"@type":"WebPage","@id":"https://tangtangtongtong.ai/blog/rainy-street-generation-prompts/#webpage","url":"https://tangtangtongtong.ai/blog/rainy-street-generation-prompts/","name":"《雨の街で》8 段生成設定：prompt、references、Higgsfield 設定","description":"《雨の街で》完成版 8 段生成用過的 prompt、start／end image、image／video／audio references 同 Higgsfield 設定，逐段照提交原文列出；全部 prompt 可以一鍵複製。","inLanguage":"zh-Hant-HK","isPartOf":{"@id":"https://tangtangtongtong.ai/#website"},"about":{"@id":"https://tangtangtongtong.ai/#person"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp"},"breadcrumb":{"@id":"https://tangtangtongtong.ai/blog/rainy-street-generation-prompts/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://tangtangtongtong.ai/blog/rainy-street-generation-prompts/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://tangtangtongtong.ai/"},{"@type":"ListItem","position":2,"name":"Blog 教室","item":"https://tangtangtongtong.ai/blog/"},{"@type":"ListItem","position":3,"name":"《雨の街で》8 段生成設定：prompt、references、Higgsfield 設定","item":"https://tangtangtongtong.ai/blog/rainy-street-generation-prompts/"}]},{"@type":"BlogPosting","@id":"https://tangtangtongtong.ai/blog/rainy-street-generation-prompts/#article","headline":"《雨の街で》8 段生成設定：prompt、references、Higgsfield 設定","description":"《雨の街で》完成版 8 段生成用過的 prompt、start／end image、image／video／audio references 同 Higgsfield 設定，逐段照提交原文列出；全部 prompt 可以一鍵複製。","url":"https://tangtangtongtong.ai/blog/rainy-street-generation-prompts/","mainEntityOfPage":{"@type":"WebPage","@id":"https://tangtangtongtong.ai/blog/rainy-street-generation-prompts/#webpage"},"datePublished":"2026-12-21T00:00:00+08:00","dateModified":"2026-12-21T00:00:00+08:00","inLanguage":"zh-Hant-HK","author":{"@type":"Person","@id":"https://tangtangtongtong.ai/#person","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/"},"publisher":{"@type":"Organization","@id":"https://tangtangtongtong.ai/#organization","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/","sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/"]},"image":["https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp"],"keywords":"Seedance 2.5, prompt, references, Higgsfield, 生成設定","articleSection":"AI MV","wordCount":1094,"timeRequired":"PT10M","isAccessibleForFree":true,"isPartOf":{"@id":"https://tangtangtongtong.ai/blog/#blog"},"breadcrumb":{"@id":"https://tangtangtongtong.ai/blog/rainy-street-generation-prompts/#breadcrumb"}},{"@type":"FAQPage","@id":"https://tangtangtongtong.ai/blog/rainy-street-generation-prompts/#faq","mainEntity":[{"@type":"Question","name":"這些 prompt 可以直接複製再用嗎？","acceptedAnswer":{"@type":"Answer","text":"可以，全部照生成時的原文列出。但 Seedance 2.5 的輸出每次都會不同，reference 檔也有角色樣貌和街景；想重現就要用齊同一批 references 和同一組 settings。"}},{"@type":"Question","name":"為什麼 C5 的 prompt 檔叫 A3.txt？","acceptedAnswer":{"@type":"Answer","text":"那是生成當時實際用的檔案名。C5 用了之前版本改寫的 A3 prompt，D3 用了 D2 prompt，E、F、G 則用了 E4、F2、G8。這裡用「檔案名 + 最終 take」記錄，不把舊名改掉。"}},{"@type":"Question","name":"A0 為什麼是 1080p，不是 4K？","acceptedAnswer":{"@type":"Answer","text":"最終剪接用嘅 A0 是 12 月 17 日 19:27 的 v6 1080p take；之後才放大入 4K master。其他 4K native 段是 A、E、F、G，另有 B2、C5、D3 由 480p 放大。"}},{"@type":"Question","name":"references 入面有什麼？","acceptedAnswer":{"@type":"Answer","text":"有 start_image、end_image、image_references、video_references 和 audio_references。video reference 是 three.js previz，audio reference 是對嘴用的 vocal 切片。以下逐段列明檔名，全部可在網站開原檔。"}}]}]}</script>
+    <meta property="article:published_time" content="2026-12-21T00:00:00+08:00" />
+    <meta property="article:modified_time" content="2026-12-21T00:00:00+08:00" />
+    <meta property="article:section" content="AI MV" />
+    <meta property="article:tag" content="Seedance 2.5" />
+    <meta property="article:tag" content="prompt" />
+    <meta property="article:tag" content="references" />
+    <meta property="article:tag" content="Higgsfield" />
+    <meta property="article:tag" content="生成設定" />
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+
+    <svg class="svg-sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-play" viewBox="0 0 24 24">
+        <path d="M8.2 5.2v13.6L19 12 8.2 5.2Z" fill="currentColor" />
+      </symbol>
+      <symbol id="i-arrow-up-right" viewBox="0 0 24 24">
+        <path d="M7 17 17 7M8.5 7H17v8.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24">
+        <path d="M12 4.5v15M6.2 13.8 12 19.6l5.8-5.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24">
+        <path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24">
+        <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <rect x="8.5" y="8.5" width="10.5" height="11" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <path d="M15.5 8.5V6.6c0-.8-.6-1.4-1.4-1.4H6.6c-.8 0-1.4.6-1.4 1.4v8.1c0 .8.6 1.4 1.4 1.4h1.9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-share" viewBox="0 0 24 24">
+        <circle cx="17.5" cy="6" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <circle cx="6.5" cy="12" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <circle cx="17.5" cy="18" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <path d="m8.6 10.9 6.8-3.7M8.6 13.1l6.8 3.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24">
+        <path d="M12 2.8c.7 5.3 3.4 8 9.2 9.2-5.8 1.2-8.5 3.9-9.2 9.2-.7-5.3-3.4-8-9.2-9.2 5.8-1.2 8.5-3.9 9.2-9.2Z" fill="currentColor" />
+        <path d="M19.3 16.4c.2 1.6 1 2.4 2.7 2.7-1.7.3-2.5 1.1-2.7 2.7-.2-1.6-1-2.4-2.7-2.7 1.7-.3 2.5-1.1 2.7-2.7Z" fill="currentColor" />
+      </symbol>
+    </svg>
+
+    <header class="site-header" data-header>
+      <div class="site-header__inner">
+        <a class="brand" href="../../" aria-label="糖糖 TONG TONG — 首頁">
+          <span class="brand__name">糖糖</span>
+          <span class="brand__latin">TONG TONG</span>
+          <span class="brand__dot" aria-hidden="true"></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+          <span data-menu-label>選單</span>
+          <span class="menu-toggle__lines" aria-hidden="true"><i></i><i></i></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="主要導覽">
+          <a href="../../works/">作品</a>
+          <a href="../../blog/" aria-current="page">Blog 教室</a>
+          <a href="../../#about">關於糖糖</a>
+          <a href="../../#film">音樂影像</a>
+          <a class="site-nav__external" href="https://www.youtube.com/@tangtang.tongtong" target="_blank" rel="noopener noreferrer" aria-label="糖糖 TONG TONG 的 YouTube 頻道（另開新視窗）">YouTube <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+          <a class="nav-cta" href="../../#film">看 MV <svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg></a>
+        </nav>
+      </div>
+    </header>
+    <main id="main-content">
+
+      <article class="lesson">
+        <header class="lesson-hero">
+          <div class="wrap lesson-hero__inner">
+            <nav class="breadcrumb" aria-label="麵包屑">
+              <a href="../../">首頁</a><span aria-hidden="true">/</span><a href="../">Blog 教室</a><span aria-hidden="true">/</span><span aria-current="page">《雨の街で》8 段生成設定：prompt、references、Higgsfield 設定</span>
+            </nav>
+            <div class="lesson-hero__meta">
+              <span class="tag tag--category">AI MV</span>
+              <span>發佈 <time datetime="2026-12-21">2026.12.21</time></span>
+              <span>最後更新 <time datetime="2026-12-21">2026.12.21</time></span>
+              <span>約 10 分鐘</span>
+            </div>
+            <h1><span class="nowrap">《雨の街で》</span>8 段生成設定：prompt、references、Higgsfield 設定</h1>
+            <p class="lesson-hero__summary">《雨の街で》完成版 8 段生成用過的 prompt、start／end image、image／video／audio references 同 Higgsfield 設定，逐段照提交原文列出；全部 prompt 可以一鍵複製。</p>
+            <p class="lesson-hero__byline">文／糖糖 TONG TONG · 糖糖教室</p>
+          </div>
+        </header>
+
+        <div class="wrap lesson-layout">
+          <div class="lesson-body">
+            <figure class="lesson-cover">
+              <img src="../../assets/images/previz-vs-final-cover-1600.webp" alt="《雨の街で》8 段生成設定：prompt、references 同 Higgsfield 設定。" decoding="async" fetchpriority="high" width="1600" height="900" />
+            </figure>
+
+            <details class="lesson-toc-inline">
+              <summary>本文目錄 <span aria-hidden="true">＋</span></summary>
+              <nav aria-label="文章目錄（流動版）"><ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">共用設定（8 段一樣）</a></li><li class="toc-level-2"><a href="#sec-2">8 段一覽</a></li><li class="toc-level-2"><a href="#sec-3">逐段生成設定</a></li><li class="toc-level-2"><a href="#sec-4">01 · A0 — 俯視進場</a></li><li class="toc-level-2"><a href="#sec-5">02 · A — 環繞開場</a></li><li class="toc-level-2"><a href="#sec-6">03 · B2 — 便利店擁抱</a></li><li class="toc-level-2"><a href="#sec-7">04 · C5 — 背面到側面</a></li><li class="toc-level-2"><a href="#sec-8">05 · D3 — 咖啡店親嘴</a></li><li class="toc-level-2"><a href="#sec-9">06 · E — 收傘／唱歌／升鏡</a></li><li class="toc-level-2"><a href="#sec-10">07 · F — 俯視旋轉</a></li><li class="toc-level-2"><a href="#sec-11">08 · G — 雨後彩虹</a></li><li class="toc-level-2"><a href="#sec-12">下載與來源</a></li></ol></nav>
+            </details>
+
+            <div class="prose" data-prose>
+              <blockquote>
+<p>這裡是《雨の街で》完成版 8 段生成的原檔設定：<strong>prompt 照提交原文、references 是當年真正交給 Higgsfield 的檔案、settings 是實際 submit 用的 flags。</strong> 沒有重寫成摘要。</p>
+</blockquote>
+<p><strong>想重溫畫面：</strong> <a href="../../#film">完成版</a> · <a href="../shot-consistency-previz-vs-final/">8 段 previz vs 生成比較</a> · <a href="../ai-mv-production-guide/">AI MV 完整製作指南</a></p>
+<h2 id="sec-1">共用設定（8 段一樣）</h2>
+<section class="prose-table" aria-label="資料表 1" tabindex="0"><table>
+<thead>
+<tr>
+<th>Higgsfield 欄位</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>model</td>
+<td><code>seedance_2_5</code>（Seedance 2.5）</td>
+</tr>
+<tr>
+<td>mode</td>
+<td><code>omni_reference</code></td>
+</tr>
+<tr>
+<td>duration</td>
+<td>30 秒（每段一段 continuous take）</td>
+</tr>
+<tr>
+<td>aspect_ratio</td>
+<td>16:9</td>
+</tr>
+<tr>
+<td>generate_audio</td>
+<td><code>false</code></td>
+</tr>
+<tr>
+<td>構圖</td>
+<td>每段都只用一次生成；冇剪接位，交剪時才接段</td>
+</tr>
+</tbody></table></section>
+<p><strong>解像度（生成時）</strong>：A、E、F、G 是 4K；A0 是 1080p；B2、C5、D3 是 480p，之後放大入 4K master。</p>
+<h2 id="sec-2">8 段一覽</h2>
+<section class="prose-table" aria-label="資料表 2" tabindex="0"><table>
+<thead>
+<tr>
+<th class="align-right">#</th>
+<th>段</th>
+<th>鏡頭</th>
+<th>最終 take</th>
+<th>prompt 檔</th>
+<th class="align-right">生成解像度</th>
+</tr>
+</thead>
+<tbody><tr>
+<td class="align-right">01</td>
+<td>A0</td>
+<td>俯視進場</td>
+<td><code>sampleA0_1080</code></td>
+<td><code>A0_v6.txt</code></td>
+<td class="align-right">1080p</td>
+</tr>
+<tr>
+<td class="align-right">02</td>
+<td>A</td>
+<td>環繞開場</td>
+<td><code>sampleA4k</code></td>
+<td><code>A4.txt</code></td>
+<td class="align-right">4K</td>
+</tr>
+<tr>
+<td class="align-right">03</td>
+<td>B2</td>
+<td>便利店擁抱</td>
+<td><code>sampleB2</code></td>
+<td><code>B2.txt</code></td>
+<td class="align-right">480p</td>
+</tr>
+<tr>
+<td class="align-right">04</td>
+<td>C5</td>
+<td>背面到側面</td>
+<td><code>sampleC5</code></td>
+<td><code>A3.txt</code></td>
+<td class="align-right">480p</td>
+</tr>
+<tr>
+<td class="align-right">05</td>
+<td>D3</td>
+<td>咖啡店親嘴</td>
+<td><code>sampleD3</code></td>
+<td><code>D2.txt</code></td>
+<td class="align-right">480p</td>
+</tr>
+<tr>
+<td class="align-right">06</td>
+<td>E</td>
+<td>收傘／唱歌／升鏡</td>
+<td><code>sampleE4k</code></td>
+<td><code>E4.txt</code></td>
+<td class="align-right">4K</td>
+</tr>
+<tr>
+<td class="align-right">07</td>
+<td>F</td>
+<td>俯視旋轉</td>
+<td><code>sampleF4k</code></td>
+<td><code>F2.txt</code></td>
+<td class="align-right">4K</td>
+</tr>
+<tr>
+<td class="align-right">08</td>
+<td>G</td>
+<td>雨後彩虹</td>
+<td><code>sampleG7_4k</code></td>
+<td><code>G8.txt</code></td>
+<td class="align-right">4K</td>
+</tr>
+</tbody></table></section>
+<blockquote>
+<p><strong>角色 reference：</strong> 所有段都用同一張臉；角色來自 Higgsfield Soul ID <strong>B_JP</strong> — <code>f04ad926-59e4-4d47-8a1e-19d405748a90</code>。角色設定見<a href="../same-tangtang-character-consistency/">角色一致性教學</a>。</p>
+</blockquote>
+<h2 id="sec-3">逐段生成設定</h2>
+<p>每段都有自己嘅 prompt、start / end image、image references、video reference（3D previz）同 audio reference（vocal 切片）。<strong>撳檔名可以開原檔</strong>；共用嘅 reference 檔會喺多段重複出現。</p>
+<h2 id="sec-4">01 · A0 — 俯視進場</h2>
+<ul>
+<li><strong>最終 take</strong>：<code>sampleA0_1080</code> · <strong>prompt 檔</strong>：<code>A0_v6.txt</code> · <strong>生成解像度</strong>：1080p</li>
+<li><strong>Higgsfield 設定</strong>：<code>seedance_2_5</code> · <code>omni_reference</code> · 30s · 16:9 · <code>generate_audio false</code></li>
+<li><strong>備註</strong>：最終 4K 用 12/17 19:27 嘅 v6 1080p take。</li>
+</ul>
+<p><strong>References</strong></p>
+<ul>
+<li><code>start_image</code> — <a href="../../assets/references/rainy-street/A0_street_topdown_A4k_wide.png">A0_street_topdown_A4k_wide.png</a></li>
+<li><code>end_image</code> — <a href="../../assets/references/rainy-street/A4k_firstframe.jpg">A4k_firstframe.jpg</a></li>
+<li><code>image_references</code> — <a href="../../assets/references/rainy-street/tangtang_sheet_full.png">tangtang_sheet_full.png</a></li>
+<li><code>video_references</code> — <a href="../../assets/references/rainy-street/previz_A0_30_v11.mp4">previz_A0_30_v11.mp4</a></li>
+<li><code>audio_references</code> — —</li>
+</ul>
+<p><strong>Prompt（<code>A0_v6.txt</code> 原文）</strong></p>
+<div class="code-block"><div class="code-block__bar"><span>text</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>One continuous single take, photorealistic cinematic music video opening, a narrow Japanese shopping street seen from high above. TOTAL LENGTH 30 SECONDS.
+
+THE PROVIDED START FRAME IS THE EXACT FIRST FRAME: a straight-down bird&#39;s-eye view of the rainy neon street at night — wet asphalt reflecting the lights, taxis and cars crawling along, umbrellas, low-rise shop buildings on both sides, dark roofs. Begin exactly there.
+
+Camera, one single continuous move at a CONSTANT, even speed from start to finish (no speeding up, no easing, no pause):
+- 0 to 10 seconds: high above the street, looking straight down, drifting slowly lower.
+- 10 to 20 seconds: the camera tilts up from that top-down view to look ALONG the street — parallel to the direction of travel — and keeps descending at the same steady speed between the buildings.
+- 20 to 28 seconds: still descending at the same speed, it continues straight down the street toward her — no turn into any alley — and settles into a close-up of her at 28 seconds.
+- 28 to 30 seconds: it settles and holds.
+
+WEATHER: a LIGHT THUNDERSTORM AT NIGHT for the whole shot — the street is already dark, rainy night from the first frame to the last. No sunny start, no sudden downpour, no brightening.
+- 0 to 10 seconds: steady light rain under dark heavy clouds; now and then a distant flash of lightning briefly lights the clouds; wet reflective asphalt, neon glowing, the street busy with umbrellas.
+- 10 to 20 seconds: the same light thunderstorm continues — steady rain, occasional soft thunder, rain streaks in the neon light.
+- 20 to 30 seconds: still night, still that light thunderstorm — wet neon, rain falling, distant lightning now and then.
+
+THE PEOPLE on the street, far below: EVERY pedestrian has an open umbrella, walking at a NORMAL, ordinary walking pace — an even, everyday stride, neither hurrying nor strolling — men and women in dark coats walking along the pavements and crossing the street at a relaxed normal speed, umbrellas up against the light rain.
+
+THE CARS: from the first frame taxis and cars crawl slowly down the street with their headlights and tail-lights on. They keep moving slowly, slowly, and from about 15 seconds they begin to fade and dissolve into drifting mist and smoke — thinning out, turning to vapour, and by 21 seconds they have completely vanished into the rain haze.
+
+THE LAST THREE SECONDS MUST BE A TIGHT CLOSE-UP — her head and shoulders filling the frame — matching the PROVIDED END FRAME exactly: black bob, clear umbrella overhead, silver necklace, cream knit at the neck, night rain and neon behind her; she stands ON THE EAST SIDE OF THE CROSSING, just at the edge of the cross street — her body, head and eyes all turned to the RIGHT, looking at the brightly lit bookshop (sign OUR EPONTROVE EPOMRE) across the street; the camera ends on her profile, her face pointing to the RIGHT of the frame. The camera pushes IN to that tight close-up by 28 seconds and then holds, until 30 seconds. Do NOT end on a wider shot. From 28 to 30 seconds she is ALIVE and not frozen: she stands naturally in the rain, breathing, her head turning very slightly, gazing deeply — a living, longing look toward the bookshop.
+
+Everything else is the same neon street: wet asphalt, puddles, shop awnings, signs, cables, air-conditioning units, pedestrians hurrying under umbrellas far below, rain streaks. No cuts, no scene change, no text, no signage lettering, no title cards. 35mm anamorphic, subtle grain.
+</code></pre></div>
+<h2 id="sec-5">02 · A — 環繞開場</h2>
+<ul>
+<li><strong>最終 take</strong>：<code>sampleA4k</code> · <strong>prompt 檔</strong>：<code>A4.txt</code> · <strong>生成解像度</strong>：4k</li>
+<li><strong>Higgsfield 設定</strong>：<code>seedance_2_5</code> · <code>omni_reference</code> · 30s · 16:9 · <code>generate_audio false</code></li>
+<li><strong>備註</strong>：4K native。</li>
+</ul>
+<p><strong>References</strong></p>
+<ul>
+<li><code>start_image</code> — <a href="../../assets/references/rainy-street/A0_endframe_alley.png">A0_endframe_alley.png</a></li>
+<li><code>end_image</code> — <a href="../../assets/references/rainy-street/B_firstframe_1080.jpg">B_firstframe_1080.jpg</a></li>
+<li><code>image_references</code> — <a href="../../assets/references/rainy-street/tangtang_sheet_full.png">tangtang_sheet_full.png</a></li>
+<li><code>video_references</code> — <a href="../../assets/references/rainy-street/previz_A30_v5.mp4">previz_A30_v5.mp4</a></li>
+<li><code>audio_references</code> — —</li>
+</ul>
+<p><strong>Prompt（<code>A4.txt</code> 原文）</strong></p>
+<div class="code-block"><div class="code-block__bar"><span>text</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>One continuous single take, photorealistic cinematic music video, night, light rain, a neon-lit Tokyo shopping street with wet asphalt.
+
+THE PROVIDED START FRAME IS THE EXACT FIRST FRAME: a close-up of her profile from the side — black bob with bangs, clear umbrella overhead, silver necklace and cream knit at the neck. Her profile faces to the RIGHT of the frame. Begin exactly there.
+
+Camera: over the first fifteen seconds it SLOWLY and STEADILY pulls back from that close-up to a full-body distance while orbiting around her, arriving in FRONT of her — her face clearly visible — at about fifteen seconds. Then it keeps orbiting the same way until it is BEHIND her again at the end of the shot. One continuous camera move at an even speed, no cuts.
+
+A 22-year-old Japanese woman with a black bob and bangs, wearing a camel wool coat, walks slowly forward in the middle of the road holding a clear transparent umbrella. Slow, even footsteps. She does NOT sing: her mouth stays closed.
+
+HER FACE AND EYES: she is alive, not frozen. She blinks naturally — about once every three or four seconds — her eyelids softening as she looks. Her eyes are glossy from the rain and her gaze is soft, wistful and longing, as if she is remembering someone she misses. Subtle micro-expressions: a slow breath, a small swallow, a slight tilt of the head. Never a blank stare, never still eyes.
+
+At the end of the shot the convenience store is ahead on the right, with a woman who has exactly the same face as her but is dressed differently, hugging a tall man in a navy coat — small in the background, matching the final frame. She never looks at them, they never look at her.
+
+Keep the same pace, same umbrella, same coat, same street, same lighting, same rain. One take. No text, no signage lettering. 35mm anamorphic, shallow depth of field, subtle grain.
+</code></pre></div>
+<h2 id="sec-6">03 · B2 — 便利店擁抱</h2>
+<ul>
+<li><strong>最終 take</strong>：<code>sampleB2</code> · <strong>prompt 檔</strong>：<code>B2.txt</code> · <strong>生成解像度</strong>：480p</li>
+<li><strong>Higgsfield 設定</strong>：<code>seedance_2_5</code> · <code>omni_reference</code> · 30s · 16:9 · <code>generate_audio false</code></li>
+<li><strong>備註</strong>：480p 生成；之後放大到 4K 用於 master。</li>
+</ul>
+<p><strong>References</strong></p>
+<ul>
+<li><code>start_image</code> — <a href="../../assets/references/rainy-street/B_firstframe_1080.jpg">B_firstframe_1080.jpg</a></li>
+<li><code>image_references</code> — <a href="../../assets/references/rainy-street/tangtang_sheet_full.png">tangtang_sheet_full.png</a></li>
+<li><code>image_references</code> — <a href="../../assets/references/rainy-street/dup_tangtang.png">dup_tangtang.png</a></li>
+<li><code>image_references</code> — <a href="../../assets/references/rainy-street/boyfriend.png">boyfriend.png</a></li>
+<li><code>video_references</code> — <a href="../../assets/references/rainy-street/previz_B30.mp4">previz_B30.mp4</a></li>
+<li><code>audio_references</code> — —</li>
+</ul>
+<p><strong>Prompt（<code>B2.txt</code> 原文）</strong></p>
+<div class="code-block"><div class="code-block__bar"><span>text</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>One continuous single take, photorealistic cinematic music video, night, light rain, the SAME neon-lit Tokyo street and the SAME convenience store on the right.
+
+THE PROVIDED START FRAME IS THE EXACT FIRST FRAME OF THIS SHOT. Begin exactly there: the woman seen from behind, clear umbrella, the couple embracing outside the convenience store on the right.
+
+A young Japanese woman with a black bob and bangs, camel wool coat, walks slowly forward away from camera for the whole shot, holding her clear umbrella. Her face is mostly hidden from camera; she glances once toward the couple on the right and then walks on.
+
+Outside the convenience store on the right, a second woman who has exactly the same face but is dressed differently — olive-green quilted jacket, cream knit scarf, blue jeans — is hugging a tall man in a navy wool overcoat and black turtleneck. They are completely absorbed in each other: her cheek against his chest, his arms around her, both looking down into the embrace. The two women NEVER look at each other, never make eye contact, never acknowledge each other. The hugging woman&#39;s attention stays entirely on her boyfriend.
+
+From the first frame the couple is already there, holding each other. From about sixteen seconds they slowly dissolve into drifting smoke and rain spray, breaking apart into soft wisps that rise and fade, until only the wet empty storefront remains. The walking woman never stops, never turns around.
+
+No text, no signage lettering, no other people. Same street, same light, same rain, one take, 35mm anamorphic, shallow depth of field, subtle grain.
+</code></pre></div>
+<h2 id="sec-7">04 · C5 — 背面到側面</h2>
+<ul>
+<li><strong>最終 take</strong>：<code>sampleC5</code> · <strong>prompt 檔</strong>：<code>A3.txt</code> · <strong>生成解像度</strong>：480p</li>
+<li><strong>Higgsfield 設定</strong>：<code>seedance_2_5</code> · <code>omni_reference</code> · 30s · 16:9 · <code>generate_audio false</code></li>
+<li><strong>備註</strong>：480p 生成；prompt 檔案叫 A3.txt（重用版本）。之後放大到 4K。</li>
+</ul>
+<p><strong>References</strong></p>
+<ul>
+<li><code>start_image</code> — <a href="../../assets/references/rainy-street/B2_lastframe_1080.jpg">B2_lastframe_1080.jpg</a></li>
+<li><code>image_references</code> — <a href="../../assets/references/rainy-street/tangtang_sheet_full.png">tangtang_sheet_full.png</a></li>
+<li><code>video_references</code> — <a href="../../assets/references/rainy-street/previz_C30_v6.mp4">previz_C30_v6.mp4</a></li>
+<li><code>audio_references</code> — <code>vocal_C30_v2.wav</code> — <a href="../../assets/references/rainy-street/vocal_C30_v2.wav">vocal_C30_v2.wav</a></li>
+</ul>
+<p><strong>Prompt（<code>A3.txt</code> 原文）</strong></p>
+<div class="code-block"><div class="code-block__bar"><span>text</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>One continuous single take, photorealistic cinematic music video, night, light rain.
+
+THE PROVIDED START FRAME IS THE EXACT FIRST FRAME OF THIS SHOT: the same woman seen from behind at full-body distance, clear umbrella, the same blue-white convenience store, the same street, the same light, the same rain. Begin exactly there and continue without cutting.
+
+The SAME street as the previous shot: warm low light, the same blue-white convenience store, the same shopfronts, wet asphalt reflections, the same amount of rain.
+
+A 22-year-old Japanese woman with a black bob and bangs, wearing a camel wool coat, walks slowly forward in the middle of the road at a relaxed strolling pace with small steps. Her LEFT hand holds the clear transparent umbrella; her right hand is free and relaxed at her side.
+
+For the first fifteen seconds she does not sing: her mouth is closed and calm. From fifteen seconds to the end of the shot she sings, her lips moving in sync with the vocal performance.
+
+Camera: it starts exactly like the end of the previous shot — BEHIND her at full-body distance — and slowly moves around her to her SIDE, reaching a full-body side profile at about fifteen seconds, then holds that side view for the rest of the shot. One continuous camera move, no cuts.
+
+Keep the same slow pace, the umbrella stays up, same street, same lighting, same rain. No cuts, no scene change. 35mm anamorphic, shallow depth of field, subtle grain.
+</code></pre></div>
+<h2 id="sec-8">05 · D3 — 咖啡店親嘴</h2>
+<ul>
+<li><strong>最終 take</strong>：<code>sampleD3</code> · <strong>prompt 檔</strong>：<code>D2.txt</code> · <strong>生成解像度</strong>：480p</li>
+<li><strong>Higgsfield 設定</strong>：<code>seedance_2_5</code> · <code>omni_reference</code> · 30s · 16:9 · <code>generate_audio false</code></li>
+<li><strong>備註</strong>：480p 生成；prompt 檔案叫 D2.txt（重用版本）。之後放大到 4K。</li>
+</ul>
+<p><strong>References</strong></p>
+<ul>
+<li><code>start_image</code> — <a href="../../assets/references/rainy-street/C5_lastframe_1080.jpg">C5_lastframe_1080.jpg</a></li>
+<li><code>image_references</code> — <a href="../../assets/references/rainy-street/tangtang_sheet_full.png">tangtang_sheet_full.png</a></li>
+<li><code>image_references</code> — <a href="../../assets/references/rainy-street/couple_kiss.png">couple_kiss.png</a></li>
+<li><code>video_references</code> — <a href="../../assets/references/rainy-street/previz_D30_v6.mp4">previz_D30_v6.mp4</a></li>
+<li><code>audio_references</code> — <code>vocal_D30.wav</code> — <a href="../../assets/references/rainy-street/vocal_D30.wav">vocal_D30.wav</a></li>
+</ul>
+<p><strong>Prompt（<code>D2.txt</code> 原文）</strong></p>
+<div class="code-block"><div class="code-block__bar"><span>text</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>One continuous single take, photorealistic cinematic music video, night, light rain, the SAME neon-lit Tokyo street as the previous shot, same warm low light, same wet asphalt.
+
+THE PROVIDED START FRAME IS THE EXACT FIRST FRAME OF THIS SHOT: the same woman seen from her side at full-body distance, clear umbrella, same street, same light, same rain. Begin exactly there.
+
+A 22-year-old Japanese woman with a black bob and bangs, camel wool coat, walks slowly forward holding her clear umbrella. She does NOT sing in this shot: her mouth stays closed, calm face.
+
+Camera: from the side view it moves behind her and slowly widens to a three-quarter/one-third body framing. From then on it stays BEHIND her for the entire shot and follows her walking pace. The camera NEVER pans away from her, NEVER turns toward the couple, and never lets the couple take over the frame.
+
+From about ten seconds, on the LEFT side of the street, outside a small cafe with a warm window and a red awning, a couple slowly fades into view out of the rain haze: a woman who has exactly the same face as her but is dressed differently — cream trench coat, burgundy knit scarf — kissing a tall man in a charcoal wool coat and grey turtleneck. They dissolve in softly over about a second and a half, as if a memory surfacing. They stay SMALL in the background on the left, kissing, never in close-up. She turns her head slightly to the left and glances toward them, but they never look at her.
+
+From about twenty-two seconds they dissolve away into drifting smoke and rain spray, breaking apart into soft wisps that rise and fade, until nothing is left but the wet empty cafe front. She keeps walking and passes that spot around twenty-six seconds.
+
+Keep the same pace, same umbrella, same coat, same street, same lighting, same rain. No cuts, no scene change, no lip sync, no singing, no text, no signage lettering. 35mm anamorphic, shallow depth of field, subtle grain.
+</code></pre></div>
+<h2 id="sec-9">06 · E — 收傘／唱歌／升鏡</h2>
+<ul>
+<li><strong>最終 take</strong>：<code>sampleE4k</code> · <strong>prompt 檔</strong>：<code>E4.txt</code> · <strong>生成解像度</strong>：4k</li>
+<li><strong>Higgsfield 設定</strong>：<code>seedance_2_5</code> · <code>omni_reference</code> · 30s · 16:9 · <code>generate_audio false</code></li>
+<li><strong>備註</strong>：4K native。</li>
+</ul>
+<p><strong>References</strong></p>
+<ul>
+<li><code>start_image</code> — <a href="../../assets/references/rainy-street/D3_lastframe_1080.jpg">D3_lastframe_1080.jpg</a></li>
+<li><code>end_image</code> — <a href="../../assets/references/rainy-street/E3_lastframe_1080.jpg">E3_lastframe_1080.jpg</a></li>
+<li><code>image_references</code> — <a href="../../assets/references/rainy-street/tangtang_sheet_full.png">tangtang_sheet_full.png</a></li>
+<li><code>image_references</code> — <a href="../../assets/references/rainy-street/couple_kiss.png">couple_kiss.png</a></li>
+<li><code>video_references</code> — <a href="../../assets/references/rainy-street/previz_E30_v6.mp4">previz_E30_v6.mp4</a></li>
+<li><code>audio_references</code> — <code>vocal_E30.wav</code> — <a href="../../assets/references/rainy-street/vocal_E30.wav">vocal_E30.wav</a></li>
+</ul>
+<p><strong>Prompt（<code>E4.txt</code> 原文）</strong></p>
+<div class="code-block"><div class="code-block__bar"><span>text</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>One continuous single take, photorealistic cinematic music video, night, light rain, the SAME neon-lit Tokyo street as the previous shot, same warm low light, same wet asphalt.
+
+THE PROVIDED START FRAME IS THE EXACT FIRST FRAME OF THIS SHOT: the same woman seen from behind at full-body distance, clear umbrella, same street, same light. Begin exactly there.
+
+A 22-year-old Japanese woman with a black bob and bangs, camel wool coat, walks slowly forward. In the first seconds she lowers her clear umbrella down to her side. She reaches one hand out into the rain, her face wet, eyes filling with tears. For the first seven seconds she does NOT sing. From seven seconds to the end she sings, lips in sync with the vocal. Her face is alive: she blinks naturally, her gaze is soft and wistful, wet with rain and tears — a longing, aching look, never a blank stare, never frozen; subtle breathing and small head movements throughout.
+
+Camera: it starts BEHIND her and ORBITS AROUND her to her FRONT, then slowly rises up and over her toward a top-down overhead view while the rain gets heavier.
+
+SHE NEVER TURNS. She keeps facing the same direction and walking forward the whole shot — her body and face heading stay fixed. Only the CAMERA moves around her; it is the camera that reveals her face, not her turning round.
+
+From about four seconds, in the background on the RIGHT side of the street, a couple slowly dissolves into view out of the rain haze: a woman who has exactly the same face as her — cream trench coat, burgundy knit scarf — and a tall man in a charcoal wool coat. Their movement is ONE continuous playful action from four seconds to twenty-seven seconds, with no cut and no jump: they peek from behind a corner, then flow straight into a running chase across the road, passing in front of her around seventeen to twenty-one seconds, never stopping. They dissolve in softly as if a memory surfacing. From about twenty-four seconds they dissolve away into drifting smoke and rain spray, breaking into soft wisps that rise and fade, until nothing is left. They never look at her; they are completely absorbed in each other. She never looks straight at them.
+
+Keep the same street, same lighting, same rain, no cuts, no scene change, no extra people, no text, no signage lettering. 35mm anamorphic, shallow depth of field, subtle grain.
+</code></pre></div>
+<h2 id="sec-10">07 · F — 俯視旋轉</h2>
+<ul>
+<li><strong>最終 take</strong>：<code>sampleF4k</code> · <strong>prompt 檔</strong>：<code>F2.txt</code> · <strong>生成解像度</strong>：4k</li>
+<li><strong>Higgsfield 設定</strong>：<code>seedance_2_5</code> · <code>omni_reference</code> · 30s · 16:9 · <code>generate_audio false</code></li>
+<li><strong>備註</strong>：4K native。</li>
+</ul>
+<p><strong>References</strong></p>
+<ul>
+<li><code>start_image</code> — <a href="../../assets/references/rainy-street/E3_lastframe_1080.jpg">E3_lastframe_1080.jpg</a></li>
+<li><code>image_references</code> — <a href="../../assets/references/rainy-street/tangtang_sheet_full.png">tangtang_sheet_full.png</a></li>
+<li><code>video_references</code> — <a href="../../assets/references/rainy-street/previz_F30_v9_block.mp4">previz_F30_v9_block.mp4</a></li>
+<li><code>audio_references</code> — <code>vocal_F30_v2.wav</code> — <a href="../../assets/references/rainy-street/vocal_F30_v2.wav">vocal_F30_v2.wav</a></li>
+</ul>
+<p><strong>Prompt（<code>F2.txt</code> 原文）</strong></p>
+<div class="code-block"><div class="code-block__bar"><span>text</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>One continuous single take, photorealistic cinematic music video, night, torrential rain, the SAME neon-lit Tokyo street as the previous shot.
+
+THE PROVIDED START FRAME IS THE EXACT FIRST FRAME: the camera high above her looking straight down at the wet asphalt, her clear umbrella open on the ground beside her. Begin exactly there.
+
+A 22-year-old Japanese woman with a black bob whose FACE, EYE MAKEUP AND LIP COLOUR ARE EXACTLY AS IN THE REFERENCE — same face shape, same eyes, same soft brown eyeliner with no redness, same coral-pink lipstick, no extra blush; COMPLETELY DRENCHED: her hair is drenched and plastered to her cheeks and forehead, strands stuck to her face, water dripping from the ends, streams of water running down her face and from her hair onto her coat, her camel wool coat completely drenched — deep dark brown with water, the whole BACK of the coat visibly saturated and streaming, clinging to her body, the cream knit sweater soaked and stuck to her chest, jeans dark and wet, water splashing around her boots with every step, drops flying off her hair and sleeves as she turns. For the first twelve seconds she does NOT sing: her mouth stays closed. From twelve seconds to the end she sings, her lips in sync with the vocal.
+
+Camera: it stays directly overhead, looking straight down, slowly orbiting around her a half turn.
+
+Timing, follow it exactly. From 0 to 5 seconds she keeps walking slowly forward, arms at her sides. From 5 to 12 seconds she keeps walking while slowly opening both arms out to her sides. From 12 to 23 seconds she STOPS walking and, standing in the rain, turns a full 360 degrees on the spot at an even, unhurried pace, arms out. From 23 to 30 seconds she is facing forward again and walks on with her arms still open.
+
+Let her body move naturally like a real person dancing in the rain — the exact limb movement, weight shifts and footwork are yours to invent, keep it organic and human.
+
+The clear umbrella is LARGE — about 110 cm across, bigger than her shoulders. In the first two seconds she slowly lowers it and lets it fall open onto the wet asphalt beside her — a slow, natural, unhurried movement, never a sudden drop or a jerky motion. It then lies open beside her feet for the whole shot, visible in frame — it must never vanish, never fly away, never change shape.
+
+The shot must not repeat, loop or cut back to the opening frame at any point.
+
+Rain is heavy, splashing on the asphalt, the neon reflections breaking up in the water. No cuts, no scene change, no other people. 35mm anamorphic, slow shutter, subtle grain.
+</code></pre></div>
+<h2 id="sec-11">08 · G — 雨後彩虹</h2>
+<ul>
+<li><strong>最終 take</strong>：<code>sampleG7_4k</code> · <strong>prompt 檔</strong>：<code>G8.txt</code> · <strong>生成解像度</strong>：4k</li>
+<li><strong>Higgsfield 設定</strong>：<code>seedance_2_5</code> · <code>omni_reference</code> · 30s · 16:9 · <code>generate_audio false</code></li>
+<li><strong>備註</strong>：4K native。</li>
+</ul>
+<p><strong>References</strong></p>
+<ul>
+<li><code>start_image</code> — <a href="../../assets/references/rainy-street/F5_lastframe_1080_v2.jpg">F5_lastframe_1080_v2.jpg</a></li>
+<li><code>image_references</code> — <a href="../../assets/references/rainy-street/tangtang_sheet_full.png">tangtang_sheet_full.png</a></li>
+<li><code>video_references</code> — <a href="../../assets/references/rainy-street/previz_G27_v11.mp4">previz_G27_v11.mp4</a></li>
+<li><code>audio_references</code> — —</li>
+</ul>
+<p><strong>Prompt（<code>G8.txt</code> 原文）</strong></p>
+<div class="code-block"><div class="code-block__bar"><span>text</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>One continuous single take, photorealistic cinematic music video ending, starting on the SAME neon-lit Tokyo street at night in HEAVY rain.
+
+THE PROVIDED START FRAME IS THE EXACT FIRST FRAME OF THIS SHOT: the woman standing in the middle of the rain-slicked street, arms open, face lifted, wet hair, the wide street receding behind her. Begin exactly there.
+
+A 22-year-old Japanese woman with a black bob whose FACE, EYE MAKEUP AND LIP COLOUR ARE EXACTLY AS IN THE REFERENCE — same face shape, same eyes, soft brown eyeliner with NO redness, same coral-pink lipstick, NO extra blush. She is SOAKED THROUGH, head to toe: her hair is drenched and plastered to her forehead, cheeks and neck, water running off the ends; her face is wet, water dripping from her chin and nose; her camel wool coat is DARK CHOCOLATE BROWN with water — the entire coat visibly saturated, heavy and clinging to her body, water dripping in continuous streams from the hem and sleeves; the cream knit sweater is completely soaked and sticks to her chest, the wet fabric turned semi-translucent so the outline of her underwear / bra strap is faintly visible through it; her jeans are wet and dark, water dripping from her sleeves. Rain is dripping from her hair, chin and sleeves the whole time. She stands in the middle of the road. She does NOT sing: her mouth stays closed. In the first six seconds she reaches one hand out into the rain, then slowly lowers it while she keeps walking forward. In the first seconds she slowly tilts her face UP toward the overhead camera and opens her eyes — her face turned up to the camera, eyes glistening, gazing up into the rain; all the while the camera keeps pulling up and back. One continuous movement, no jump and no cut.
+
+Camera: from the very first frame it pulls back and rises continuously and slowly — one unbroken move from close on her to a very wide, high view of the whole street, arriving at its widest by about twenty-two seconds and then holding almost still to the end; the frame ends above the rooftops with a large area of open sky filling the top, roughly one and a half building heights. Never cut, never jump.
+
+WEATHER CHANGE in real time, CONTINUOUS and GRADUAL — never a jump, never a sudden switch:
+- 0 to 8 seconds: HEAVY rain, dark night, neon glowing.
+- 8 to 14 seconds: the downpour slowly thins to scattered drops; the sky very slowly begins to lighten.
+- 14 to 19 seconds: the rain stops; flat grey overcast; the light keeps rising gradually; neon fades.
+- 19 to 23 seconds: the overcast gradually opens and warm low sunlight slowly breaks through behind the rooftops.
+- 23 seconds onward (to the end, 30 seconds): full daylight, soft blue sky with broken clouds, wet street gleaming, a few fine rain streaks still falling.
+
+THE RAINBOW: a NATURAL, REALISTIC rainbow — soft translucent pastel bands, low in contrast, slightly misty and glowy, its ends fading into the cloud and haze, seen as if through fine drizzle; not saturated, not cartoon, not a hard graphic arc. It arcs high across the bright sky above the rooftops, from behind the buildings, forming from about 23 seconds and becoming fully visible by 26 seconds, staying until the end.
+
+THE BUILDINGS, in daylight as well as at night: the SAME detailed low-rise Tokyo shopping street — every building has real architecture and clutter: tiled and plastered facades, rows of windows with frames and curtains, balconies and railings, awnings and canopies over the shop fronts, hairdressers&#39; poles, vending machines, air-conditioning units, drainpipes, tangled cables, rooftop water tanks, potted plants, parked bicycles, faded signboards and hanging lanterns. Rich, lived-in detail on every facade — NEVER plain blank concrete boxes, NEVER flat empty walls, NEVER featureless blocks. The daylight reveals the same dense detail that the neon hid at night.
+
+She slowly lowers her arm, looks up at the sky, and stands still, breathing.
+
+No other people, no text, no signage lettering. 35mm anamorphic, subtle grain.
+</code></pre></div>
+<h2 id="sec-12">下載與來源</h2>
+<ul>
+<li><a href="../../assets/references/rainy-street/generation-prompts.json">下載全部 8 段設定（JSON）</a> — 同呢頁一樣，包括 prompt、references 同 settings。</li>
+<li>原始 prompt 檔在 <code>mv/v2/prompts/</code>；reference 檔複製自 <code>mv/v2/refs/</code> 同 <code>mv/v2/previz/</code>，全部放喺 <code>assets/references/rainy-street/</code>。</li>
+<li>step 的 final take：<code>sampleA0_1080</code>、<code>sampleA4k</code>、<code>sampleB2</code>、<code>sampleC5</code>、<code>sampleD3</code>、<code>sampleE4k</code>、<code>sampleF4k</code>、<code>sampleG7_4k</code>。最終 4K 剪接另用 CapCut 做分段、速度同片尾處理；上面列的是 8 段生成拍攝的原始設定。</li>
+<li>全部是 text prompt、圖、vocal 切片及 three.js previz；呢頁冇再生成新影片。</li>
+</ul>
+
+            </div>
+
+            <section class="lesson-faq" aria-labelledby="lesson-faq-title">
+              <h2 id="lesson-faq-title">常見問題</h2>
+              <details class="lesson-faq__item"><summary>這些 prompt 可以直接複製再用嗎？</summary><p>可以，全部照生成時的原文列出。但 Seedance 2.5 的輸出每次都會不同，reference 檔也有角色樣貌和街景；想重現就要用齊同一批 references 和同一組 settings。</p></details>
+              <details class="lesson-faq__item"><summary>為什麼 C5 的 prompt 檔叫 A3.txt？</summary><p>那是生成當時實際用的檔案名。C5 用了之前版本改寫的 A3 prompt，D3 用了 D2 prompt，E、F、G 則用了 E4、F2、G8。這裡用「檔案名 + 最終 take」記錄，不把舊名改掉。</p></details>
+              <details class="lesson-faq__item"><summary>A0 為什麼是 1080p，不是 4K？</summary><p>最終剪接用嘅 A0 是 12 月 17 日 19:27 的 v6 1080p take；之後才放大入 4K master。其他 4K native 段是 A、E、F、G，另有 B2、C5、D3 由 480p 放大。</p></details>
+              <details class="lesson-faq__item"><summary>references 入面有什麼？</summary><p>有 start_image、end_image、image_references、video_references 和 audio_references。video reference 是 three.js previz，audio reference 是對嘴用的 vocal 切片。以下逐段列明檔名，全部可在網站開原檔。</p></details>
+            </section>
+
+            <footer class="lesson-foot">
+              <div class="lesson-foot__tags" role="group" aria-label="文章標籤"><span class="tag">Seedance 2.5</span><span class="tag">prompt</span><span class="tag">references</span><span class="tag">Higgsfield</span><span class="tag">生成設定</span></div>
+              <button class="copy-link" type="button" data-copy-link>複製文章連結 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button>
+            </footer>
+
+            <aside class="lesson-author" aria-label="關於作者">
+              <p class="lesson-author__label">關於作者</p>
+              <p><strong>糖糖 TONG TONG</strong> — 原創虛擬歌手，以日文歌唱，用廣東話說日常。這裡記錄《雨の街で》的製作過程與 AI 創作筆記。</p>
+              <a class="text-link" href="../../about/">關於糖糖與這個網站 <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+            </aside>
+
+            <nav class="lesson-pager" aria-label="文章導覽">
+        <a class="lesson-pager__link" href="../shot-consistency-previz-vs-final/"><span>上一篇</span><strong>鏡頭一致性：8 段 previz vs 生成，每格約 30 秒</strong></a>
+        <span class="lesson-pager__spacer" aria-hidden="true"></span>
+      </nav>
+          </div>
+
+          <aside class="lesson-aside" aria-label="文章目錄與延伸閱讀">
+            <div class="lesson-aside__sticky">
+              <nav class="lesson-toc" aria-label="本文目錄">
+                <h2>本文目錄</h2>
+                <ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">共用設定（8 段一樣）</a></li><li class="toc-level-2"><a href="#sec-2">8 段一覽</a></li><li class="toc-level-2"><a href="#sec-3">逐段生成設定</a></li><li class="toc-level-2"><a href="#sec-4">01 · A0 — 俯視進場</a></li><li class="toc-level-2"><a href="#sec-5">02 · A — 環繞開場</a></li><li class="toc-level-2"><a href="#sec-6">03 · B2 — 便利店擁抱</a></li><li class="toc-level-2"><a href="#sec-7">04 · C5 — 背面到側面</a></li><li class="toc-level-2"><a href="#sec-8">05 · D3 — 咖啡店親嘴</a></li><li class="toc-level-2"><a href="#sec-9">06 · E — 收傘／唱歌／升鏡</a></li><li class="toc-level-2"><a href="#sec-10">07 · F — 俯視旋轉</a></li><li class="toc-level-2"><a href="#sec-11">08 · G — 雨後彩虹</a></li><li class="toc-level-2"><a href="#sec-12">下載與來源</a></li></ol>
+              </nav>
+              <nav class="lesson-more" aria-label="更多教學">
+                <h2>更多教學</h2>
+                <ul>
+                  <li><a href="../ai-mv-production-guide/"><span>完整指南</span>AI MV 製作完整指南：<span class="nowrap">《雨の街で》</span>由歌到完成版</a></li>
+                  <li><a href="../rainy-street-mv-breakdown/"><span>AI MV</span><span class="nowrap">《雨の街で》</span>初稿：由一首歌到 52 個鏡頭，再到一鏡到底</a></li>
+                  <li><a href="../same-tangtang-character-consistency/"><span>角色塑造</span>同一個糖糖，點樣唔換樣？角色一致性的 6 個實戰規則</a></li>
+                </ul>
+              </nav>
+              <div class="lesson-aside__card">
+                <h2>原創作品</h2>
+                <p>去看糖糖的音樂影像、影像集與街場故事。</p>
+                <a class="text-link" href="../../works/">看作品 <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+              </div>
+              <div class="lesson-aside__card">
+                <h2>完整指南</h2>
+                <p>由歌到一鏡到底，將 5 篇教學串成一個流程。</p>
+                <a class="text-link" href="../ai-mv-production-guide/">AI MV 製作完整指南 <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="site-footer__top">
+          <div class="site-footer__brand">
+            <a class="site-footer__name" href="../../" aria-label="糖糖 TONG TONG — 首頁">糖糖</a>
+            <p>有些話，只在雨裡說。</p>
+          </div>
+          <nav class="site-footer__nav" aria-label="頁尾導覽">
+            <a href="../../#about">關於糖糖</a>
+            <a href="../../#film">音樂影像</a>
+            <a href="../../#worlds">兩種光</a>
+            <a href="../../#lyrics">歌詞</a>
+            <a href="../../#side-b">另一個她</a>
+            <a href="../../works/">作品</a>
+            <a href="../../blog/">Blog 教室</a>
+            <a href="../../blog/ai-mv-production-guide/">AI MV 指南</a>
+            <a href="../../about/">關於本站</a>
+            <a href="https://www.youtube.com/@tangtang.tongtong" target="_blank" rel="noopener noreferrer">YouTube <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+            <a href="../../blog/feed.xml">RSS</a>
+          </nav>
+        </div>
+        <div class="site-footer__bottom">
+          <p>© 2026 糖糖 TONG TONG</p>
+          <p class="site-footer__note">A home for the songs that only make sense in the rain.</p>
+          <a href="#top">回到頂部 <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite" aria-atomic="true" data-toast></div>
+    <!-- Cloudflare Web Analytics -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4df8648fe273441eb523e0a14c7e2757"}'></script>
+    <!-- End Cloudflare Web Analytics -->
+  </body>
+</html>

@@ -16,6 +16,8 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
 
 以下每一格，左邊係該次 generation 真正用嘅 previz；右邊係完成版 4K 母片（無格原片）。唔係 mockup，全部係實際 output。
 
+**每一段嘅完整 prompt、references 同 Higgsfield 設定：**[8 段生成設定](../rainy-street-generation-prompts/)
+
 ## 先看數據：8 段、resolution、upscale
 
 | 格 | 完成版時間 | 生成 model | 生成 resolution | 4K 完成 |
