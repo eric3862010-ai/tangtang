@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T12:40:29.881Z",
-  "generatedAtHkt": "2026-12-21 20:40",
+  "generatedAt": "2026-12-21T13:00:28.469Z",
+  "generatedAtHkt": "2026-12-21 21:00",
   "mode": "live",
   "origin": "https://tangtangtongtong.ai",
   "pages": [
@@ -103,12 +103,12 @@
         "CollectionPage",
         "Blog"
       ],
-      "images": 6,
+      "images": 7,
       "imagesMissingAlt": 0,
-      "imagesEmptyAlt": 6,
+      "imagesEmptyAlt": 7,
       "imagesNoDimensions": 0,
-      "links": 43,
-      "htmlBytes": 25977
+      "links": 46,
+      "htmlBytes": 27979
     },
     {
       "url": "https://tangtangtongtong.ai/blog/ai-mv-production-guide/",
@@ -130,8 +130,8 @@
       "imagesMissingAlt": 0,
       "imagesEmptyAlt": 0,
       "imagesNoDimensions": 0,
-      "links": 70,
-      "htmlBytes": 30085
+      "links": 71,
+      "htmlBytes": 30232
     },
     {
       "url": "https://tangtangtongtong.ai/blog/rainy-street-mv-breakdown/",
@@ -242,8 +242,31 @@
       "imagesMissingAlt": 0,
       "imagesEmptyAlt": 0,
       "imagesNoDimensions": 0,
-      "links": 56,
-      "htmlBytes": 37643
+      "links": 58,
+      "htmlBytes": 37983
+    },
+    {
+      "url": "https://tangtangtongtong.ai/blog/rainy-street-generation-prompts/",
+      "path": "/blog/rainy-street-generation-prompts/",
+      "title": "《雨の街で》8 段生成設定：prompt、references｜糖糖教室",
+      "titleWidth": 54,
+      "descriptionWidth": 157,
+      "h1": 1,
+      "jsonLd": [
+        "WebSite",
+        "Organization",
+        "Person",
+        "WebPage",
+        "BreadcrumbList",
+        "BlogPosting",
+        "FAQPage"
+      ],
+      "images": 1,
+      "imagesMissingAlt": 0,
+      "imagesEmptyAlt": 0,
+      "imagesNoDimensions": 0,
+      "links": 94,
+      "htmlBytes": 59087
     }
   ],
   "findings": [],

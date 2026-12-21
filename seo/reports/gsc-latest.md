@@ -1,6 +1,6 @@
 # Google Search Console — 糖糖 TONG TONG
 
-- 時間：2026-12-21 20:54（HKT）
+- 時間：2026-12-21 21:02（HKT）
 - Resource：https://tangtangtongtong.ai/
 - Indexed：**9/12**
 
@@ -13,11 +13,11 @@
 | /works/ | Submitted and indexed | 2026-12-21T11:14:26Z | — |
 | /works/rain-night-vol-01/ | Submitted and indexed | 2026-12-21T12:00:40Z | Breadcrumbs |
 | /blog/ | Submitted and indexed | 2026-12-21T11:58:30Z | — |
-| /blog/ai-mv-production-guide/ | Discovered - currently not indexed | — | — |
+| /blog/ai-mv-production-guide/ | URL is unknown to Google | — | — |
 | /blog/rainy-street-mv-breakdown/ | Submitted and indexed | 2026-12-21T11:59:35Z | Breadcrumbs |
 | /blog/same-tangtang-character-consistency/ | Submitted and indexed | 2026-12-21T12:27:07Z | Breadcrumbs |
 | /blog/mv-to-web-720p/ | Submitted and indexed | 2026-12-21T12:08:45Z | Breadcrumbs |
-| /blog/pixelate-sensitive-video/ | URL is unknown to Google | — | — |
+| /blog/pixelate-sensitive-video/ | Discovered - currently not indexed | — | — |
 | /blog/shot-consistency-previz-vs-final/ | Submitted and indexed | 2026-12-21T11:48:15Z | Breadcrumbs |
 | /blog/rainy-street-generation-prompts/ | URL is unknown to Google | — | — |
 
