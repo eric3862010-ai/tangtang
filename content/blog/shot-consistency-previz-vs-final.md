@@ -5,7 +5,7 @@ date: "2026-12-21"
 order: 5
 category: "鏡頭設計"
 tags: ["鏡頭一致", "Previz", "Seedance 2.5", "Topaz", "Upscale", "Lanczos"]
-cover: "assets/images/previz-vs-final-cover-1600.webp"
+cover: "assets/images/previz-vs-final-cover-1600.webp?v=2"
 coverAlt: "《雨の街で》鏡頭一致性比較：左邊是 3D previz 白模，右邊是 Seedance 2.5 生成完成版。"
 summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale 和四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K）。"
 ---
@@ -47,9 +47,9 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
 
 <div class="shot-compare-stack">
 <figure class="shot-compare" id="shot-a0">
-  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-a0-960.webp" width="1280" height="720" aria-label="01 A0，00:00–00:28：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
-    <source src="../../assets/video/previz-vs-final-01-a0.mp4" type="video/mp4" />
-    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-01-a0.mp4">下載這段比較 MP4</a></p>
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-a0-960.webp?v=2" width="1280" height="720" aria-label="01 A0，00:00–00:28：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
+    <source src="../../assets/video/previz-vs-final-01-a0.mp4?v=2" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-01-a0.mp4?v=2">下載這段比較 MP4</a></p>
   </video>
   <figcaption>
     <span class="shot-compare__kicker">01 / 08 · A0 · <time>00:00–00:28</time></span>
@@ -60,9 +60,9 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
   </figcaption>
 </figure>
 <figure class="shot-compare" id="shot-a">
-  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-a-960.webp" width="1280" height="720" aria-label="02 A，00:28–00:58：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
-    <source src="../../assets/video/previz-vs-final-02-a.mp4" type="video/mp4" />
-    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-02-a.mp4">下載這段比較 MP4</a></p>
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-a-960.webp?v=2" width="1280" height="720" aria-label="02 A，00:28–00:58：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
+    <source src="../../assets/video/previz-vs-final-02-a.mp4?v=2" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-02-a.mp4?v=2">下載這段比較 MP4</a></p>
   </video>
   <figcaption>
     <span class="shot-compare__kicker">02 / 08 · A · <time>00:28–00:58</time></span>
@@ -73,9 +73,9 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
   </figcaption>
 </figure>
 <figure class="shot-compare" id="shot-b2">
-  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-b2-960.webp" width="1280" height="720" aria-label="03 B2，00:58–01:28：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
-    <source src="../../assets/video/previz-vs-final-03-b2.mp4" type="video/mp4" />
-    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-03-b2.mp4">下載這段比較 MP4</a></p>
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-b2-960.webp?v=2" width="1280" height="720" aria-label="03 B2，00:58–01:28：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
+    <source src="../../assets/video/previz-vs-final-03-b2.mp4?v=2" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-03-b2.mp4?v=2">下載這段比較 MP4</a></p>
   </video>
   <figcaption>
     <span class="shot-compare__kicker">03 / 08 · B2 · <time>00:58–01:28</time></span>
@@ -86,9 +86,9 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
   </figcaption>
 </figure>
 <figure class="shot-compare" id="shot-c5">
-  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-c5-960.webp" width="1280" height="720" aria-label="04 C5，01:28–01:58：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
-    <source src="../../assets/video/previz-vs-final-04-c5.mp4" type="video/mp4" />
-    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-04-c5.mp4">下載這段比較 MP4</a></p>
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-c5-960.webp?v=2" width="1280" height="720" aria-label="04 C5，01:28–01:58：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
+    <source src="../../assets/video/previz-vs-final-04-c5.mp4?v=2" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-04-c5.mp4?v=2">下載這段比較 MP4</a></p>
   </video>
   <figcaption>
     <span class="shot-compare__kicker">04 / 08 · C5 · <time>01:28–01:58</time></span>
@@ -99,9 +99,9 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
   </figcaption>
 </figure>
 <figure class="shot-compare" id="shot-d3">
-  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-d3-960.webp" width="1280" height="720" aria-label="05 D3，01:58–02:28：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
-    <source src="../../assets/video/previz-vs-final-05-d3.mp4" type="video/mp4" />
-    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-05-d3.mp4">下載這段比較 MP4</a></p>
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-d3-960.webp?v=2" width="1280" height="720" aria-label="05 D3，01:58–02:28：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
+    <source src="../../assets/video/previz-vs-final-05-d3.mp4?v=2" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-05-d3.mp4?v=2">下載這段比較 MP4</a></p>
   </video>
   <figcaption>
     <span class="shot-compare__kicker">05 / 08 · D3 · <time>01:58–02:28</time></span>
@@ -112,9 +112,9 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
   </figcaption>
 </figure>
 <figure class="shot-compare" id="shot-e3">
-  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-e3-960.webp" width="1280" height="720" aria-label="06 E3，02:28–02:58：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
-    <source src="../../assets/video/previz-vs-final-06-e3.mp4" type="video/mp4" />
-    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-06-e3.mp4">下載這段比較 MP4</a></p>
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-e3-960.webp?v=2" width="1280" height="720" aria-label="06 E3，02:28–02:58：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
+    <source src="../../assets/video/previz-vs-final-06-e3.mp4?v=2" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-06-e3.mp4?v=2">下載這段比較 MP4</a></p>
   </video>
   <figcaption>
     <span class="shot-compare__kicker">06 / 08 · E3 · <time>02:28–02:58</time></span>
@@ -125,9 +125,9 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
   </figcaption>
 </figure>
 <figure class="shot-compare" id="shot-f5">
-  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-f5-960.webp" width="1280" height="720" aria-label="07 F5，02:58–03:28：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
-    <source src="../../assets/video/previz-vs-final-07-f5.mp4" type="video/mp4" />
-    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-07-f5.mp4">下載這段比較 MP4</a></p>
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-f5-960.webp?v=2" width="1280" height="720" aria-label="07 F5，02:58–03:28：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
+    <source src="../../assets/video/previz-vs-final-07-f5.mp4?v=2" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-07-f5.mp4?v=2">下載這段比較 MP4</a></p>
   </video>
   <figcaption>
     <span class="shot-compare__kicker">07 / 08 · F5 · <time>02:58–03:28</time></span>
@@ -138,9 +138,9 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
   </figcaption>
 </figure>
 <figure class="shot-compare" id="shot-g6">
-  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-g6-960.webp" width="1280" height="720" aria-label="08 G6，03:28–03:55：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
-    <source src="../../assets/video/previz-vs-final-08-g6.mp4" type="video/mp4" />
-    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-08-g6.mp4">下載這段比較 MP4</a></p>
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-g6-960.webp?v=2" width="1280" height="720" aria-label="08 G6，03:28–03:55：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
+    <source src="../../assets/video/previz-vs-final-08-g6.mp4?v=2" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-08-g6.mp4?v=2">下載這段比較 MP4</a></p>
   </video>
   <figcaption>
     <span class="shot-compare__kicker">08 / 08 · G6 · <time>03:28–03:55</time></span>
