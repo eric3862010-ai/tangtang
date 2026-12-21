@@ -40,6 +40,16 @@ Seedance 每次生成都是獨立 take；三個 A0 的構圖、表情、雨點�
 
 > 匯率估算：用之前實際用過的 75 credits ≈ HK$25（即 1 credit ≈ HK$0.333）。未計月費、稅、匯率波動及失敗的 take。
 
+<figure class="data-chart" data-chart>
+  <figcaption class="data-chart__title">A0 30 秒：三個版本嘅 credits 成本<span class="data-chart__sub">Credits；越長越貴。換算：75 credits ≈ HK$25。</span></figcaption>
+  <div class="data-chart__bars">
+    <div class="data-chart__row" data-value="840" style="--bar:100.00%"><span class="data-chart__label">4K native</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">840 credits ≈ HK$280</span></div>
+    <div class="data-chart__row" data-value="480" style="--bar:57.14%"><span class="data-chart__label">1080p 直接生成</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">480 credits ≈ HK$160</span></div>
+    <div class="data-chart__row data-chart__row--alt" data-value="189" style="--bar:22.50%"><span class="data-chart__label">480p → Starlight 2.5</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">189 credits ≈ HK$63</span></div>
+  </div>
+  <p class="data-chart__note">4K native 係 1080p 嘅 1.75 倍 credits，但目視唔一定最清；480p→Starlight 最平。成本唔等於質素排名。</p>
+</figure>
+
 ## 比較片：全畫面 + 1:1 crop
 
 <figure class="shot-compare" id="native-4k-vs-starlight-a0">

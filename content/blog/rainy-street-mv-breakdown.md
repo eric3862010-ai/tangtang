@@ -48,6 +48,16 @@ summary: "先有 52 個鏡頭、兩個世界的初稿，才有 00:26 起一鏡�
 
 兩邊都無格仔。想單獨重溫，可以[睇初稿完整版](#draft-film)或[回主站睇完成版](../../#film)。
 
+<figure class="data-chart" data-chart>
+  <figcaption class="data-chart__title">初稿 → 完成版：兩種拍法<span class="data-chart__sub">初稿：52 個鏡頭；完成版：8 段生成來源接成 1 條長鏡。</span></figcaption>
+  <div class="data-chart__bars">
+    <div class="data-chart__row" data-value="52" style="--bar:100.00%"><span class="data-chart__label">初稿：52 個鏡頭</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">52 個鏡頭</span></div>
+    <div class="data-chart__row" data-value="8" style="--bar:15.38%"><span class="data-chart__label">完成版：8 段生成</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">8 段</span></div>
+    <div class="data-chart__row data-chart__row--alt" data-value="1" style="--bar:1.92%"><span class="data-chart__label">完成版：1 條長鏡</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">1 條長鏡</span></div>
+  </div>
+  <p class="data-chart__note">片長：初稿 3:53.75（233.75 秒）；完成版 3:58.87（238.87 秒）。初稿係一句歌詞一個鏡頭；完成版由 00:26 起一鏡到底。</p>
+</figure>
+
 ![透明雨傘下，糖糖以側臉望住雨夜的街頭。](../../assets/images/about-umbrella-1400.webp)
 
 ## 0. 起點：歌已經存在

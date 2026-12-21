@@ -53,6 +53,26 @@ faq:
 
 > **角色 reference：** 所有段都用同一張臉；角色來自 Higgsfield Soul ID **B_JP** — `f04ad926-59e4-4d47-8a1e-19d405748a90`。角色設定見[角色一致性教學](../same-tangtang-character-consistency/)。
 
+<figure class="data-chart" data-chart>
+  <figcaption class="data-chart__title">8 段生成 resolution 分佈<span class="data-chart__sub">4K ×4、1080p ×1、480p ×3。</span></figcaption>
+  <div class="data-chart__bars">
+    <div class="data-chart__row" data-value="4" style="--bar:100.00%"><span class="data-chart__label">4K</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">4 段</span></div>
+    <div class="data-chart__row" data-value="1" style="--bar:25.00%"><span class="data-chart__label">1080p</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">1 段</span></div>
+    <div class="data-chart__row data-chart__row--alt" data-value="3" style="--bar:75.00%"><span class="data-chart__label">480p（後放大）</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">3 段</span></div>
+  </div>
+  <p class="data-chart__note">A、E、F、G 是 4K；A0 是 1080p；B2、C5、D3 是 480p，之後放大入 4K master。每段都係 30 秒 Seedance 2.5。</p>
+</figure>
+
+<figure class="data-chart" data-chart>
+  <figcaption class="data-chart__title">References 一覽：25 個檔案<span class="data-chart__sub">13 張圖、8 條 previz、4 條 vocal。</span></figcaption>
+  <div class="data-chart__bars">
+    <div class="data-chart__row" data-value="13" style="--bar:100.00%"><span class="data-chart__label">圖片（start／end／image refs）</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">13 張</span></div>
+    <div class="data-chart__row" data-value="8" style="--bar:61.54%"><span class="data-chart__label">three.js previz video</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">8 條</span></div>
+    <div class="data-chart__row" data-value="4" style="--bar:30.77%"><span class="data-chart__label">vocal audio refs</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">4 條</span></div>
+  </div>
+  <p class="data-chart__note">全部 25 個原檔都放在 assets/references/rainy-street/，逐段清單見下表。</p>
+</figure>
+
 ## 逐段生成設定
 
 每段都有自己嘅 prompt、start / end image、image references、video reference（3D previz）同 audio reference（vocal 切片）。**撳檔名可以開原檔**；共用嘅 reference 檔會喺多段重複出現。

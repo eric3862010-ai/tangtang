@@ -366,6 +366,37 @@
     }
   }
 
+  /* Animated bar charts --------------------------------------------------- */
+
+  const charts = qsa("[data-chart]");
+  if (charts.length) {
+    charts.forEach((chart) => {
+      const rows = qsa(".data-chart__row", chart);
+      const values = rows.map((row) => Number(row.dataset.value) || 0);
+      const max = Math.max(1, ...values);
+      rows.forEach((row) => {
+        const value = Number(row.dataset.value) || 0;
+        row.style.setProperty("--bar", `${((Math.max(0, value) / max) * 100).toFixed(2)}%`);
+      });
+    });
+
+    if (prefersReducedMotion() || !("IntersectionObserver" in window)) {
+      charts.forEach((chart) => chart.classList.add("is-visible"));
+    } else {
+      const chartObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add("is-visible");
+            chartObserver.unobserve(entry.target);
+          });
+        },
+        { threshold: 0.25 }
+      );
+      charts.forEach((chart) => chartObserver.observe(chart));
+    }
+  }
+
   /* Share ----------------------------------------------------------------- */
 
   qsa("[data-share]").forEach((button) => {

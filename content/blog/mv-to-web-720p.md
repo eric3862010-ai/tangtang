@@ -39,6 +39,19 @@ faq:
 | 9:16 完整版 | 720×1280 | 約 36 MB | 3:58.87 |
 | 9:16 精華 | 720×1280 | 約 12 MB | 1:15.00 |
 
+<figure class="data-chart" data-chart>
+  <figcaption class="data-chart__title">同一條 MV：六個版本嘅檔案大小<span class="data-chart__sub">線性比例，MB（max = 4K 原始母帶 1,050 MB）。綠色＝網站實際用嘅版本。</span></figcaption>
+  <div class="data-chart__bars">
+    <div class="data-chart__row" data-value="1050" style="--bar:100.00%"><span class="data-chart__label">4K 原始母帶（存檔）</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">約 1,050 MB</span></div>
+    <div class="data-chart__row" data-value="83" style="--bar:7.90%"><span class="data-chart__label">1080p 母帶</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">約 83 MB</span></div>
+    <div class="data-chart__row data-chart__row--alt" data-value="37" style="--bar:3.52%"><span class="data-chart__label">網站 720p 主片</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">約 37 MB</span></div>
+    <div class="data-chart__row" data-value="997" style="--bar:94.95%"><span class="data-chart__label">9:16 原始母版（用戶後期）</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">約 997 MB</span></div>
+    <div class="data-chart__row data-chart__row--alt" data-value="36" style="--bar:3.43%"><span class="data-chart__label">9:16 完整版 720p</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">約 36 MB</span></div>
+    <div class="data-chart__row" data-value="12" style="--bar:1.14%"><span class="data-chart__label">75 秒 9:16 精華</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">約 12 MB</span></div>
+  </div>
+  <p class="data-chart__note">主片由 1.05 GB 減到 37 MB，約 −96.5%。檔案大小係 bar 長度；片長三個主版本都係 3:58.87。</p>
+</figure>
+
 ## 2. 一條 FFmpeg 命令搞定
 
 ```bash

@@ -34,6 +34,16 @@ summary: "不是一句 magic prompt，而是一組減少變數的規則：同一
 
 `generate list --image --size 100` 當時回傳嘅 100 個 image jobs 中，有 50 個引用 B_JP，當中 49 個 completed。下面嘅圖，都係由呢個 Soul ID 嘅實際資料同輸出抽出嚟。
 
+<figure class="data-chart" data-chart>
+  <figcaption class="data-chart__title">B_JP 使用數據：抽樣 100 個 image jobs<span class="data-chart__sub">數字來自 `higgsfield generate list --image --size 100` 當時的抽查。</span></figcaption>
+  <div class="data-chart__bars">
+    <div class="data-chart__row" data-value="100" style="--bar:100.00%"><span class="data-chart__label">image jobs 總數</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">100 個</span></div>
+    <div class="data-chart__row" data-value="50" style="--bar:50.00%"><span class="data-chart__label">有引用 B_JP</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">50 個</span></div>
+    <div class="data-chart__row data-chart__row--alt" data-value="49" style="--bar:49.00%"><span class="data-chart__label">兩者：B_JP jobs completed</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">49 個</span></div>
+  </div>
+  <p class="data-chart__note">50 個引用 B_JP 的 job 中，49 個 completed = 98%。呢個係抽樣，不是全部歷史用量。</p>
+</figure>
+
 <figure class="prose-figure">
   <img src="../../assets/images/soul-id-bjp-reference-1600.webp" alt="B_JP 的六張參考圖：黑色短髮、碎瀏海，正面、側面、微笑等不同角度。" width="1600" height="267" loading="lazy" decoding="async" />
   <figcaption>B_JP 的六張訓練參考角度：同一張臉，由正面到側面。Soul ID 先將「這是誰」固定，prompt 再講她在做什麼。</figcaption>

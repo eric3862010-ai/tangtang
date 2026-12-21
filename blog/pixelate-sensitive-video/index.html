@@ -37,7 +37,7 @@
     </script>
     <script src="../../app.js" defer></script>
     <script src="../../content.js" defer></script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tangtangtongtong.ai/#website","url":"https://tangtangtongtong.ai/","name":"糖糖 TONG TONG","alternateName":"糖糖教室","description":"糖糖 TONG TONG 的個人網站：音樂影像、原創作品、糖糖教室 Blog 教學。","inLanguage":"zh-Hant-HK","publisher":{"@id":"https://tangtangtongtong.ai/#organization"}},{"@type":"Organization","@id":"https://tangtangtongtong.ai/#organization","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/","sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/","https://www.threads.com/@tangtang.tongtong","https://www.skool.com/tong-tong-lab-2945/about"]},{"@type":"Person","@id":"https://tangtangtongtong.ai/#person","name":"糖糖 TONG TONG","alternateName":"糖糖","url":"https://tangtangtongtong.ai/","description":"糖糖——住在雨聲裡的虛擬歌手，用日文唱未說出口的心事，用廣東話說日常。","jobTitle":"虛擬歌手・原創角色","knowsAbout":["AI 音樂影像","角色一致性","鏡頭設計","AI 歌聲","網站製作"],"image":{"@type":"ImageObject","url":"https://tangtangtongtong.ai/assets/images/og-image.jpg","width":1200,"height":630},"sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/","https://www.threads.com/@tangtang.tongtong","https://www.skool.com/tong-tong-lab-2945/about"]},{"@type":"WebPage","@id":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/#webpage","url":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/","name":"敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶","description":"FFmpeg 打格技術示範。2026-12-21 晚站長最新指示：公開網站全部影片不要格仔；本文只保留技術做法，不再是現行發佈政策。","inLanguage":"zh-Hant-HK","isPartOf":{"@id":"https://tangtangtongtong.ai/#website"},"about":{"@id":"https://tangtangtongtong.ai/#person"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tangtangtongtong.ai/assets/images/post-mosaic-demo-1600.webp"},"breadcrumb":{"@id":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://tangtangtongtong.ai/"},{"@type":"ListItem","position":2,"name":"Blog 教室","item":"https://tangtangtongtong.ai/blog/"},{"@type":"ListItem","position":3,"name":"敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶","item":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/"}]},{"@type":"BlogPosting","@id":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/#article","headline":"敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶","description":"FFmpeg 打格技術示範。2026-12-21 晚站長最新指示：公開網站全部影片不要格仔；本文只保留技術做法，不再是現行發佈政策。","url":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/","mainEntityOfPage":{"@type":"WebPage","@id":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/#webpage"},"datePublished":"2026-12-21T00:00:00+08:00","dateModified":"2026-12-21T00:00:00+08:00","inLanguage":"zh-Hant-HK","author":{"@type":"Person","@id":"https://tangtangtongtong.ai/#person","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/"},"publisher":{"@type":"Organization","@id":"https://tangtangtongtong.ai/#organization","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/","sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/","https://www.threads.com/@tangtang.tongtong","https://www.skool.com/tong-tong-lab-2945/about"]},"image":["https://tangtangtongtong.ai/assets/images/post-mosaic-demo-1600.webp"],"keywords":"打格, 私隱, FFmpeg, YouTube","articleSection":"安全與工具","wordCount":1514,"timeRequired":"PT5M","isAccessibleForFree":true,"isPartOf":{"@id":"https://tangtangtongtong.ai/blog/#blog"},"breadcrumb":{"@id":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/#breadcrumb"}},{"@type":"FAQPage","@id":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/#faq","mainEntity":[{"@type":"Question","name":"打格後，YouTube 壓縮會唔會令格仔失效？","acceptedAnswer":{"@type":"Answer","text":"未打格的像素已經被 pixelize 永久取代；之後平台重新編碼只會再壓縮畫面，不會還原原本的細節。不過最好仍用最高質素母帶做打格，之後才縮小尺寸。"}},{"@type":"Question","name":"打格、模糊和黑色遮罩有咩分別？","acceptedAnswer":{"@type":"Answer","text":"CSS overlay 只係蓋住畫面，檔案仍然有原片；blur 保留較多形狀同輪廓；pixelize 把一個區域換成粗格。高敏感度的內容，與其靠後製遮掩，不如唔好收錄或唔好上傳。"}},{"@type":"Question","name":"可以只打某一段時間嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。在 overlay 加 enable='between(t,12,28)'，t 是原始影片的秒數。先打格、後剪接或加速；如果先剪，就要重新計算時間。"}},{"@type":"Question","name":"打格的 crop 數字點樣計？","acceptedAnswer":{"@type":"Answer","text":"crop=w:h:x:y：w、h 係闊高，x、y 係左上角座標。scripts/mosaic.py 的 --region 則是 x:y:w:h，次序不同，抄的時候要望清楚。"}},{"@type":"Question","name":"只打一格夠唔夠？","acceptedAnswer":{"@type":"Answer","text":"不夠。人物或物件會移動，片頭、片尾、封面和縮圖都可能出現同一張臉。要逐段睇全片，亦要檢查影片、封面與字幕是否同一版本。"}},{"@type":"Question","name":"打格後可否只保留有格版本，刪除母帶？","acceptedAnswer":{"@type":"Answer","text":"如果確定唔再需要無格版，可以；但在清理副本之前，先確認所有公開素材都換成同一版本，唔好留低其他未處理的預覽圖或字幕截圖。"}}]}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tangtangtongtong.ai/#website","url":"https://tangtangtongtong.ai/","name":"糖糖 TONG TONG","alternateName":"糖糖教室","description":"糖糖 TONG TONG 的個人網站：音樂影像、原創作品、糖糖教室 Blog 教學。","inLanguage":"zh-Hant-HK","publisher":{"@id":"https://tangtangtongtong.ai/#organization"}},{"@type":"Organization","@id":"https://tangtangtongtong.ai/#organization","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/","sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/","https://www.threads.com/@tangtang.tongtong","https://www.skool.com/tong-tong-lab-2945/about"]},{"@type":"Person","@id":"https://tangtangtongtong.ai/#person","name":"糖糖 TONG TONG","alternateName":"糖糖","url":"https://tangtangtongtong.ai/","description":"糖糖——住在雨聲裡的虛擬歌手，用日文唱未說出口的心事，用廣東話說日常。","jobTitle":"虛擬歌手・原創角色","knowsAbout":["AI 音樂影像","角色一致性","鏡頭設計","AI 歌聲","網站製作"],"image":{"@type":"ImageObject","url":"https://tangtangtongtong.ai/assets/images/og-image.jpg","width":1200,"height":630},"sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/","https://www.threads.com/@tangtang.tongtong","https://www.skool.com/tong-tong-lab-2945/about"]},{"@type":"WebPage","@id":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/#webpage","url":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/","name":"敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶","description":"FFmpeg 打格技術示範。2026-12-21 晚站長最新指示：公開網站全部影片不要格仔；本文只保留技術做法，不再是現行發佈政策。","inLanguage":"zh-Hant-HK","isPartOf":{"@id":"https://tangtangtongtong.ai/#website"},"about":{"@id":"https://tangtangtongtong.ai/#person"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tangtangtongtong.ai/assets/images/post-mosaic-demo-1600.webp"},"breadcrumb":{"@id":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://tangtangtongtong.ai/"},{"@type":"ListItem","position":2,"name":"Blog 教室","item":"https://tangtangtongtong.ai/blog/"},{"@type":"ListItem","position":3,"name":"敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶","item":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/"}]},{"@type":"BlogPosting","@id":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/#article","headline":"敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶","description":"FFmpeg 打格技術示範。2026-12-21 晚站長最新指示：公開網站全部影片不要格仔；本文只保留技術做法，不再是現行發佈政策。","url":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/","mainEntityOfPage":{"@type":"WebPage","@id":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/#webpage"},"datePublished":"2026-12-21T00:00:00+08:00","dateModified":"2026-12-21T00:00:00+08:00","inLanguage":"zh-Hant-HK","author":{"@type":"Person","@id":"https://tangtangtongtong.ai/#person","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/"},"publisher":{"@type":"Organization","@id":"https://tangtangtongtong.ai/#organization","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/","sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/","https://www.threads.com/@tangtang.tongtong","https://www.skool.com/tong-tong-lab-2945/about"]},"image":["https://tangtangtongtong.ai/assets/images/post-mosaic-demo-1600.webp"],"keywords":"打格, 私隱, FFmpeg, YouTube","articleSection":"安全與工具","wordCount":1799,"timeRequired":"PT6M","isAccessibleForFree":true,"isPartOf":{"@id":"https://tangtangtongtong.ai/blog/#blog"},"breadcrumb":{"@id":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/#breadcrumb"}},{"@type":"FAQPage","@id":"https://tangtangtongtong.ai/blog/pixelate-sensitive-video/#faq","mainEntity":[{"@type":"Question","name":"打格後，YouTube 壓縮會唔會令格仔失效？","acceptedAnswer":{"@type":"Answer","text":"未打格的像素已經被 pixelize 永久取代；之後平台重新編碼只會再壓縮畫面，不會還原原本的細節。不過最好仍用最高質素母帶做打格，之後才縮小尺寸。"}},{"@type":"Question","name":"打格、模糊和黑色遮罩有咩分別？","acceptedAnswer":{"@type":"Answer","text":"CSS overlay 只係蓋住畫面，檔案仍然有原片；blur 保留較多形狀同輪廓；pixelize 把一個區域換成粗格。高敏感度的內容，與其靠後製遮掩，不如唔好收錄或唔好上傳。"}},{"@type":"Question","name":"可以只打某一段時間嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。在 overlay 加 enable='between(t,12,28)'，t 是原始影片的秒數。先打格、後剪接或加速；如果先剪，就要重新計算時間。"}},{"@type":"Question","name":"打格的 crop 數字點樣計？","acceptedAnswer":{"@type":"Answer","text":"crop=w:h:x:y：w、h 係闊高，x、y 係左上角座標。scripts/mosaic.py 的 --region 則是 x:y:w:h，次序不同，抄的時候要望清楚。"}},{"@type":"Question","name":"只打一格夠唔夠？","acceptedAnswer":{"@type":"Answer","text":"不夠。人物或物件會移動，片頭、片尾、封面和縮圖都可能出現同一張臉。要逐段睇全片，亦要檢查影片、封面與字幕是否同一版本。"}},{"@type":"Question","name":"打格後可否只保留有格版本，刪除母帶？","acceptedAnswer":{"@type":"Answer","text":"如果確定唔再需要無格版，可以；但在清理副本之前，先確認所有公開素材都換成同一版本，唔好留低其他未處理的預覽圖或字幕截圖。"}}]}]}</script>
     <meta property="article:published_time" content="2026-12-21T00:00:00+08:00" />
     <meta property="article:modified_time" content="2026-12-21T00:00:00+08:00" />
     <meta property="article:section" content="安全與工具" />
@@ -118,7 +118,7 @@
               <span class="tag tag--category">安全與工具</span>
               <span>發佈 <time datetime="2026-12-21">2026.12.21</time></span>
               <span>最後更新 <time datetime="2026-12-21">2026.12.21</time></span>
-              <span>約 5 分鐘</span>
+              <span>約 6 分鐘</span>
               <span class="lesson-hero__cost"><a href="../../blog/site-production-costs/">全站製作成本約 HK$4,400</a></span>
             </div>
             <h1>敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶</h1>
@@ -135,7 +135,7 @@
 
             <details class="lesson-toc-inline">
               <summary>本文目錄 <span aria-hidden="true">＋</span></summary>
-              <nav aria-label="文章目錄（流動版）"><ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">為什麼不能在網站用 overlay？</a></li><li class="toc-level-2"><a href="#sec-2">打格的原則</a></li><li class="toc-level-2"><a href="#sec-3">用 FFmpeg 做 pixelize</a></li><li class="toc-level-2"><a href="#sec-4">發佈前 checklist</a></li><li class="toc-level-2"><a href="#sec-5">幾時會用到打格？</a></li><li class="toc-level-2"><a href="#sec-6">多個區域怎樣做</a></li><li class="toc-level-2"><a href="#sec-7">為什麼要在原解像度打格？</a></li><li class="toc-level-2"><a href="#sec-8">常見錯誤</a></li><li class="toc-level-2"><a href="#sec-9">打格之後，最少檢查 5 件事</a></li><li class="toc-level-2"><a href="#sec-10">名詞小抄</a></li></ol></nav>
+              <nav aria-label="文章目錄（流動版）"><ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">一眼睇完</a></li><li class="toc-level-2"><a href="#sec-2">幾種「遮住」方法，保護程度唔同</a></li><li class="toc-level-2"><a href="#sec-3">為什麼不能在網站用 overlay？</a></li><li class="toc-level-2"><a href="#sec-4">打格的原則</a></li><li class="toc-level-2"><a href="#sec-5">用 FFmpeg 做 pixelize</a></li><li class="toc-level-2"><a href="#sec-6">發佈前 checklist</a></li><li class="toc-level-2"><a href="#sec-7">幾時會用到打格？</a></li><li class="toc-level-2"><a href="#sec-8">多個區域怎樣做</a></li><li class="toc-level-2"><a href="#sec-9">為什麼要在原解像度打格？</a></li><li class="toc-level-2"><a href="#sec-10">常見錯誤</a></li><li class="toc-level-2"><a href="#sec-11">打格之後，最少檢查 5 件事</a></li><li class="toc-level-2"><a href="#sec-12">名詞小抄</a></li></ol></nav>
             </details>
 
             <div class="prose" data-prose>
@@ -144,13 +144,57 @@
 <p>下面保留早先的 FFmpeg 打格技術文章，只作技術備忘，不再是本站現行發佈政策。</p>
 </blockquote>
 <p>有些 YouTube 影片會出現敏感畫面。當時的處理原則：<strong>先打格，後發佈；不是用 CSS 遮罩、不是等觀眾自己避開，而是把母帶中的資訊真正移除。</strong></p>
-<h2 id="sec-1">為什麼不能在網站用 overlay？</h2>
+<h2 id="sec-1">一眼睇完</h2>
+<ul>
+<li><strong>目標</strong>：把敏感像素由母帶裡真正移除，不只遮住播放器。</li>
+<li><strong>方法</strong>：<code>split</code> → <code>crop</code> → <code>pixelize</code> → <code>overlay</code> → 驗片。</li>
+<li><strong>順序</strong>：先用原解像度打格，之後才縮小、剪接、加速輸出。</li>
+<li><strong>發佈</strong>：公開資料夾只放已打格版本，唔好上傳未打格母帶。</li>
+<li><strong>範圍</strong>：影片、封面、縮圖、字幕截圖、預覽圖都要逐個檢查。</li>
+<li><strong>最高敏感</strong>：寧願唔收錄。</li>
+</ul>
+<h2 id="sec-2">幾種「遮住」方法，保護程度唔同</h2>
+<section class="prose-table" aria-label="資料表 1" tabindex="0"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>檔案的像素有冇改？</th>
+<th>可否還原？</th>
+<th>適用情況</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>CSS overlay</td>
+<td>冇</td>
+<td>一關 CSS 就見</td>
+<td>唔安全，唔應該用</td>
+</tr>
+<tr>
+<td>模糊特效（blur）</td>
+<td>標記位置經模糊；仍保留部分輪廓</td>
+<td>好難完全還原，但保護力較低</td>
+<td>低敏感、裝飾用途</td>
+</tr>
+<tr>
+<td>FFmpeg pixelize</td>
+<td>是，粗格像素直接寫入 encoding</td>
+<td>不可回復原本細節</td>
+<td>技術示範</td>
+</tr>
+<tr>
+<td>不收錄、唔上傳</td>
+<td>—</td>
+<td>—</td>
+<td>最高敏感，首選</td>
+</tr>
+</tbody></table></section>
+<h2 id="sec-3">為什麼不能在網站用 overlay？</h2>
 <ul>
 <li>YouTube 播放器不會吃你的 CSS；觀眾一按全螢幕，原片照樣可見。</li>
 <li>如果未打格的檔案已經上傳，即使介面遮住，檔案本身仍然存在；被截圖、錄屏或右鍵儲存就會流出。</li>
 <li>對私隱或敏感內容，最安全的做法是：<strong>不要把未打格版本上傳到公開平台。</strong></li>
 </ul>
-<h2 id="sec-2">打格的原則</h2>
+<h2 id="sec-4">打格的原則</h2>
 <ol>
 <li><strong>只打需要的位置</strong>，不要整條片模糊。</li>
 <li><strong>由頭到尾檢查</strong>，不要只打一格；人物行近鏡頭時範圍也要調整。可以先用固定區域，再逐段檢查有無走位。</li>
@@ -158,8 +202,42 @@
 <li>保留未打格母帶在私人存儲；公開資料夾只放已打格版本。</li>
 <li>影片和封面用同一份已打格版本。</li>
 </ol>
-<h2 id="sec-3">用 FFmpeg 做 pixelize</h2>
+<h2 id="sec-5">用 FFmpeg 做 pixelize</h2>
 <p>基本概念：<code>split</code> 一份畫面 → <code>crop</code> 區域 → <code>pixelize</code> 變粗格 → <code>overlay</code> 回原位。</p>
+<section class="prose-table" aria-label="資料表 2" tabindex="0"><table>
+<thead>
+<tr>
+<th>步驟</th>
+<th>FFmpeg filter</th>
+<th>做什麼</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><code>split</code></td>
+<td>保留原片一份，另一份用來打格</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>crop=w:h:x:y</code></td>
+<td>圈住要處理的區域</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>pixelize=w=...:h=...</code></td>
+<td>把該區換成粗格像素</td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>overlay=x:y</code></td>
+<td>把打格版貼回原位</td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>enable=&#39;between(t,12,28)&#39;</code></td>
+<td>只在指定時間段打格（如需要）</td>
+</tr>
+</tbody></table></section>
 <div class="code-block"><div class="code-block__bar"><span>bash</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>ffmpeg -i raw.mp4 -filter_complex \
 &quot;[0:v]split=2[base][tmp];\
 [tmp]crop=420:260:600:520,pixelize=w=24:h=15[pix];\
@@ -177,7 +255,7 @@
   --input raw.mp4 --output safe.mp4 \
   --region 600:520:420:260 --block 24
 </code></pre></div>
-<h2 id="sec-4">發佈前 checklist</h2>
+<h2 id="sec-6">發佈前 checklist</h2>
 <ul>
 <li><input aria-label="已逐段看過整條片（包括暫停、放大、全螢幕）" disabled type="checkbox"> 已逐段看過整條片（包括暫停、放大、全螢幕）</li>
 <li><input aria-label="已看過封面、縮圖、字幕" disabled type="checkbox"> 已看過封面、縮圖、字幕</li>
@@ -185,7 +263,7 @@
 <li><input aria-label="沒有把未打格母帶放入公開資料夾或 YouTube" disabled type="checkbox"> 沒有把未打格母帶放入公開資料夾或 YouTube</li>
 </ul>
 <p>如果某一格判斷不到，寧願打大一點、打多一格。打格是保護，不是裝飾。</p>
-<h2 id="sec-5">幾時會用到打格？</h2>
+<h2 id="sec-7">幾時會用到打格？</h2>
 <ul>
 <li>車牌、門牌、地址、電話、電郵等可以識別到私人資料的畫面。</li>
 <li>未同意的第三者面孔、名牌、文件。</li>
@@ -193,7 +271,7 @@
 <li>任何「如果被截圖就會出事」的內容。</li>
 </ul>
 <p>如果內容根本唔需要公開，最安全嘅做法係唔好上載；打格係補救，不是許可證。</p>
-<h2 id="sec-6">多個區域怎樣做</h2>
+<h2 id="sec-8">多個區域怎樣做</h2>
 <p><code>scripts/mosaic.py</code> 可以重複傳入 <code>--region</code>，逐個區域打格：</p>
 <div class="code-block"><div class="code-block__bar"><span>bash</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>python3 scripts/mosaic.py video \
   --input raw.mp4 --output safe.mp4 \
@@ -201,9 +279,9 @@
   --region 0:0:300:120 --block 24
 </code></pre></div>
 <p>用純 FFmpeg 時，<code>filter_complex</code> 可以照樣 chain 多個 <code>crop → pixelize → overlay</code>。不過每加一層就多一次輸出，先試一小段、確認位置和粗細，再跑全片。</p>
-<h2 id="sec-7">為什麼要在原解像度打格？</h2>
+<h2 id="sec-9">為什麼要在原解像度打格？</h2>
 <p>先縮小再打格，格仔會變成細小嘅模糊塊，辨識度仍然存在。先用原解像度處理，令「格仔一粒」等於原片一個清楚嘅級別，之後才縮到網站尺寸。打格範圍亦要比物件大少少，避免邊緣露出。</p>
-<h2 id="sec-8">常見錯誤</h2>
+<h2 id="sec-10">常見錯誤</h2>
 <ol>
 <li><strong>只用 CSS overlay</strong> — 檔案仍有原片，按全螢幕、儲存或下載就得。</li>
 <li><strong>只打一格</strong> — 物件一移動，上了格的位置就走位。要逐段檢查。</li>
@@ -212,7 +290,7 @@
 <li><strong>把未打格母帶留喺公開資料夾</strong> — 檔案一上傳就可以被下載，之後再遮已經太遲。</li>
 <li><strong>block 太細</strong> — 格仔太細仍然睇得清；回到原解像度放大檢查。</li>
 </ol>
-<h2 id="sec-9">打格之後，最少檢查 5 件事</h2>
+<h2 id="sec-11">打格之後，最少檢查 5 件事</h2>
 <ul>
 <li><input aria-label="由頭到尾播一次（唔好只拉 progress bar）" disabled type="checkbox"> 由頭到尾播一次（唔好只拉 progress bar）</li>
 <li><input aria-label="全螢幕、放大、暫停逐格睇" disabled type="checkbox"> 全螢幕、放大、暫停逐格睇</li>
@@ -220,8 +298,8 @@
 <li><input aria-label="公開資料夾和 YouTube 都只有打格版" disabled type="checkbox"> 公開資料夾和 YouTube 都只有打格版</li>
 <li><input aria-label="原解像度打格 → 之後才縮到網站尺寸" disabled type="checkbox"> 原解像度打格 → 之後才縮到網站尺寸</li>
 </ul>
-<h2 id="sec-10">名詞小抄</h2>
-<section class="prose-table" aria-label="資料表 1" tabindex="0"><table>
+<h2 id="sec-12">名詞小抄</h2>
+<section class="prose-table" aria-label="資料表 3" tabindex="0"><table>
 <thead>
 <tr>
 <th>名詞</th>
@@ -286,7 +364,7 @@
             <div class="lesson-aside__sticky">
               <nav class="lesson-toc" aria-label="本文目錄">
                 <h2>本文目錄</h2>
-                <ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">為什麼不能在網站用 overlay？</a></li><li class="toc-level-2"><a href="#sec-2">打格的原則</a></li><li class="toc-level-2"><a href="#sec-3">用 FFmpeg 做 pixelize</a></li><li class="toc-level-2"><a href="#sec-4">發佈前 checklist</a></li><li class="toc-level-2"><a href="#sec-5">幾時會用到打格？</a></li><li class="toc-level-2"><a href="#sec-6">多個區域怎樣做</a></li><li class="toc-level-2"><a href="#sec-7">為什麼要在原解像度打格？</a></li><li class="toc-level-2"><a href="#sec-8">常見錯誤</a></li><li class="toc-level-2"><a href="#sec-9">打格之後，最少檢查 5 件事</a></li><li class="toc-level-2"><a href="#sec-10">名詞小抄</a></li></ol>
+                <ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">一眼睇完</a></li><li class="toc-level-2"><a href="#sec-2">幾種「遮住」方法，保護程度唔同</a></li><li class="toc-level-2"><a href="#sec-3">為什麼不能在網站用 overlay？</a></li><li class="toc-level-2"><a href="#sec-4">打格的原則</a></li><li class="toc-level-2"><a href="#sec-5">用 FFmpeg 做 pixelize</a></li><li class="toc-level-2"><a href="#sec-6">發佈前 checklist</a></li><li class="toc-level-2"><a href="#sec-7">幾時會用到打格？</a></li><li class="toc-level-2"><a href="#sec-8">多個區域怎樣做</a></li><li class="toc-level-2"><a href="#sec-9">為什麼要在原解像度打格？</a></li><li class="toc-level-2"><a href="#sec-10">常見錯誤</a></li><li class="toc-level-2"><a href="#sec-11">打格之後，最少檢查 5 件事</a></li><li class="toc-level-2"><a href="#sec-12">名詞小抄</a></li></ol>
               </nav>
               <nav class="lesson-more" aria-label="更多教學">
                 <h2>更多教學</h2>

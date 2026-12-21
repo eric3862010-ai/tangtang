@@ -35,6 +35,29 @@ faq:
 - 換算：**75 credits ≈ HK$25**（1 credit ≈ HK$0.333）——用家之前實際用過的估算，亦和 Higgsfield Ultra 約 US$129／3,000 credits 嘅每 credit 價位大致相符。
 - 「期內入帳」是從帳戶結餘差額重建（4 次上升），不是信用卡月結單。未計稅、外幣手續費、優惠、退款和其他工具月費。
 
+<figure class="data-chart" data-chart>
+  <figcaption class="data-chart__title">Credits 帳：入帳、用咗、剩返<span class="data-chart__sub">同一條比例尺，Credits。</span></figcaption>
+  <div class="data-chart__bars">
+    <div class="data-chart__row" data-value="321.98" style="--bar:2.07%"><span class="data-chart__label">期初結餘（12-10）</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">321.98</span></div>
+    <div class="data-chart__row data-chart__row--alt" data-value="15541.77" style="--bar:100.00%"><span class="data-chart__label">期內入帳（4 次）</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">15,541.77</span></div>
+    <div class="data-chart__row" data-value="13235.27" style="--bar:85.16%"><span class="data-chart__label">期內用咗</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">13,235.27</span></div>
+    <div class="data-chart__row" data-value="2628.48" style="--bar:16.91%"><span class="data-chart__label">期末結餘（12-22）</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">2,628.48</span></div>
+  </div>
+  <p class="data-chart__note">期內用咗約等於入帳 85%；期末仍有 2,628.48 credits 未用。換算：75 credits ≈ HK$25，即約 HK$4,412 已用。</p>
+</figure>
+
+<figure class="data-chart" data-chart>
+  <figcaption class="data-chart__title">30 秒單價：邊個 resolution 最貴？<span class="data-chart__sub">Credits per 30 秒（Seedance 2.5）；Topaz upscale 與 4K native 分開睇。</span></figcaption>
+  <div class="data-chart__bars">
+    <div class="data-chart__row" data-value="90" style="--bar:10.71%"><span class="data-chart__label">480p</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">90 credits ≈ HK$30</span></div>
+    <div class="data-chart__row" data-value="480" style="--bar:57.14%"><span class="data-chart__label">1080p</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">480 credits ≈ HK$160</span></div>
+    <div class="data-chart__row" data-value="840" style="--bar:100.00%"><span class="data-chart__label">4K native</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">840 credits ≈ HK$280</span></div>
+    <div class="data-chart__row" data-value="99" style="--bar:11.79%"><span class="data-chart__label">Starlight 2.5 upscale</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">99 credits ≈ HK$33</span></div>
+    <div class="data-chart__row" data-value="16" style="--bar:1.90%"><span class="data-chart__label">Topaz Video standard</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">16 credits ≈ HK$5</span></div>
+  </div>
+  <p class="data-chart__note">同一條片、同一個 30 秒：4K native 係 480p 的 9.3 倍 credits；Starlight upscale 只需 99 credits。</p>
+</figure>
+
 ## 這筆錢包括了什麼？
 
 | 內容 | 是否已計入？ | 說明 |

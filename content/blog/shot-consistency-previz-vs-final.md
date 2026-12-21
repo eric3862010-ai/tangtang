@@ -189,6 +189,18 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
 | Starlight Precise 2.5（slp-2.5） | Topaz AI enhancement | 99 credits | 最銳；會「補畫」細節，可能改樣 |
 | Seedance 2.5 4K native | 重新生成，不是 upscale | 840 credits | 最後 A、E3、F5、G6 用這個；最貴 |
 
+<figure class="data-chart" data-chart>
+  <figcaption class="data-chart__title">同一段 A0 30 秒：不同 4K 做法嘅 credits<span class="data-chart__sub">Credits（唔係質素分）。Seedance 2.5 4K native 係重新生成，不是 upscale。</span></figcaption>
+  <div class="data-chart__bars">
+    <div class="data-chart__row" data-value="0" style="--bar:0.00%"><span class="data-chart__label">No upscale</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">0 credits</span></div>
+    <div class="data-chart__row" data-value="0" style="--bar:0.00%"><span class="data-chart__label">FFmpeg Lanczos 4×</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">0 credits</span></div>
+    <div class="data-chart__row" data-value="16" style="--bar:1.90%"><span class="data-chart__label">Topaz Video（sld-1）</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">16 credits</span></div>
+    <div class="data-chart__row" data-value="99" style="--bar:11.79%"><span class="data-chart__label">Starlight Precise 2.5（slp-2.5）</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">99 credits</span></div>
+    <div class="data-chart__row data-chart__row--alt" data-value="840" style="--bar:100.00%"><span class="data-chart__label">Seedance 2.5 4K native</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">840 credits</span></div>
+  </div>
+  <p class="data-chart__note">Starlight 99 credits／30 秒，4K native 840 credits／30 秒（840 = 30 秒）。成本唔代表質素；詳細觀察見上面的四格片。</p>
+</figure>
+
 <figure class="shot-compare" id="upscale-methods">
   <video controls playsinline preload="metadata" poster="../../assets/images/upscale-methods-a0-960.webp" width="1920" height="1080" aria-label="四種 upscale 方法比較：同一段 A0 的 840×460 1:1 crop，左上是 no upscale，右上是 FFmpeg Lanczos，左下是 Topaz Video sld-1，右下是 Topaz Starlight Precise 2.5。">
     <source src="../../assets/video/upscale-methods-a0.mp4" type="video/mp4" />

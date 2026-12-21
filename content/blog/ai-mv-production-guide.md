@@ -8,7 +8,7 @@ category: "完整指南"
 tags: ["AI MV", "製作流程", "指南", "雨の街で", "一鏡到底"]
 cover: "assets/images/film-poster-1600.webp"
 coverAlt: "《雨の街で》完成版劇照：糖糖撐著透明雨傘，在雨夜抬起頭。"
-summary: "由一首歌到 3:58.87 的一鏡到底：《雨の街で》由分鏡、角色一致、鏡頭 previz、生成、剪接，到網站播放的完整流程，串連 5 篇實戰教學。"
+summary: "由一首歌到 3:58.87 的一鏡到底：《雨の街で》由分鏡、角色一致、鏡頭 previz、生成、剪接，到網站播放的完整流程，串連全站實戰教學。"
 seoTitle: "AI MV 製作完整指南：《雨の街で》由歌到完成版｜糖糖教室"
 faq:
   - q: "AI MV 是不是輸入一句 prompt 就自動做好？"
@@ -19,11 +19,11 @@ faq:
     a: "完成版的 8 段全部是 Seedance 2.5。其中 A、E3、F5、G6 是 4K native；A0、B2、C5、D3 由 854×480 用 Topaz Starlight Precise 2.5 升到 4K（model value slp-2.5）。"
   - q: "我沒有 4K 母帶，可以照做嗎？"
     a: "可以從你手上的最高解像度開始。文章入面的 720p 設定只是一個經實測的起點：CRF 27、faststart、Range、WebVTT 同 preload=metadata 都可以直接照用。"
-  - q: "這 5 篇教學應該按什麼次序讀？"
+  - q: "這些教學應該按什麼次序讀？"
     a: "由上至下跟本指南：先看分鏡和角色，再看鏡頭 previz，然後是上網壓縮，最後是打格工具。每一篇都有獨立的表格和清單，也可以直接跳去你現在卡住的那一步。"
 ---
 
-> 這是一頁入口。由一首已經完成的歌開始，經過分鏡、角色一致、鏡頭一致、生成、剪接，最後變成一個可以在手機播的一鏡到底 MV。下面把《雨の街で》的完整流程和 5 篇實戰筆記排在一起。
+> 這是一頁入口。由一首已經完成的歌開始，經過分鏡、角色一致、鏡頭一致、生成、剪接，最後變成一個可以在手機播的一鏡到底 MV。下面把《雨の街で》的完整流程和全站實戰筆記排在一起。
 
 **想直接看成品：** [看《雨の街で》完成版](../../#film) · [看全部原創作品](../../works/) · [看 52 鏡初稿與完成版的比較](../rainy-street-mv-breakdown/#draft-vs-final)
 
@@ -32,7 +32,17 @@ faq:
 - **完成版**：3 分 58.87 秒，由 00:26 起一鏡到底，由 8 段 Seedance 2.5 生成來源接成。
 - **初稿**：3 分 53.75 秒，52 個鏡頭，一句歌詞一個鏡頭，冷雨夜與暖金回憶兩個世界。
 - **網站影片**：4K 母片約 1.05 GB → 720p 約 37 MB；另有 9:16 完整版約 36 MB 與 75 秒 9:16 精華約 12 MB。
-- **教學**：5 篇，由分鏡到上網，全部是實際做過、也實測過的設定。
+- **教學**：全站實戰筆記，由分鏡到上網，全部是實際做過、也實測過的設定。
+
+<figure class="data-chart" data-chart>
+  <figcaption class="data-chart__title">由 52 個鏡頭，到 8 段，再到 1 條一鏡到底<span class="data-chart__sub">鏡頭／生成段數：呢個數字愈少，愈接近一個 continuous take。</span></figcaption>
+  <div class="data-chart__bars">
+    <div class="data-chart__row" data-value="52" style="--bar:100.00%"><span class="data-chart__label">初稿：52 個鏡頭</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">52 個鏡頭</span></div>
+    <div class="data-chart__row" data-value="8" style="--bar:15.38%"><span class="data-chart__label">完成版：8 段生成來源</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">8 段</span></div>
+    <div class="data-chart__row data-chart__row--alt" data-value="1" style="--bar:1.92%"><span class="data-chart__label">最終交付：1 條長鏡</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">1 條完整片</span></div>
+  </div>
+  <p class="data-chart__note">初稿係一句歌詞一個鏡頭；完成版係 8 段約 30 秒 Seedance 2.5 生成來源，剪接成 00:26 起嘅一鏡到底。</p>
+</figure>
 
 ## 流程總覽：由歌到一鏡到底
 
