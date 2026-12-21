@@ -1,0 +1,17 @@
+{
+  "as_of": "2026-12-22T01:27:00+08:00",
+  "period_start": "2026-12-10T00:07:00+08:00",
+  "conversion_note": "75 credits ≈ HK$25 (1 credit ≈ HK$0.333); approximate, not a bank statement",
+  "opening_credits": 321.98,
+  "credits_added": 15541.77,
+  "credits_spent": 13235.27,
+  "closing_credits": 2628.48,
+  "hkd_spent_approx": 4411.76,
+  "hkd_added_approx": 5180.59,
+  "hkd_remaining_approx": 876.16,
+  "sources": [
+    "Higgsfield account status balance snapshots recorded in the generation sessions",
+    "Higgsfield job pricing notes: Seedance 2.5 4K 30s = 840 credits; 1080p 30s = 480 credits; 480p 30s = 90 credits; Topaz Starlight Precise 2.5 30s = 99 credits; Topaz Video standard 30s = 16 credits"
+  ],
+  "not_included": ["tax/FX/card fees", "Adobe/CapCut/DSH or other subscriptions", "labour time, hardware and electricity", "costs before 2026-12-10 or after 2026-12-22 01:27 HKT"]
+}

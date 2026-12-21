@@ -256,6 +256,8 @@ ReCaVSR 設定：`transformer_int8_convrot`、`scale 3.0`、`color_fix none`、s
 
 角色一致同鏡頭一致，其實係同一份功課：**少啲變數，多啲檢查。** 有咗 previz，生成唔係盲盒；你可以逐格指出「唔係呢條街」、「唔係呢個方向」、「接唔到」。唔合格那段，就唔收貨。
 
+**下一篇：**[4K native 一定最清？A0：4K vs 1080p vs 480p→Starlight 2.5 目視比較](../native-4k-vs-starlight-a0/)
+
 [上一篇：同一個糖糖，點樣唔換樣？角色一致性的 6 個實戰規則](../same-tangtang-character-consistency/)
 
 [再看：《雨の街で》初稿：由一首歌到 52 個鏡頭，再到一鏡到底](../rainy-street-mv-breakdown/)

@@ -430,6 +430,7 @@ function buildArticle(post, index, posts) {
               <span>發佈 <time datetime="${post.date}">${post.dateLabel}</time></span>
               <span>最後更新 <time datetime="${post.updated}">${dateLabel(post.updated)}</time></span>
               <span>約 ${post.reading} 分鐘</span>
+              <span class="lesson-hero__cost"><a href="../../blog/site-production-costs/">全站製作成本約 HK$4,400</a></span>
             </div>
             <h1>${titleHtml(post.title)}</h1>
             <p class="lesson-hero__summary">${escapeHtml(post.summary)}</p>
@@ -639,7 +640,7 @@ function buildWorksIndex(items) {
               唱過的、演過的、被拍下的。這裡收集糖糖的音樂影像、影像集與街場故事；有些已經放映，有些仍在製作。
             </p>
           </div>
-          <p class="works-hero__note">由《雨の街で》的一場雨開始，<br />再走到另一個故事。</p>
+          <p class="works-hero__note">由《雨の街で》的一場雨開始，<br />再走到另一個故事。<br /><a class="text-link text-link--light" href="../blog/site-production-costs/">製作成本公開：全站所有內容約 HK$4,400 →</a></p>
         </div>
       </section>
 
@@ -993,6 +994,7 @@ function buildAboutPage() {
                 <li><a href="../works/">原創作品</a> — 音樂影像、影像集與街場故事。</li>
                 <li><a href="../blog/">糖糖教室</a> — AI 音樂影像、角色一致性、鏡頭設計與網站製作的實戰筆記。</li>
                 <li><a href="../blog/ai-mv-production-guide/">AI MV 製作完整指南</a> — 由歌到一鏡到底的流程入口，串連全部教學。</li>
+                <li><a href="../blog/site-production-costs/">製作成本公開</a> — 全站文字、Blog、影片、圖片大約花了幾多 HK$。</li>
               </ul>
 
               <h2>糖糖教室的內容是怎樣來的？</h2>

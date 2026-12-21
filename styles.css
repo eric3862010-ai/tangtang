@@ -2279,6 +2279,24 @@ h3 {
   color: var(--aqua);
 }
 
+.site-footer__cost {
+  margin: 14px 0 0;
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+.site-footer__cost a {
+  display: inline-flex;
+  align-items: center;
+  padding-bottom: 2px;
+  border-bottom: 1px solid currentColor;
+  color: var(--aqua);
+}
+
+.site-footer__cost a:hover {
+  color: var(--pink);
+}
+
 /* Toast and progressive reveal ------------------------------------------- */
 
 .toast {

@@ -685,6 +685,16 @@
   line-height: 1.5;
 }
 
+.lesson-hero__cost a {
+  padding-bottom: 2px;
+  border-bottom: 1px solid currentColor;
+  color: var(--berry);
+}
+
+.lesson-hero__cost a:hover {
+  color: var(--pink);
+}
+
 .lesson-layout {
   display: grid;
   grid-template-columns: minmax(0, 760px) 258px;

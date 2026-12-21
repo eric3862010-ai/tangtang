@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tangtangtongtong.ai/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image>
       <image:loc>https://tangtangtongtong.ai/assets/images/hero-rain-1800.webp</image:loc>
       <image:caption>糖糖的近鏡：黑色短髮、米色針織與駝色大衣，站在雨夜霓虹街頭。</image:caption>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://tangtangtongtong.ai/about/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image>
       <image:loc>https://tangtangtongtong.ai/assets/images/about-umbrella-1400.webp</image:loc>
       <image:caption>透明雨傘下，糖糖以側臉望向雨夜的街頭。</image:caption>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://tangtangtongtong.ai/works/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image>
       <image:loc>https://tangtangtongtong.ai/assets/images/film-poster-1600.webp</image:loc>
       <image:caption>《雨の街で》完成版劇照：糖糖撐著透明傘，在雨夜抬起頭。</image:caption>
@@ -65,7 +65,7 @@
   </url>
   <url>
     <loc>https://tangtangtongtong.ai/works/rain-night-vol-01/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image>
       <image:loc>https://tangtangtongtong.ai/assets/images/about-umbrella-1400.webp</image:loc>
       <image:caption>糖糖撐著透明雨傘，在雨夜街角側身望向遠處。</image:caption>
@@ -93,7 +93,10 @@
   </url>
   <url>
     <loc>https://tangtangtongtong.ai/blog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/native-vs-starlight-cover-1600.webp</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://tangtangtongtong.ai/assets/images/film-poster-1600.webp</image:loc>
     </image:image>
@@ -108,6 +111,22 @@
     </image:image>
     <image:image>
       <image:loc>https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tangtangtongtong.ai/blog/native-4k-vs-starlight-a0/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/native-vs-starlight-cover-1600.webp</image:loc>
+      <image:caption>4K native、1080p、480p 經 Starlight 2.5 升頻三段 A0 的並排比較。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tangtangtongtong.ai/blog/site-production-costs/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/film-poster-1600.webp</image:loc>
+      <image:caption>《雨の街で》完成版劇照：糖糖撐著透明傘，在雨夜抬起頭；本頁公開全站製作成本。</image:caption>
     </image:image>
   </url>
   <url>

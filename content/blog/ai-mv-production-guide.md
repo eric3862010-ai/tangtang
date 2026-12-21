@@ -83,6 +83,7 @@ faq:
 | 52 個鏡頭的初稿是怎樣做出來 | [《雨の街で》初稿：由一首歌到 52 個鏡頭](../rainy-street-mv-breakdown/) |
 | 角色每次生成都不一樣 | [同一個糖糖，點樣唔換樣？](../same-tangtang-character-consistency/) |
 | 鏡頭一轉就變樣、想對齊機位 | [鏡頭一致性：8 段 previz vs 生成](../shot-consistency-previz-vs-final/) |
+| 想睇 4K native 定 upscale 邊個清 | [4K native 一定最清？A0 質素目視比較](../native-4k-vs-starlight-a0/) |
 | 1 GB 的 MV 怎樣放上網站 | [1.05 GB 的 4K MV，怎樣變成 37 MB 的網站影片？](../mv-to-web-720p/) |
 | 想用 FFmpeg 學打格 | [敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶](../pixelate-sensitive-video/) |
 
@@ -102,6 +103,7 @@ faq:
 
 - [看《雨の街で》完成版](../../#film)
 - [看 52 鏡初稿的完整版與初稿 vs 完成版比較](../rainy-street-mv-breakdown/#draft-film)
+- [4K native 一定最清？A0：4K vs 1080p vs 480p→Starlight 2.5 目視比較](../native-4k-vs-starlight-a0/)
 - [看糖糖教室全部教學](../)
 - [關於糖糖與這個網站](../../about/)
 
