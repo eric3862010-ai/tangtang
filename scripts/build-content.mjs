@@ -677,7 +677,7 @@ function buildWorksIndex(items) {
       </section>`;
 
   const worksDescription =
-    "糖糖 TONG TONG 的原創作品：雨の街で音樂影像與 52 鏡初稿、75 秒直式精華、雨夜影像集、街場・7 號。";
+    "糖糖 TONG TONG 的原創作品：雨の街で音樂影像與 52 鏡初稿、9:16 完整版、75 秒直式精華、雨夜影像集、街場・7 號。";
   const worksUrl = absolute("works/");
   const jsonLd = graph([
     ...entityNodes(),
@@ -912,7 +912,7 @@ function llmsTxt(posts, works, series) {
     "",
     `- [首頁](${absolute("")}): 簡介、音樂影像《雨の街で》與最新教學`,
     `- [關於糖糖與這個網站](${absolute("about/")}): 糖糖是誰、網站內容、資料來源與最後更新`,
-    `- [原創作品](${absolute("works/")}): 音樂影像、75 秒直式精華、影像集與街場故事`,
+    `- [原創作品](${absolute("works/")}): 音樂影像、9:16 完整版、75 秒直式精華、影像集與街場故事`,
     `- [雨夜，一個人。影像集](${absolute(`works/${series.slug}/`)}): 六張《雨の街で》完成版定格`,
     `- [Blog 教室](${absolute("blog/")}): AI 音樂影像、角色一致性、聲音與網站製作的實戰筆記`,
     "",
@@ -923,6 +923,7 @@ function llmsTxt(posts, works, series) {
     "## 音樂影像",
     "",
     "- [《雨の街で》完整版](https://tangtangtongtong.ai/#film): 3 分 59 秒，一鏡到底；日文原文與繁體中文字幕",
+    "- 《雨の街で》9:16 完整版: https://tangtangtongtong.ai/?watch=vertical#film （3 分 59 秒，直式全片）",
     "- 《雨の街で》75 秒・雨夜精華: https://tangtangtongtong.ai/?watch=short#film （9:16）",
     "",
     "## 原創作品",
@@ -984,7 +985,7 @@ function buildAboutPage() {
 
               <h2>這個網站有什麼？</h2>
               <ul>
-                <li><a href="../#film">《雨の街で》音樂影像</a> — 3 分 58.87 秒的完成版，由 00:26 起一鏡到底；另有 52 鏡初稿與 75 秒直式精華。</li>
+                <li><a href="../#film">《雨の街で》音樂影像</a> — 3 分 58.87 秒的完成版，由 00:26 起一鏡到底；另有 52 鏡初稿、9:16 完整版與 75 秒直式精華。</li>
                 <li><a href="../works/">原創作品</a> — 音樂影像、影像集與街場故事。</li>
                 <li><a href="../blog/">糖糖教室</a> — AI 音樂影像、角色一致性、鏡頭設計與網站製作的實戰筆記。</li>
                 <li><a href="../blog/ai-mv-production-guide/">AI MV 製作完整指南</a> — 由歌到一鏡到底的流程入口，串連全部教學。</li>

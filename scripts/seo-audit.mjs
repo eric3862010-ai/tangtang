@@ -362,7 +362,7 @@ function auditPage(page, doc) {
 
   if (pathname === "/" && doc.ldNodes.some((node) => node["@type"] === "VideoObject")) {
     const videos = doc.ldNodes.filter((node) => node["@type"] === "VideoObject");
-    if (videos.length < 2) add("warn", url, "video-schema", "主頁只有一個 VideoObject（完整版＋75 秒精華）");
+    if (videos.length < 2) add("warn", url, "video-schema", "主頁應有 3 個 VideoObject（完整版、9:16 完整版＋75 秒精華）");
     for (const video of videos) {
       if (!hasValue(video.duration)) add("warn", url, "video-duration", "VideoObject 缺 duration");
     }

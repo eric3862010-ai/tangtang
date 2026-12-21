@@ -83,7 +83,7 @@ GitHub Pages 由 main push 到公開大約 1 分鐘。`seo:postdeploy` 會每 10
 - **hreflang**：`zh-Hant-HK` 與 `x-default`，每頁指向自己。
 - **Open Graph / Twitter**：title、description、image、image:alt、image width/height（真實圖片尺寸）、twitter:title/description/image:image_alt。
 - **JSON-LD `@graph`**：所有頁面都有 WebSite + Organization + Person + WebPage；`@id` 用 stable fragment（`#website`、`#person`、`#organization`、`#webpage`、`#article`、`#breadcrumb`）。
-  - `/`：+ 兩個 VideoObject（完整版 3:59、75 秒精華 1:15）
+  - `/`：+ 三個 VideoObject（完整版 3:59、9:16 完整版 3:59、75 秒精華 1:15）
   - `/blog/`：+ Blog（blogPost list）＋ CollectionPage
   - `/blog/<slug>/`：+ BlogPosting（author、publisher、datePublished、dateModified、wordCount、timeRequired、image、keywords、articleSection）＋ BreadcrumbList（首頁 → Blog 教室 → 文章）
   - `/blog/<slug>/` 有 frontmatter `faq:` 時：+ FAQPage；頁面亦會顯示可展開 FAQ

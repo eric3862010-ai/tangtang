@@ -237,6 +237,7 @@ export function homeGraph({ pageTitle, pageDescription, ogImage = "assets/images
       "@id": `${url}#webpage`,
       hasPart: [
         { "@id": `${ORIGIN}/#film-full` },
+        { "@id": `${ORIGIN}/#film-vertical` },
         { "@id": `${ORIGIN}/#film-short` },
       ],
     },
@@ -250,6 +251,20 @@ export function homeGraph({ pageTitle, pageDescription, ogImage = "assets/images
       uploadDate: "2026-12-21T00:00:00+08:00",
       duration: "PT3M59S",
       contentUrl: absolute("assets/video/rainy-street-film-720p.mp4"),
+      inLanguage: "ja",
+      isFamilyFriendly: true,
+      mainEntityOfPage: { "@id": `${url}#webpage` },
+    },
+    {
+      "@type": "VideoObject",
+      "@id": `${ORIGIN}/#film-vertical`,
+      name: "《雨の街で》9:16 完整版 — 糖糖 TONG TONG",
+      description:
+        "《雨の街で》3 分 58.87 秒的 9:16 直式完整版：後期重新構圖，由頭唱到尾，保留日文原文、繁體中文字幕與片尾。",
+      thumbnailUrl: [absolute("assets/images/vertical-poster-720.webp")],
+      uploadDate: "2026-12-21T00:00:00+08:00",
+      duration: "PT3M59S",
+      contentUrl: absolute("assets/video/rainy-street-vertical-720p.mp4"),
       inLanguage: "ja",
       isFamilyFriendly: true,
       mainEntityOfPage: { "@id": `${url}#webpage` },

@@ -32,6 +32,22 @@
       "badge": "初稿 · 52 鏡"
     },
     {
+      "id": "rainy-street-vertical",
+      "type": "music",
+      "typeLabel": "音樂影像",
+      "title": "9:16 完整版・雨夜",
+      "subtitle": "《雨の街で》直式完整版",
+      "year": "2026",
+      "duration": "3:59",
+      "cover": "assets/images/vertical-poster-720.webp",
+      "coverAlt": "《雨の街で》9:16 完整版：透明傘下的糖糖抬起頭望向雨夜。",
+      "description": "3 分 58.87 秒的 9:16 完整版：後期重新構圖，由頭唱到尾，保留日文原文、繁體中文字幕與片尾。適合在手機直向看完。",
+      "href": "../?watch=vertical#film",
+      "action": "看 9:16 完整版",
+      "badge": "9:16 完整版",
+      "coverClass": "work-cover--tall"
+    },
+    {
       "id": "rainy-street-short",
       "type": "music",
       "typeLabel": "音樂影像",

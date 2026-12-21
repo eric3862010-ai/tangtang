@@ -30,7 +30,7 @@
 - `WebSite`（`#website`）— 全站
 - `Organization`（`#organization`）、`Person`（`#person`）— 同 YouTube 用 `sameAs`
 - `WebPage` — 每頁不同 `#webpage`
-- `/`：兩個 `VideoObject`（`#film-full` 3:59、`#film-short` 1:15）
+- `/`：三個 `VideoObject`（`#film-full` 3:59、`#film-vertical` 3:59、`#film-short` 1:15）
 - `/blog/`：`CollectionPage` + `Blog`（4 篇 `blogPost`）
 - 文章：`BlogPosting`（headline、description、作者、publisher、datePublished、dateModified、image、keywords、articleSection、wordCount、timeRequired、isPartOf、mainEntityOfPage）+ `BreadcrumbList`
 - `/works/`：`CollectionPage` + `ItemList`（4 個 CreativeWork）

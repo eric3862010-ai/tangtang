@@ -12,13 +12,13 @@
 
 - **首頁／作品主視覺**：糖糖、雨夜近鏡、主標語與「看《雨の街で》」主行動。
 - **一半是糖，一半是雨**：人物介紹與資料列（22 歲為角色設定）。
-- **音樂影像**：《雨の街で》完成版（一鏡到底）3 分 58.87 秒；720p 約 36 MB＋75 秒 9:16 精華約 10 MB。由 00:26 起一鏡到底、8 章節跳轉、可選雙語 WebVTT 字幕軌、無聲文字版。`?watch=short#film` 可直接開短版。3:53.75 的 52 鏡初稿亦有 720p 完整版同「初稿 vs 完成版」全長對照（喺初稿製作教學）。
+- **音樂影像**：《雨の街で》完成版（一鏡到底）3 分 58.87 秒；720p 約 36 MB＋9:16 完整版約 36 MB＋75 秒 9:16 精華約 10 MB。由 00:26 起一鏡到底、8 章節跳轉、可選雙語 WebVTT 字幕軌、無聲文字版。`?watch=vertical#film` 直接開 9:16 完整版，`?watch=short#film` 開 75 秒精華。3:53.75 的 52 鏡初稿亦有 720p 完整版同「初稿 vs 完成版」全長對照（喺初稿製作教學）。
 - **兩種光**：可拖動／鍵盤操作的雨夜 × 雨後天光對比。
 - **歌詞**：44 段完成版歌詞（日文＋繁體中文，照完成版 MV 畫面字幕原文，含重複段）。上一句／下一句、隨機、複製這句；「全部歌詞」可選任一句及複製全文。
 - **糖糖教室**：首頁最新教學 band（由 builder 自動更新），連去 Blog 教學。
 - **8 段生成設定**：`blog/rainy-street-generation-prompts/` 公開完成版 8 段 prompt、start/end image、image/video/audio references 同 Higgsfield 設定；原檔在 `assets/references/rainy-street/`，可用 `generation-prompts.json` 下載。
 - **Blog 教室**：7 篇首發教學、分類 filter、即時搜尋、推薦閱讀順序、每篇有目錄、code copy、上下篇。原始檔在 `content/blog/*.md`。
-- **原創作品**：`works/` 有 5 件作品（《雨の街で》完成版／初稿／9:16 精華／影像集／街場）。影像集 `works/rain-night-vol-01/` 有 6 張 MV 定格。作品類型可 filter。
+- **原創作品**：`works/` 有 6 件作品（《雨の街で》完成版／初稿／9:16 完整版／75 秒精華／影像集／街場）。影像集 `works/rain-night-vol-01/` 有 6 張 MV 定格。作品類型可 filter。
 - **全站無格（2026-12-21 晚）**：主片、short、初稿、對照片及比較片全部用無格完成版母片；`content/works.json` 已無 `censored` 欄。舊 `blog/pixelate-sensitive-video/` 只係 FFmpeg 打格技術備忘，不再是現行政策。
 - **官方頻道**：YouTube [@tangtang.tongtong](https://www.youtube.com/@tangtang.tongtong) 已連結。YouTube 影片仍然 private，全部未經明確批准不會公開／排程；網站冇連結任何 private 上載。
 - **Instagram**：`@tangtang.tongtong` 已開；網站暫未加 link。
@@ -90,6 +90,7 @@ Builder 會：
 
 - `assets/video/rainy-street-film-720p.mp4` ← 完成版 4K 母片直接 1280×720（30fps）。
 - `assets/video/rainy-street-short-720p.mp4` ← 4K 母片 2:40–3:55，中心 9:16 crop → 720×1280。
+- `assets/video/rainy-street-vertical-720p.mp4` ← 用戶後期製作 9:16 完整版母版（2160×3840）→ 720×1280，3:58.87。
 - `assets/video/rainy-street-draft-720p.mp4` ← 舊 52 鏡初稿 1080p（3:53.75）→ 720p（24fps）。
 - `assets/video/rainy-street-draft-vs-final-1080p.mp4` ← 初稿 vs 完成版全長對照，用歌曲聲軌對齊（完成版 = 初稿 + 2.23 秒）。
 - 所有 previz、upscale 比較片同樣用無格 4K 母片。
@@ -117,7 +118,7 @@ scripts/
   mosaic.py           圖片／影片真打格（ffmpeg / Pillow）
 assets/
   images/             1200–1800px WebP 1x/2x srcset ＋ og-image.jpg
-  video/              720p full film 與 75 秒 9:16 short
+  video/              720p full film、9:16 完整版與 75 秒 9:16 short
   fonts/              chunked WOFF2＋ fonts.css ＋ OFL licences
   rainy-street-film-ja-zh.vtt
 blog/                  GENERATED：index、7 篇文章、feed.xml
