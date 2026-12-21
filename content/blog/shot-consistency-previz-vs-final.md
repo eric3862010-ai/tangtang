@@ -9,6 +9,9 @@ tags: ["鏡頭一致", "Previz", "Seedance 2.5", "Topaz", "Upscale", "Lanczos", 
 cover: "assets/images/previz-vs-final-cover-1600.webp"
 coverAlt: "《雨の街で》鏡頭一致性比較：左邊是 3D previz 白模，右邊是 Seedance 2.5 生成完成版。"
 summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale、四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K），加測 ComfyUI ReCaVSR 本地 upscale。"
+topicCost: "約 HK$318"
+topicCostDetail: "A0 upscale 四方法 115 credits（≈HK$38）＋ 4K native 對照 840 credits = 955 credits"
+topicCostTip: "最平：先用 0 credits 的 Lanczos／no upscale 看 baseline；要 AI 就 16 credits Topaz 先試，唔好一開始就用 840 credits 4K native。本地 ReCaVSR 0 credits，但要時間。"
 ---
 
 > 角色一致是同一張臉；鏡頭一致是同一條街、同一個方向、同一個速度。
@@ -23,7 +26,7 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
 
 | 格 | 完成版時間 | 生成 model | 生成 resolution | 4K 完成 |
 |---|---|---|---|---|
-| 01 A0 | 00:00–00:28 | Seedance 2.5 | 854×480 | Starlight Precise 2.5 → 3838×2158 |
+| 01 A0 | 00:00–00:28 | Seedance 2.5 | 1920×1080 | 1080p → 4K 母片 |
 | 02 A | 00:28–00:58 | Seedance 2.5 | 3840×2160 | Native 4K |
 | 03 B2 | 00:58–01:28 | Seedance 2.5 | 854×480 | Starlight Precise 2.5 → 3838×2158 |
 | 04 C5 | 01:28–01:58 | Seedance 2.5 | 854×480 | Starlight Precise 2.5 → 3838×2158 |
@@ -32,14 +35,15 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
 | 07 F5 | 02:58–03:28 | Seedance 2.5 | 3840×2160 | Native 4K |
 | 08 G6 | 03:28–03:55 | Seedance 2.5 | 3840×2160 | Native 4K |
 
-**全部 8 段都是 Seedance 2.5 生成。** A、E3、F5、G6 最後是 **4K native**（3840×2160，沒有再 upscale）；A0、B2、C5、D3 是 **480p 生成後用 Topaz Starlight Precise 2.5 升上 4K**。
+**全部 8 段都是 Seedance 2.5 生成。** A、E3、F5、G6 最後是 **4K native**（3840×2160，沒有再 upscale）；A0 是最終改成直接生成 1080p；B2、C5、D3 是 **480p 生成後用 Topaz Starlight Precise 2.5 升上 4K**。
 
 ## 最後用什麼 upscale？
 
 最後用嘅係 **Topaz Labs Starlight Precise 2.5**，透過 Higgsfield 的 Topaz Video Upscale 做。對應嘅 model 值係 **`slp-2.5`**，輸出平時是 3838×2158，最後放入 3840×2160 的 4K canvas。檔案 metadata 都有寫 `topazcloud=slp-2.5`、`topazcloud_application=Topaz Cloud`。
 
-- 8 段之中，4 段（A0、B2、C5、D3）係 854×480 → Starlight Precise 2.5 → 4K。
-- 另外 4 段（A、E3、F5、G6）後期重新用 Seedance 2.5 出 4K native，**冇經過 upscale**。
+- 8 段之中，3 段（B2、C5、D3）係 854×480 → Starlight Precise 2.5 → 4K。
+- 4 段（A、E3、F5、G6）後期重新用 Seedance 2.5 出 4K native，**冇經過 upscale**。
+- 首段 A0 最後改用直接生成的 1920×1080，再放進 4K 母片；唔係 480p upscale。
 - 早期測試用過普通 Topaz 和 FFmpeg lanczos；呢次 final 4K cut 冇用佢哋。呢版亦唔係本地 Real-ESRGAN。
 
 整個 4K 母片是 3840×2160、30fps；首段 A0 的輸出是 24fps 生成，所以上面比較片用 **24fps** 對齊 previz，未改速度。剪接前最後的四段原生 4K 重出，分別是 A、E3、F5、G6。詳細的 upscale 實驗在下面[〈有 upscale vs 冇 upscale〉](#upscale-vs-no-upscale)和[〈四種 upscale 方法〉](#upscale-methods)。
@@ -214,7 +218,7 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
   </figcaption>
 </figure>
 
-**結論：唔係愈清愈好。** Starlight Precise 2.5 的確最銳，但佢會重畫細節 —— 當時 C5 用 Starlight 4K 之後，樣貌有少少變，最後我哋將 A、E3、F5、G6 重出成 4K native；A0、B2、C5、D3 才保留 Starlight 2.5 版本。Lanczos 同普通 Topaz 最安全，但唔會返到 4K 的細節；Seedance 4K native 唔係 upscale，係重新生成一個新 take。VOSR 2.0 只是 1× 局部細節 pass（仍然 480p），所以不在呢組 4K upscale 方法入面。
+**結論：唔係愈清愈好。** Starlight Precise 2.5 的確最銳，但佢會重畫細節 —— 當時 C5 用 Starlight 4K 之後，樣貌有少少變，最後我哋將 A、E3、F5、G6 重出成 4K native，A0 最後改用直接生成 1080p；只有 B2、C5、D3 保留 Starlight 2.5 版本。Lanczos 同普通 Topaz 最安全，但唔會返到 4K 的細節；Seedance 4K native 唔係 upscale，係重新生成一個新 take。VOSR 2.0 只是 1× 局部細節 pass（仍然 480p），所以不在呢組 4K upscale 方法入面。
 
 
 ## 加測：ComfyUI + ReCaVSR 本地 upscale

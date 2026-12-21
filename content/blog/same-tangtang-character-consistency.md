@@ -8,6 +8,9 @@ tags: ["角色一致", "Soul ID", "Higgsfield", "造型", "AI 生成"]
 cover: "assets/images/world-memory-1600.webp"
 coverAlt: "雨後天光，糖糖站在長街中央，天上出現一道彩虹。"
 summary: "不是一句 magic prompt，而是一組減少變數的規則：同一個身份、同一組記憶點、同一個世界觀、同一套檢查方法。附 Higgsfield Soul ID B_JP 的實際資料、參考圖與收片檢查板。"
+topicCost: "HK$0 新增"
+topicCostDetail: "整合既有 B_JP Soul ID、角色參考圖與 100 個 image jobs；本篇冇新生成"
+topicCostTip: "最省錢是減少重生成：先固定 1 個 Soul ID 和記憶點，再出小量 test。角色一致做得好，就係省掉一堆重做 take 的錢。"
 ---
 
 > **角色一致性不是一句 magic prompt。** 它是一組減少變數的規則：同一個身份、同一組記憶點、同一個世界觀、同一套檢查方法。

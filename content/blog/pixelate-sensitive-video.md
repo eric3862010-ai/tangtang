@@ -8,6 +8,9 @@ tags: ["打格", "私隱", "FFmpeg", "YouTube"]
 cover: "assets/images/post-mosaic-demo-1600.webp"
 coverAlt: "示範圖片：以雨夜劇照示範局部打格的效果。"
 summary: "FFmpeg 打格技術示範。2026-12-21 晚站長最新指示：公開網站全部影片不要格仔；本文只保留技術做法，不再是現行發佈政策。"
+topicCost: "HK$0"
+topicCostDetail: "本機 FFmpeg 改像素；0 credits，沒有 AI video 生成"
+topicCostTip: "最平做法是本地 FFmpeg。高敏感內容，與其付錢買去模糊，不如唔好收錄；上載前逐個版本檢查。"
 updated: "2026-12-21"
 faq:
   - q: "打格後，YouTube 壓縮會唔會令格仔失效？"

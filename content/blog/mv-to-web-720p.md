@@ -8,6 +8,9 @@ tags: ["FFmpeg", "Web", "影片壓縮", "字幕"]
 cover: "assets/images/film-poster-1600.webp"
 coverAlt: "《雨の街で》完成版劇照：糖糖撐著透明雨傘，在雨夜抬起頭。"
 summary: "把 4K 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。"
+topicCost: "HK$0"
+topicCostDetail: "本機 FFmpeg＋GitHub Pages；0 Higgsfield credits（母片已是現成）"
+topicCostTip: "唔好上載 1.05 GB 原片。用 720p 37 MB + faststart，免費 static hosting 都夠手機睇；一條 command 搞定。"
 updated: "2026-12-21"
 faq:
   - q: "網站影片一定要 720p 嗎？"

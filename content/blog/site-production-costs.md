@@ -8,6 +8,9 @@ tags: ["製作成本", "Higgsfield", "Credits", "透明度", "香港"]
 cover: "assets/images/film-poster-1600.webp"
 coverAlt: "《雨の街で》完成版劇照：糖糖撐著透明傘，在雨夜抬起頭；本頁公開全站製作成本。"
 summary: "截至 2026-12-22：全站文字、Blog、影片、圖片用了約 13,235 Higgsfield credits（約 HK$4,400）；期內入帳約 HK$5,200。逐項說明各類內容的製作費。"
+topicCost: "約 HK$4,400"
+topicCostDetail: "13,235.27 credits · 2026-12-10–22 全站（包括試錯）"
+topicCostTip: "你只需要記 3 個省錢數字：480p 30 秒 90 credits≈HK$30；Starlight 4K +99≈HK$33；1080p 480 credits≈HK$160。試完 prompt 才加大 resolution。"
 seoTitle: "製作成本公開：全站內容約 HK$4,400｜糖糖教室"
 faq:
   - q: "係唔係即係我真係用銀行過咗 HK$4,400？"
@@ -21,6 +24,8 @@ faq:
 ---
 
 > 這個網站所有內容——文字、Blog、影片、圖片——摞埋，截至 **2026-12-22 01:27 HKT**，大約用了 **HK$4,400** 的 Higgsfield 製作費（估算）。
+
+> **每篇文章頂部都有「本篇主題成本」**：該篇教學涉及的實驗花了幾多 HK$、credits 同最省錢做法。嗰個是該主題的參考數字，會同全站總額重疊；唔可以逐篇相加。
 
 ## 一句話答案
 

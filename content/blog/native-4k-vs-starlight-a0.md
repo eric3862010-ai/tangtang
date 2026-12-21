@@ -8,6 +8,9 @@ tags: ["Upscale", "Seedance 2.5", "Starlight Precise 2.5", "畫質", "A0"]
 cover: "assets/images/native-vs-starlight-cover-1600.webp"
 coverAlt: "4K native、1080p、480p 經 Starlight 2.5 升頻三段 A0 的並排比較。"
 summary: "多人目視覺得：Seedance 2.5 原生 4K 的 A0 反而較 soft；1080p 直接生成，或 480p 用 Starlight Precise 2.5 升到 4K，反而更清。同一段 30 秒、三條實際 output，全畫面同 1:1 crop 同框。"
+topicCost: "約 HK$503"
+topicCostDetail: "三條 A0 實測：840 + 480 + 189 = 1,509 credits（30 秒）"
+topicCostTip: "只想要清：480p→Starlight 2.5 係 189 credits≈HK$63，約 4K native 的 22.5% 成本。4K native 840 credits≈HK$280 最貴但較 soft。"
 seoTitle: "4K native 一定最清？A0 三種質素目視比較｜糖糖教室"
 faq:
   - q: "4K native 不是應該最清嗎？"

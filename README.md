@@ -51,7 +51,7 @@ node scripts/serve.cjs
 npm run new:post -- --title "文章標題" --slug my-new-lesson --category "AI MV"
 ```
 
-1. 編輯 `content/blog/my-new-lesson.md`：frontmatter 要填 `title`、`slug`、`date`、`order`、`category`、`tags`、`cover`、`coverAlt`、`summary`；正文係 Markdown（支援 code block、table、task list、圖片）。
+1. 編輯 `content/blog/my-new-lesson.md`：frontmatter 要填 `title`、`slug`、`date`、`order`、`category`、`tags`、`cover`、`coverAlt`、`summary`，以及每篇必填的 **`topicCost`**（本篇主題成本）、**`topicCostDetail`**（credits/估算範圍）、**`topicCostTip`**（讀者最省錢做法，用「你」角度寫）；正文係 Markdown（支援 code block、table、task list、圖片）。
 2. `slug` 要同檔名一樣，只可用小寫英文、數字、hyphen；`cover` 放 `assets/images/`。
 3. `date` 決定新舊排序（新日期行先）；同日就用 `order` 細至大排。`order: 1` 會係同日最前。
 4. 想寫草稿但未出街：加 `draft: true`，builder 會跳過。

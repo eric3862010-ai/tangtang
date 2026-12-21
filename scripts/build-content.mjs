@@ -147,6 +147,9 @@ function loadPosts() {
           a: requireString(entry?.a, `${filename}: faq[${index}].a`),
         }))
       : [];
+    const topicCost = requireString(data.topicCost, `${filename}: topicCost`);
+    const topicCostDetail = requireString(data.topicCostDetail, `${filename}: topicCostDetail`);
+    const topicCostTip = requireString(data.topicCostTip, `${filename}: topicCostTip`);
 
     const rendered = renderMarkdown(body);
     posts.push({
@@ -160,6 +163,9 @@ function loadPosts() {
       order: Number.isFinite(Number(data.order)) ? Number(data.order) : 9999,
       tags,
       faq,
+      topicCost,
+      topicCostDetail,
+      topicCostTip,
       cover,
       coverAlt,
       body,
@@ -275,6 +281,7 @@ function postCard(post, index, base) {
       <span class="tag tag--category">${escapeHtml(post.category)}</span>
       <time datetime="${post.date}">${post.dateLabel}</time>
       <span>約 ${post.reading} 分鐘</span>
+      <span class="post-card__cost">本篇成本 ${escapeHtml(post.topicCost)}</span>
     </div>
     <h2 class="post-card__title"><a href="${href}">${titleHtml(post.title)}</a></h2>
     <p class="post-card__summary">${escapeHtml(post.summary)}</p>
@@ -430,10 +437,17 @@ function buildArticle(post, index, posts) {
               <span>發佈 <time datetime="${post.date}">${post.dateLabel}</time></span>
               <span>最後更新 <time datetime="${post.updated}">${dateLabel(post.updated)}</time></span>
               <span>約 ${post.reading} 分鐘</span>
-              <span class="lesson-hero__cost"><a href="../../blog/site-production-costs/">全站製作成本約 HK$4,400</a></span>
             </div>
             <h1>${titleHtml(post.title)}</h1>
             <p class="lesson-hero__summary">${escapeHtml(post.summary)}</p>
+            <div class="lesson-cost">
+              <div class="lesson-cost__main">
+                <span class="lesson-cost__label">本篇主題成本 <a href="../site-production-costs/">成本點計 →</a></span>
+                <strong class="lesson-cost__amount">${escapeHtml(post.topicCost)}</strong>
+                <span class="lesson-cost__detail">${escapeHtml(post.topicCostDetail)}</span>
+              </div>
+              <p class="lesson-cost__tip"><span class="lesson-cost__tip-label">最省錢做法</span>${escapeHtml(post.topicCostTip)}</p>
+            </div>
             <p class="lesson-hero__byline">文／糖糖 TONG TONG · 糖糖教室</p>
           </div>
         </header>
@@ -794,7 +808,7 @@ function homeLatestHtml(posts) {
       <a href="blog/${post.slug}/">
         <span class="home-lesson__index">0${index + 1}</span>
         <span class="home-lesson__body">
-          <span class="home-lesson__meta">${escapeHtml(post.category)} · ${post.dateLabel} · 約 ${post.reading} 分鐘</span>
+          <span class="home-lesson__meta">${escapeHtml(post.category)} · ${post.dateLabel} · 約 ${post.reading} 分鐘 · 本篇成本 ${escapeHtml(post.topicCost)}</span>
           <strong>${titleHtml(post.title)}</strong>
         </span>
         <span class="home-lesson__arrow" aria-hidden="true">${icon("i-arrow-right")}</span>

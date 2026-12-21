@@ -9,6 +9,9 @@ tags: ["Seedance 2.5", "prompt", "references", "Higgsfield", "生成設定"]
 cover: "assets/images/previz-vs-final-cover-1600.webp"
 coverAlt: "《雨の街で》8 段生成設定：prompt、references 同 Higgsfield 設定。"
 summary: "《雨の街で》完成版 8 段生成用過的 prompt、start／end image、image／video／audio references 同 Higgsfield 設定，逐段照提交原文列出；全部 prompt 可以一鍵複製。"
+topicCost: "約 HK$1,469"
+topicCostDetail: "8 段最終 take 4,110 credits≈HK$1,370＋ 3 次 Starlight 297 credits≈HK$99；未計試錯"
+topicCostTip: "唔好見 4K 就衝：跟齊 settings 後先用 480p 30 秒（90 credits≈HK$30）測一段；想要 4K，480p→Starlight 189 credits≈HK$63，平過 native 4K 840 credits≈HK$280。"
 seoTitle: "《雨の街で》8 段生成設定：prompt、references｜糖糖教室"
 faq:
   - q: "這些 prompt 可以直接複製再用嗎？"

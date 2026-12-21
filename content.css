@@ -2235,3 +2235,100 @@
     min-width: 0;
   }
 }
+
+/* Per-topic cost panel ---------------------------------------------------- */
+
+.lesson-cost {
+  display: grid;
+  grid-template-columns: minmax(210px, 0.8fr) minmax(0, 1.2fr);
+  gap: 16px 26px;
+  max-width: 860px;
+  margin: 0 0 20px;
+  padding: 18px 20px 17px;
+  border: 1px solid var(--ink);
+  border-left: 6px solid var(--berry);
+  background: rgba(250, 247, 241, 0.9);
+}
+
+.lesson-cost__main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-width: 0;
+}
+
+.lesson-cost__label {
+  color: var(--berry);
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+}
+
+.lesson-cost__label a {
+  margin-left: 5px;
+  border-bottom: 1px solid currentColor;
+}
+
+.lesson-cost__amount {
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(2.15rem, 4.1vw, 3.1rem);
+  font-weight: 900;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+}
+
+.lesson-cost__detail {
+  color: var(--muted-dark);
+  font-size: 12.5px;
+  line-height: 1.65;
+}
+
+.lesson-cost__tip {
+  align-self: center;
+  margin: 0;
+  padding-left: 18px;
+  border-left: 1px solid rgba(11, 24, 37, 0.25);
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.72;
+}
+
+.lesson-cost__tip-label {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--berry);
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.05em;
+}
+
+.post-card__cost {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border: 1px solid var(--berry);
+  color: var(--berry);
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .lesson-cost {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 16px 16px 15px;
+  }
+
+  .lesson-cost__tip {
+    padding-top: 11px;
+    padding-left: 0;
+    border-top: 1px solid rgba(11, 24, 37, 0.25);
+    border-left: 0;
+  }
+}

@@ -9,6 +9,9 @@ tags: ["AI MV", "製作流程", "指南", "雨の街で", "一鏡到底"]
 cover: "assets/images/film-poster-1600.webp"
 coverAlt: "《雨の街で》完成版劇照：糖糖撐著透明雨傘，在雨夜抬起頭。"
 summary: "由一首歌到 3:58.87 的一鏡到底：《雨の街で》由分鏡、角色一致、鏡頭 previz、生成、剪接，到網站播放的完整流程，串連全站實戰教學。"
+topicCost: "約 HK$4,400"
+topicCostDetail: "13,235 credits · 2026-12-10–22 全項目，包括試錯"
+topicCostTip: "唔好照抄全部試錯。8 段最後採用 take 的 generation 約 HK$1,370（4,110 credits），加 3 次 Starlight 約 HK$99；先用 1 段 480p 30 秒（≈HK$30）驗 prompt，最省。"
 seoTitle: "AI MV 製作完整指南：《雨の街で》由歌到完成版｜糖糖教室"
 faq:
   - q: "AI MV 是不是輸入一句 prompt 就自動做好？"
@@ -16,7 +19,7 @@ faq:
   - q: "為什麼要先用 52 個鏡頭的初稿，最後又改成一鏡到底？"
     a: "初稿把故事、歌詞時間和兩個世界的規則定清楚，也讓我們知道哪種鏡頭語言最適合這首歌。完成版不是推翻初稿，而是用初稿學到的東西，把整條街和整首歌重新組織成一個長鏡頭。"
   - q: "《雨の街で》最後用什麼模型同 upscale？"
-    a: "完成版的 8 段全部是 Seedance 2.5。其中 A、E3、F5、G6 是 4K native；A0、B2、C5、D3 由 854×480 用 Topaz Starlight Precise 2.5 升到 4K（model value slp-2.5）。"
+    a: "完成版的 8 段全部是 Seedance 2.5。A、E3、F5、G6 是 4K native；A0 是直接生成 1080p，再放進 4K 母片；B2、C5、D3 是 854×480 用 Topaz Starlight Precise 2.5 升到 4K（model value slp-2.5）。"
   - q: "我沒有 4K 母帶，可以照做嗎？"
     a: "可以從你手上的最高解像度開始。文章入面的 720p 設定只是一個經實測的起點：CRF 27、faststart、Range、WebVTT 同 preload=metadata 都可以直接照用。"
   - q: "這些教學應該按什麼次序讀？"
@@ -64,7 +67,7 @@ faq:
 
 ### 4. 鏡頭一致：同一條街
 
-「一鏡到底」不是一個 job 生成完：完成版由 8 段生成來源組成，每段先做 three.js previz 白模，再用 video reference 交給 Seedance 2.5。8 段之中 4 段是 4K native，4 段由 854×480 用 Topaz Starlight Precise 2.5 升到 4K。
+「一鏡到底」不是一個 job 生成完：完成版由 8 段生成來源組成，每段先做 three.js previz 白模，再用 video reference 交給 Seedance 2.5。8 段之中 4 段是 4K native，1 段（A0）是 1080p 直接生成，3 段（B2、C5、D3）由 854×480 用 Topaz Starlight Precise 2.5 升到 4K。
 
 → 讀：[鏡頭一致性：8 段 previz vs 生成，每格約 30 秒](../shot-consistency-previz-vs-final/)
 → 複製設定：[《雨の街で》8 段生成設定：prompt、references、Higgsfield 設定](../rainy-street-generation-prompts/)
@@ -105,7 +108,8 @@ faq:
 | 初稿片長／鏡頭 | 3 分 53.75 秒 / 52 個鏡頭 |
 | 完成版生成來源 | 8 段，全部 Seedance 2.5 |
 | 4K native | 4 段 |
-| 854×480 → 4K upscale | 4 段（Topaz Starlight Precise 2.5） |
+| 1080p 直接生成 | 1 段（A0） |
+| 854×480 → 4K upscale | 3 段（B2、C5、D3；Topaz Starlight Precise 2.5） |
 | 4K 母片 | 約 1.05 GB |
 | 網站 720p | 約 37 MB |
 
