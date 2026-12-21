@@ -283,6 +283,10 @@
     const next = qs("[data-lyric-next]", lyricRoot);
     const pick = qs("[data-lyric-pick]", lyricRoot);
     const copy = qs("[data-copy-lyric]", lyricRoot);
+    const total = qs("[data-lyric-total]", lyricRoot);
+    const allDetails = qs("[data-lyrics-all]", lyricRoot);
+    const lyricSelects = qsa("[data-lyric-select]", lyricRoot);
+    const copyAll = qs("[data-copy-all-lyrics]", lyricRoot);
     let active = 0;
 
     const showLyric = (index) => {
@@ -291,6 +295,10 @@
         slide.hidden = slideIndex !== active;
       });
       if (counter) counter.textContent = String(active + 1).padStart(2, "0");
+      if (total) total.textContent = String(slides.length).padStart(2, "0");
+      lyricSelects.forEach((button, buttonIndex) => {
+        button.setAttribute("aria-pressed", String(buttonIndex === active));
+      });
     };
 
     if (slides.length) showLyric(0);
@@ -307,6 +315,20 @@
       });
     }
 
+    lyricSelects.forEach((button, index) => {
+      button.addEventListener("click", () => {
+        showLyric(index);
+        if (allDetails) allDetails.open = false;
+        if (previous) previous.focus({ preventScroll: true });
+        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        lyricRoot.scrollIntoView({
+          behavior: reduceMotion ? "auto" : "smooth",
+          block: "center",
+        });
+        showToast(`已揀第 ${index + 1} 句歌詞。`);
+      });
+    });
+
     if (copy) {
       copy.addEventListener("click", () => {
         const slide = slides[active];
@@ -316,6 +338,23 @@
         copyText(
           `${jp}\n${zh}\n— 糖糖《雨の街で》`,
           "已複製這句歌詞。",
+          "未能複製，請長按歌詞選取。"
+        );
+      });
+    }
+
+    if (copyAll) {
+      copyAll.addEventListener("click", () => {
+        const allLyrics = slides
+          .map((slide) => {
+            const jp = slide.querySelector(".lyric__jp")?.textContent.trim() || "";
+            const zh = slide.querySelector(".lyric__zh")?.textContent.trim() || "";
+            return `${jp}\n${zh}`;
+          })
+          .join("\n\n");
+        copyText(
+          `《雨の街で》— 糖糖\n完成版 MV 字幕\n\n${allLyrics}`,
+          `已複製全部 ${slides.length} 句歌詞。`,
           "未能複製，請長按歌詞選取。"
         );
       });
