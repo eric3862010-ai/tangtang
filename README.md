@@ -4,7 +4,7 @@
 
 糖糖的個人官網：以音樂影像《雨の街で》為中心，加上可持續更新的「糖糖教室」Blog 教學、原創作品庫、影像集與 RSS。主要係靜態 HTML、CSS、JavaScript；Blog／作品 HTML 由 Markdown 同 JSON 生成，冇 client framework、後端或第三方 CMS。
 
-**上線網址：** <https://eric3862010-ai.github.io/tangtang/>
+**上線網址：** <https://tangtangtongtong.ai/>
 
 **GitHub repo：** <https://github.com/eric3862010-ai/tangtang>
 
@@ -155,6 +155,8 @@ npm run build:content
 ## 部署
 
 GitHub Pages 由 `main` branch root serve（`.nojekyll` 已加）。冇 build command；generated HTML 已 commit，所以 push 即 deploy。要由零 build 則：`npm ci && npm run build:content`。
+
+自訂網域係 **`https://tangtangtongtong.ai/`**（Cloudflare Registrar 註冊，GitHub Pages custom domain；repo root 有 `CNAME` file）。Cloudflare DNS：apex `A` 指 GitHub Pages 四個 IP、apex `AAAA` 指四個 IPv6；`www` 用 `CNAME` 指 `eric3862010-ai.github.io`。轉網域時要改 `scripts/content-layout.mjs` 的 `SITE.origin`、`index.html` 的 canonical／OG，然後 rebuild（會更新 sitemap、feed、JSON-LD）。
 
 Vercel 未登入，但 repo 可以直接 import（Framework preset: Other）作靜態 deploy；唔需要環境變數或改 code。
 

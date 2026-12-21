@@ -2,15 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <title>糖糖教室 — 糖糖 TONG TONG</title>
   <subtitle>AI 音樂影像、角色養成與網站製作筆記。</subtitle>
-  <link href="https://eric3862010-ai.github.io/tangtang/blog/feed.xml" rel="self" type="application/atom+xml" />
-  <link href="https://eric3862010-ai.github.io/tangtang/blog/" rel="alternate" type="text/html" />
-  <id>https://eric3862010-ai.github.io/tangtang/blog/</id>
+  <link href="https://tangtangtongtong.ai/blog/feed.xml" rel="self" type="application/atom+xml" />
+  <link href="https://tangtangtongtong.ai/blog/" rel="alternate" type="text/html" />
+  <id>https://tangtangtongtong.ai/blog/</id>
   <updated>2026-12-21T00:00:00+08:00</updated>
   <author><name>糖糖 TONG TONG</name></author>
   <entry>
     <title>由一首歌到 52 個鏡頭：《雨の街で》MV 是怎樣做出來的</title>
-    <link rel="alternate" type="text/html" href="https://eric3862010-ai.github.io/tangtang/blog/rainy-street-mv-breakdown/" />
-    <id>https://eric3862010-ai.github.io/tangtang/blog/rainy-street-mv-breakdown/</id>
+    <link rel="alternate" type="text/html" href="https://tangtangtongtong.ai/blog/rainy-street-mv-breakdown/" />
+    <id>https://tangtangtongtong.ai/blog/rainy-street-mv-breakdown/</id>
     <published>2026-12-21T00:00:00+08:00</published>
     <updated>2026-12-21T00:00:00+08:00</updated>
     <summary>一首 3 分 53 秒的歌，如何變成 52 個鏡頭、兩個世界的雨夜電影？由分鏡、鎖臉、首幀、生成影片到剪接，逐個步驟拆開。</summary>
@@ -18,8 +18,8 @@
   </entry>
   <entry>
     <title>同一個糖糖，點樣唔換樣？角色一致性的 6 個實戰規則</title>
-    <link rel="alternate" type="text/html" href="https://eric3862010-ai.github.io/tangtang/blog/same-tangtang-character-consistency/" />
-    <id>https://eric3862010-ai.github.io/tangtang/blog/same-tangtang-character-consistency/</id>
+    <link rel="alternate" type="text/html" href="https://tangtangtongtong.ai/blog/same-tangtang-character-consistency/" />
+    <id>https://tangtangtongtong.ai/blog/same-tangtang-character-consistency/</id>
     <published>2026-12-21T00:00:00+08:00</published>
     <updated>2026-12-21T00:00:00+08:00</updated>
     <summary>不是一句 magic prompt，而是一組減少變數的規則：同一個身份、同一組記憶點、同一個世界觀、同一套檢查方法。</summary>
@@ -27,8 +27,8 @@
   </entry>
   <entry>
     <title>401 MB 的 MV，怎樣變成 28 MB 的網站影片？</title>
-    <link rel="alternate" type="text/html" href="https://eric3862010-ai.github.io/tangtang/blog/mv-to-web-720p/" />
-    <id>https://eric3862010-ai.github.io/tangtang/blog/mv-to-web-720p/</id>
+    <link rel="alternate" type="text/html" href="https://tangtangtongtong.ai/blog/mv-to-web-720p/" />
+    <id>https://tangtangtongtong.ai/blog/mv-to-web-720p/</id>
     <published>2026-12-21T00:00:00+08:00</published>
     <updated>2026-12-21T00:00:00+08:00</updated>
     <summary>把 1080p 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。</summary>
@@ -36,8 +36,8 @@
   </entry>
   <entry>
     <title>敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶</title>
-    <link rel="alternate" type="text/html" href="https://eric3862010-ai.github.io/tangtang/blog/pixelate-sensitive-video/" />
-    <id>https://eric3862010-ai.github.io/tangtang/blog/pixelate-sensitive-video/</id>
+    <link rel="alternate" type="text/html" href="https://tangtangtongtong.ai/blog/pixelate-sensitive-video/" />
+    <id>https://tangtangtongtong.ai/blog/pixelate-sensitive-video/</id>
     <published>2026-12-21T00:00:00+08:00</published>
     <updated>2026-12-21T00:00:00+08:00</updated>
     <summary>有些 YouTube 影片會出現敏感畫面。原則很簡單：先打格，後發佈；網站和 YouTube 都只用打格版本。</summary>

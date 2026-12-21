@@ -44,7 +44,7 @@ Name: 糖糖 / TONG TONG. Role: virtual singer. Canonical look from 《雨の街
 
 ## Working Assumptions
 
-- The site is public at `https://eric3862010-ai.github.io/tangtang/` on GitHub Pages (repo `eric3862010-ai/tangtang`). No Vercel account is authenticated in this workspace; Vercel import remains optional.
+- The site is public at `https://tangtangtongtong.ai/` on GitHub Pages (repo `eric3862010-ai/tangtang`). No Vercel account is authenticated in this workspace; Vercel import remains optional.
 - The official YouTube channel title is 「糖糖 TONG TONG」, so the site uses TONG TONG as its Latin brand instead of the earlier working romanisation. No other official social links or contact address exist, so the site links to its own sections, the official channel, and native share/copy actions.
 - The channel has no public videos at handoff. Its single private upload stays private; the site's embedded film is the local web encode and is not claimed as a public YouTube video.
 - Showing 糖糖's street-basketball side as a short “Side B” teaser is appropriate; it is labelled as another story, not as a released feature.

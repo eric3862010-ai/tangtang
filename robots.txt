@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://eric3862010-ai.github.io/tangtang/sitemap.xml
+Sitemap: https://tangtangtongtong.ai/sitemap.xml

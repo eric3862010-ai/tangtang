@@ -3,7 +3,7 @@
 
 export const SITE = {
   name: "糖糖 TONG TONG",
-  origin: "https://eric3862010-ai.github.io/tangtang",
+  origin: "https://tangtangtongtong.ai",
   channel: "https://www.youtube.com/@tangtang.tongtong",
   channelLabel: "@tangtang.tongtong",
   description:
