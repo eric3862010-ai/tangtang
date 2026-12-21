@@ -87,6 +87,9 @@ Builder 會：
 
 公開網站只可以出現已打格版本。`scripts/mosaic.py` 會真正改掉像素，唔係 CSS／播放器 overlay：
 
+> **2026-12-21 晚例外**：用戶明確話比較片「不要有格仔」，所以 `blog/shot-consistency-previz-vs-final/` 的 8 條 previz-vs-final 同 2 條 upscale 比較改用無格 4K 母片。主播放器、9:16 short 同 Works badge 仍然用 FFmpeg 烘焙 safe master。
+
+
 ```bash
 # 影片：把 raw.mp4 某個範圍打格（x:y:w:h，原解像度像素）
 python3 scripts/mosaic.py video \

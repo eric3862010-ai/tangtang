@@ -4,17 +4,17 @@ slug: "shot-consistency-previz-vs-final"
 date: "2026-12-21"
 order: 5
 category: "鏡頭設計"
-tags: ["鏡頭一致", "Previz", "Seedance 2.5", "Topaz", "Upscale"]
+tags: ["鏡頭一致", "Previz", "Seedance 2.5", "Topaz", "Upscale", "Lanczos"]
 cover: "assets/images/previz-vs-final-cover-1600.webp"
 coverAlt: "《雨の街で》鏡頭一致性比較：左邊是 3D previz 白模，右邊是 Seedance 2.5 生成完成版。"
-summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排，逐段列出 Seedance 2.5 的 resolution、原生 4K 與 Topaz Starlight Precise 2.5 upscale。"
+summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale 和四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K）。"
 ---
 
 > 角色一致是同一張臉；鏡頭一致是同一條街、同一個方向、同一個速度。
 
 《雨の街で》完成版由 00:26 起一鏡到底，但「一鏡到底」唔等於一個 job 生成完。它係 **8 段生成來源，用同一個機位邏輯接成一個連續鏡頭**。每一段都有自己嘅 three.js previz，再交去 Seedance 2.5 做 video reference。
 
-以下每一格，左邊係該次 generation 真正用嘅 previz；右邊係完成版 4K 母片嘅公開安全版（已用 FFmpeg 打格烘焙）。唔係 mockup，全部係實際 output。
+以下每一格，左邊係該次 generation 真正用嘅 previz；右邊係完成版 4K 母片（無格原片）。唔係 mockup，全部係實際 output。
 
 ## 先看數據：8 段、resolution、upscale
 
@@ -39,11 +39,11 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
 - 另外 4 段（A、E3、F5、G6）後期重新用 Seedance 2.5 出 4K native，**冇經過 upscale**。
 - 早期測試用過普通 Topaz 和 FFmpeg lanczos；呢次 final 4K cut 冇用佢哋。呢版亦唔係本地 Real-ESRGAN。
 
-整個 4K 母片是 3840×2160、30fps；首段 A0 的輸出是 24fps 生成，所以上面比較片用 **24fps** 對齊 previz，未改速度。剪接完成後的四段原生 4K 重出，分別是 A、E3、F5、G6。
+整個 4K 母片是 3840×2160、30fps；首段 A0 的輸出是 24fps 生成，所以上面比較片用 **24fps** 對齊 previz，未改速度。剪接前最後的四段原生 4K 重出，分別是 A、E3、F5、G6。詳細的 upscale 實驗在下面[〈有 upscale vs 冇 upscale〉](#upscale-vs-no-upscale)和[〈四種 upscale 方法〉](#upscale-methods)。
 
 ## 8 格逐段比較
 
-每一格大約 30 秒。A0 同 G6 跟最後剪接，分別是 28 秒和 27.7 秒；其餘是 30.0 秒。片尾 3:55.75–3:58.87 的片名畫面唔喺呢 8 格入面。右邊全部嚟自公開 safe master，所以打格已經烘焙入片，唔係 CSS overlay。
+每一格大約 30 秒。A0 同 G6 跟最後剪接，分別是 28 秒和 27.7 秒；其餘是 30.0 秒。片尾 3:55.75–3:58.87 的片名畫面唔喺呢 8 格入面。呢頁比較片直接用完成版 4K 母片（無格原片）；主站播放器仍然用打格 safe master。
 
 <div class="shot-compare-stack">
 <figure class="shot-compare" id="shot-a0">
@@ -152,6 +152,55 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
 </figure>
 </div>
 
+## 有 upscale vs 冇 upscale
+
+要睇分別，唔可以只係將 480p 同 4K 都縮到同一個 size。所以下面兩邊都係同一個 **840×460 的 1:1 crop**：
+
+- **NO UPSCALE**：C5 原生成 854×480。同一位置只有約 187×102 原像素，再放大到 840×460，只係方便同框對照。
+- **WITH UPSCALE**：C5 經 Topaz Starlight Precise 2.5 → 3838×2158。直接攞同一位置 840×460 原像素。
+
+同一格、同一秒、同一個 crop。睇眼、髮絲、嘴、雨點和招牌，就會見到 480p 同 4K 的真實差別 —— 唔係單純「4K」字樣。
+
+<figure class="shot-compare" id="upscale-vs-no-upscale">
+  <video controls playsinline preload="metadata" poster="../../assets/images/upscale-vs-no-upscale-c5-960.webp" width="1920" height="1080" aria-label="有 upscale vs 冇 upscale：C5 同一個 840×460 crop，左邊是 854×480 原生成，右邊是 Topaz Starlight Precise 2.5 4K。">
+    <source src="../../assets/video/upscale-vs-no-upscale-c5.mp4" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/upscale-vs-no-upscale-c5.mp4">下載這段比較 MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">UPSCALE TEST · C5 · 30s · 24fps · 無聲</span>
+    <strong class="shot-compare__title">冇 upscale vs 有 upscale</strong>
+    <span class="shot-compare__note">左：Seedance 2.5 原始 854×480。右：Topaz Starlight Precise 2.5 → 3838×2158。</span>
+    <span class="shot-compare__tech">兩個 panel 都係 840×460：4K 取原像素；480p 同一個位置約 187×102，再放大到同一個框。 Topaz Starlight 2.5 (slp-2.5) · 99 credits / 30s。</span>
+  </figcaption>
+</figure>
+
+## 同場：四種 upscale 方法
+
+同一段 A0 480p（854×480）固定用四個方法，做同一個 840×460 的 1:1 crop；除咗 upscaler，其他一模一樣。呢條片係睇「detail 有幾多」，唔係睇邊格靚。
+
+| 方法 | 做咗乜 | 成本（30 秒） | 特性 |
+|---|---|---|---:|
+| No upscale | 原本 854×480 | 0 | 最忠實，最軟 |
+| FFmpeg Lanczos 4× | 普通插值放大 | 0 | 大咗，但唔會生細節 |
+| Topaz Video（sld-1） | 沒 enhancement 的 upscale | 16 credits | 清咗，但唔會補太多 |
+| Starlight Precise 2.5（slp-2.5） | Topaz AI enhancement | 99 credits | 最銳；會「補畫」細節，可能改樣 |
+| Seedance 2.5 4K native | 重新生成，不是 upscale | 840 credits | 最後 A、E3、F5、G6 用這個；最貴 |
+
+<figure class="shot-compare" id="upscale-methods">
+  <video controls playsinline preload="metadata" poster="../../assets/images/upscale-methods-a0-960.webp" width="1920" height="1080" aria-label="四種 upscale 方法比較：同一段 A0 的 840×460 1:1 crop，左上是 no upscale，右上是 FFmpeg Lanczos，左下是 Topaz Video sld-1，右下是 Topaz Starlight Precise 2.5。">
+    <source src="../../assets/video/upscale-methods-a0.mp4" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/upscale-methods-a0.mp4">下載這段比較 MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">UPSCALE METHODS · A0 · 30s · 24fps · 無聲</span>
+    <strong class="shot-compare__title">四種 4K 做法，同一格 1:1 對比</strong>
+    <span class="shot-compare__note">左上 no upscale、右上 FFmpeg Lanczos、左下 Topaz Video（sld-1）、右下 Starlight Precise 2.5（slp-2.5）。</span>
+    <span class="shot-compare__tech">所有 panel 係同一格、同一秒、同一個 840×460 crop。無 upscale 是由 480p 的 187×102 原像素放大；4K 版直接取原像素。Seedance 2.5 · 854×480 輸入 · 24fps。</span>
+  </figcaption>
+</figure>
+
+**結論：唔係愈清愈好。** Starlight Precise 2.5 的確最銳，但佢會重畫細節 —— 當時 C5 用 Starlight 4K 之後，樣貌有少少變，最後我哋將 A、E3、F5、G6 重出成 4K native；A0、B2、C5、D3 才保留 Starlight 2.5 版本。Lanczos 同普通 Topaz 最安全，但唔會返到 4K 的細節；Seedance 4K native 唔係 upscale，係重新生成一個新 take。VOSR 2.0 只是 1× 局部細節 pass（仍然 480p），所以不在呢組 4K upscale 方法入面。
+
 ## 看片時對什麼
 
 - **方向**：鏡頭由背面去正面，靠的是相機繞，不是她突然轉身。
@@ -165,4 +214,4 @@ summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左
 
 [再看：《雨の街で》初稿：由一首歌到 52 個鏡頭，再到一鏡到底](../rainy-street-mv-breakdown/)
 
-> 比較片來源：`previz` 是該段生成時的實際 video reference；右邊是公開 1080p safe master。今次只做剪接及排版，冇新生成影片。所有 previz 檔案、4K 母片、job 紀錄、upscale metadata 均在本地專案；本頁只展示比較用嘅安全版。
+> 比較片來源：`previz` 是該段生成時的實際 video reference；右邊是完成版 4K 母片（此頁用無格版；主站播放器仍用 safe master）。今次只做剪接及排版，冇新生成影片。

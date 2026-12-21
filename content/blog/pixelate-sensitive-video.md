@@ -58,3 +58,5 @@ python3 scripts/mosaic.py video \
 - [ ] 沒有把未打格母帶放入公開資料夾或 YouTube
 
 如果某一格判斷不到，寧願打大一點、打多一格。打格是保護，不是裝飾。
+
+> **2026-12-21 晚更新：** 經站長明確要求，`shot-consistency-previz-vs-final` 的鏡頭／upscale 比較片改用無格 4K 母片（要睇 1:1 細節）。主片、9:16 short 同作品頁仍然用 FFmpeg 烘焙 safe master。呢篇原則不變。
