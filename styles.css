@@ -279,6 +279,55 @@ h3 {
   color: var(--aqua);
 }
 
+.intro-social {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  margin: 20px 0 0;
+  padding: 0;
+  color: var(--ink);
+  font-size: 13.5px;
+  line-height: 1.6;
+  list-style: none;
+}
+
+.intro-social li {
+  margin: 0;
+}
+
+.intro-social__label {
+  color: var(--muted-dark);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+}
+
+.intro-social a {
+  display: inline-flex;
+  align-items: center;
+  padding-bottom: 3px;
+  border-bottom: 1px solid currentColor;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.intro-social a:hover {
+  color: var(--berry);
+}
+
+.intro-social--light {
+  margin-top: 22px;
+  color: var(--cream);
+}
+
+.intro-social--light .intro-social__label {
+  color: rgba(244, 238, 228, 0.62);
+}
+
+.intro-social--light a:hover {
+  color: var(--aqua);
+}
+
 /* Header ------------------------------------------------------------------ */
 
 .site-header {
