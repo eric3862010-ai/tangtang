@@ -46,6 +46,14 @@ All new stills were extracted from the final 4K master at the times below, resiz
 - The old 52-shot draft files are no longer referenced by the site and have been removed from `assets/`; their process notes remain in the blog lesson.
 - `scripts/build-fonts.py` was rerun for the new copy; the chunked Unicode-range fonts remain.
 
+## Soul ID evidence (added 2026-12-21)
+
+- Read on 2026-12-21 via the Higgsfield CLI (`higgsfield soul-id list --json`, `higgsfield generate list --image --size 100 --json`): Soul `B_JP`, id `f04ad926-59e4-4d47-8a1e-19d405748a90`, type `soul_2`, status `completed`, created 2026-12-01T12:06:47Z. In that snapshot 50 of the 100 recent image jobs referenced B_JP (49 completed). No account email, token or unrelated private data is included.
+- `assets/images/soul-id-bjp-reference-1600.webp` ← `soul_b/B_strip.png` (six reference angles), 1600 px wide WebP q86.
+- `assets/images/soul-id-bjp-test-1600.webp` ← `soul_b/soul_test.png` (same Soul ID, different room), resized to 1600×900 WebP q84.
+- `assets/images/soul-id-bjp-review-1600.webp` ← six completed Higgsfield B_JP image results dated 2026-12-10: jobs `8d66956a-b47c-4bd8-8d78-f9aa6c947105`, `d87df6f9-9d07-4bf4-999f-163c67108a59`, `aa783dfd-eaa2-4a4a-a9f3-63ca4923ab5c`, `48cbfc5e-aff4-4610-8886-026e5ceea860`, `eef1494a-784c-4ad7-b41d-35ca755ac875`, `d22233d9-5250-4d4d-89e0-5517c4bfd1ec`. Labels/typeset added locally with Pillow (Heiti TC / Hiragino Sans GB); no new Higgsfield generation was run.
+- Also reflected in `content/blog/same-tangtang-character-consistency.md`; the initial-52-shot article now names Soul ID B_JP and links to this evidence page.
+
 ## Fonts
 
 Self-hosted, text-subset WOFF2 files in `assets/fonts/`. Licences are included in `assets/fonts/licenses/`.

@@ -4,19 +4,52 @@ slug: "same-tangtang-character-consistency"
 date: "2026-12-21"
 order: 2
 category: "角色塑造"
-tags: ["角色一致", "Soul ID", "造型", "AI 生成"]
+tags: ["角色一致", "Soul ID", "Higgsfield", "造型", "AI 生成"]
 cover: "assets/images/world-memory-1600.webp"
-coverAlt: "雨夜裡，糖糖抬頭望住天，雨水落在臉上。"
-summary: "不是一句 magic prompt，而是一組減少變數的規則：同一個身份、同一組記憶點、同一個世界觀、同一套檢查方法。"
+coverAlt: "雨後天光，糖糖站在長街中央，天上出現一道彩虹。"
+summary: "不是一句 magic prompt，而是一組減少變數的規則：同一個身份、同一組記憶點、同一個世界觀、同一套檢查方法。附 Higgsfield Soul ID B_JP 的實際資料、參考圖與收片檢查板。"
 ---
 
 > **角色一致性不是一句 magic prompt。** 它是一組減少變數的規則：同一個身份、同一組記憶點、同一個世界觀、同一套檢查方法。
+
+> **2026-12-21 資料更新：** 以下加入 Higgsfield Soul ID **B_JP** 的實際資料、訓練參考圖、驗證圖，以及收片前用嘅生成圖片檢查板。
 
 ## 1. 固定一個「身份」，不要每次重新發明她
 
 如果每次都用文字由零描述「22 歲日本女仔、黑色短髮」，你每次都會得到不同的人。糖糖用同一個角色 Soul ID 和一組固定的角色參考圖，先確保模型認得「這個人」，再處理她在做什麼。
 
 同一個身份也要跨故事使用：無論是《雨の街で》的雨夜街頭，還是街場籃球系列的黃昏球場，她仍然是糖糖。
+
+### Higgsfield 上的 B_JP
+
+我喺 2026-12-21 用 Higgsfield CLI 查過，B_JP 係一個已訓練完成（`completed`）嘅 `soul_2` Soul：
+
+| 欄位 | 實際資料 |
+|---|---|
+| Soul ID | `f04ad926-59e4-4d47-8a1e-19d405748a90` |
+| 名稱 | B_JP |
+| 類型 | `soul_2`（Higgsfield Soul 2.0） |
+| 狀態 | `completed` |
+| 建立日期 | 2026-12-01 |
+
+`generate list --image --size 100` 當時回傳嘅 100 個 image jobs 中，有 50 個引用 B_JP，當中 49 個 completed。下面嘅圖，都係由呢個 Soul ID 嘅實際資料同輸出抽出嚟。
+
+<figure class="prose-figure">
+  <img src="../../assets/images/soul-id-bjp-reference-1600.webp" alt="B_JP 的六張參考圖：黑色短髮、碎瀏海，正面、側面、微笑等不同角度。" width="1600" height="267" loading="lazy" decoding="async" />
+  <figcaption>B_JP 的六張訓練參考角度：同一張臉，由正面到側面。Soul ID 先將「這是誰」固定，prompt 再講她在做什麼。</figcaption>
+</figure>
+
+<figure class="prose-figure">
+  <img src="../../assets/images/soul-id-bjp-test-1600.webp" alt="同一個 Soul ID B_JP 的場景驗證圖：糖糖坐在咖啡室書桌前，穿米色針織、戴珍珠頸鏈。" width="1600" height="900" loading="lazy" decoding="async" />
+  <figcaption>同一個 Soul ID、另一個場景的驗證圖。換了場景、燈光、角度和距離，仍然認得是糖糖。</figcaption>
+</figure>
+
+查詢方法也係公開 CLI 做得到：
+
+```bash
+higgsfield soul-id list --json
+higgsfield generate list --image --size 100 --json
+```
 
 ## 2. 把「記憶點」寫成短清單
 
@@ -55,6 +88,13 @@ summary: "不是一句 magic prompt，而是一組減少變數的規則：同一
 
 才華是完成，不是生成。收片前我會逐項看：
 
+<figure class="prose-figure">
+  <img src="../../assets/images/soul-id-bjp-review-1600.webp" alt="B_JP 收片前檢查板：六張 Higgsfield 生成圖，包括正面近鏡、雨中抬頭、閉眼近鏡、高角度張手、雨傘伸手和雨夜燈下。" width="1600" height="948" loading="lazy" decoding="async" />
+  <figcaption><strong>收片前檢查板（2026-12-10）：</strong> 這 6 張是 Higgsfield B_JP 的生成輸出，來自同一批 image jobs。逐張對：臉型、髮際線、左眼下小痣、眼神、年齡感。<a href="../../assets/images/soul-id-bjp-review-1600.webp" target="_blank" rel="noopener">打開原圖</a></figcaption>
+</figure>
+
+就是這種多張並排的比較圖：唔係單張覺得靚就收貨，而係將唔同角度、距離、光線擺埋一齊，逐項對同一個糖糖。
+
 - 臉、髮型、年齡感有沒有飄？
 - 衣服、飾物、7 號或傘有沒有不見？
 - 手、手指、道具正常嗎？
@@ -72,3 +112,5 @@ summary: "不是一句 magic prompt，而是一組減少變數的規則：同一
 六條規則其實只有一句：**少啲變數，多啲檢查。** 你不需要每次重新發明一個角色；你只需要保護好她。
 
 想看初稿的實際流程：[《雨の街で》初稿：由一首歌到 52 個鏡頭](../rainy-street-mv-breakdown/)。
+
+> 資料：Higgsfield Soul ID API（2026-12-21 查閱）；圖：B_JP 訓練參考、場景驗證圖及 B_JP image job 輸出（2026-12-10）。

@@ -47,7 +47,7 @@ summary: "先有 52 個鏡頭、兩個世界的初稿，才有 00:26 起一鏡�
 角色資料要變成可以重複使用的規則：
 
 - **造型：** 22 歲、黑色短髮加碎瀏海、米色針織、駝色大衣、透明傘。
-- **身份：** 用同一個 Higgsfield Soul ID 做主參考，不是每個鏡頭都靠文字重新作一個女仔。
+- **身份：** 用同一個 Higgsfield Soul ID **B_JP**（`f04ad926-59e4-4d47-8a1e-19d405748a90`）做主參考，不是每個鏡頭都靠文字重新作一個女仔。實際資料同參考圖見[角色一致性那篇](../same-tangtang-character-consistency/)。
 - **世界：** 雨夜用冷光，回憶用暖光；輕微 film grain、淺景深、35mm 感覺統一全片。
 
 角色一致性的詳細做法，我寫咗另一篇：[同一個糖糖，點樣唔換樣？](../same-tangtang-character-consistency/)
@@ -83,7 +83,7 @@ summary: "先有 52 個鏡頭、兩個世界的初稿，才有 00:26 起一鏡�
 |---|---|
 | 歌曲 | 已完成的《雨の街で》日文版（3:53.7） |
 | 分鏡、文案 | DeepSeek 與專案內的分鏡表 |
-| 角色首幀 | Higgsfield Soul（同一個角色 ID） |
+| 角色首幀 | Higgsfield Soul 2.0 — Soul ID B_JP |
 | 動態鏡頭 | HappyWan 1080p；對嘴鏡頭加 vocal audio reference |
 | 音效 | 8 段 Seed Audio 設計，之後混進原曲 |
 | 剪接、字幕、輸出 | 專案內的 FFmpeg 流程 |

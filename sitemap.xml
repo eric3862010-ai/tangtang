@@ -110,11 +110,23 @@
     <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://tangtangtongtong.ai/assets/images/world-memory-1600.webp</image:loc>
-      <image:caption>雨夜裡，糖糖抬頭望住天，雨水落在臉上。</image:caption>
+      <image:caption>雨後天光，糖糖站在長街中央，天上出現一道彩虹。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/soul-id-bjp-reference-1600.webp</image:loc>
+      <image:caption>B_JP 的六張參考圖：黑色短髮、碎瀏海，正面、側面、微笑等不同角度。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/soul-id-bjp-test-1600.webp</image:loc>
+      <image:caption>同一個 Soul ID B_JP 的場景驗證圖：糖糖坐在咖啡室書桌前，穿米色針織、戴珍珠頸鏈。</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://tangtangtongtong.ai/assets/images/world-rain-1600.webp</image:loc>
       <image:caption>雨夜裡的糖糖：冷青綠霓虹、透明傘與駝色大衣，站在濕地街頭。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/soul-id-bjp-review-1600.webp</image:loc>
+      <image:caption>B_JP 收片前檢查板：六張 Higgsfield 生成圖，包括正面近鏡、雨中抬頭、閉眼近鏡、高角度張手、雨傘伸手和雨夜燈下。</image:caption>
     </image:image>
   </url>
   <url>
