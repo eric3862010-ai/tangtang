@@ -853,6 +853,66 @@
   color: var(--berry);
 }
 
+.shot-compare-stack {
+  display: grid;
+  gap: 26px;
+  margin: 1.8em 0 2.2em;
+}
+
+.shot-compare {
+  margin: 0;
+  border: 1px solid var(--ink);
+  background: var(--cream);
+  box-shadow: 0 18px 36px rgba(11, 24, 37, 0.12);
+}
+
+.shot-compare video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: var(--ink);
+}
+
+.shot-compare figcaption {
+  display: grid;
+  gap: 2px;
+  padding: 15px 18px 17px;
+  border-top: 1px solid var(--line-dark);
+}
+
+.shot-compare__kicker {
+  color: var(--berry);
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: 0.06em;
+}
+
+.shot-compare__title {
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  font-weight: 900;
+  line-height: 1.35;
+}
+
+.shot-compare__note {
+  font-size: 0.93em;
+  line-height: 1.8;
+}
+
+.shot-compare__tech,
+.shot-compare__file {
+  color: var(--muted-dark);
+  font-size: 0.77em;
+  line-height: 1.75;
+}
+
+.shot-compare__file code {
+  font-size: 0.93em;
+}
+
 .prose :not(pre) > code {
   padding: 0.13em 0.38em;
   border: 1px solid rgba(11, 24, 37, 0.16);

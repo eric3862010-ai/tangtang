@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="zh-Hant" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content="tangtang-content-builder" />
+    <title>鏡頭一致性：8 段 previz vs 生成，每格約 30 秒｜糖糖教室</title>
+    <meta name="description" content="角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排，逐段列出 Seedance 2.5 的 resolution、原生 4K 與 Topaz Starlight Precise 2.5 upscale。" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="author" content="糖糖 TONG TONG" />
+    <meta name="theme-color" content="#0b1825" />
+    <link rel="canonical" href="https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/" />
+    <link rel="alternate" hreflang="zh-Hant-HK" href="https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/" />
+    <link rel="alternate" hreflang="x-default" href="https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/" />
+    <meta property="og:site_name" content="糖糖 TONG TONG" />
+    <meta property="og:locale" content="zh_HK" />
+    <meta property="og:title" content="鏡頭一致性：8 段 previz vs 生成，每格約 30 秒｜糖糖教室" />
+    <meta property="og:description" content="角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排，逐段列出 Seedance 2.5 的 resolution、原生 4K 與 Topaz Starlight Precise 2.5 upscale。" />
+    <meta property="og:image" content="https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp" />
+    <meta property="og:image:width" content="1600" />
+    <meta property="og:image:height" content="900" />
+    <meta property="og:image:alt" content="《雨の街で》鏡頭一致性比較：左邊是 3D previz 白模，右邊是 Seedance 2.5 生成完成版。" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="鏡頭一致性：8 段 previz vs 生成，每格約 30 秒｜糖糖教室" />
+    <meta name="twitter:description" content="角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排，逐段列出 Seedance 2.5 的 resolution、原生 4K 與 Topaz Starlight Precise 2.5 upscale。" />
+    <meta name="twitter:image" content="https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp" />
+    <meta name="twitter:image:alt" content="《雨の街で》鏡頭一致性比較：左邊是 3D previz 白模，右邊是 Seedance 2.5 生成完成版。" />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/atom+xml" title="糖糖教室 Atom Feed" href="../../blog/feed.xml" />
+    <link rel="stylesheet" href="../../assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../../content.css" />
+    <script>
+      document.documentElement.classList.replace("no-js", "js");
+    </script>
+    <script src="../../app.js" defer></script>
+    <script src="../../content.js" defer></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tangtangtongtong.ai/#website","url":"https://tangtangtongtong.ai/","name":"糖糖 TONG TONG","alternateName":"糖糖教室","description":"糖糖 TONG TONG 的個人網站：音樂影像、原創作品、糖糖教室 Blog 教學。","inLanguage":"zh-Hant-HK","publisher":{"@id":"https://tangtangtongtong.ai/#organization"}},{"@type":"Organization","@id":"https://tangtangtongtong.ai/#organization","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/","sameAs":["https://www.youtube.com/@tangtang.tongtong"]},{"@type":"Person","@id":"https://tangtangtongtong.ai/#person","name":"糖糖 TONG TONG","alternateName":"糖糖","url":"https://tangtangtongtong.ai/","description":"糖糖——住在雨聲裡的虛擬歌手，用日文唱未說出口的心事，用廣東話說日常。","image":{"@type":"ImageObject","url":"https://tangtangtongtong.ai/assets/images/og-image.jpg","width":1200,"height":630},"sameAs":["https://www.youtube.com/@tangtang.tongtong"]},{"@type":"WebPage","@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#webpage","url":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/","name":"鏡頭一致性：8 段 previz vs 生成，每格約 30 秒","description":"角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排，逐段列出 Seedance 2.5 的 resolution、原生 4K 與 Topaz Starlight Precise 2.5 upscale。","inLanguage":"zh-Hant-HK","isPartOf":{"@id":"https://tangtangtongtong.ai/#website"},"about":{"@id":"https://tangtangtongtong.ai/#person"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp"},"breadcrumb":{"@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://tangtangtongtong.ai/"},{"@type":"ListItem","position":2,"name":"Blog 教室","item":"https://tangtangtongtong.ai/blog/"},{"@type":"ListItem","position":3,"name":"鏡頭一致性：8 段 previz vs 生成，每格約 30 秒","item":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/"}]},{"@type":"BlogPosting","@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#article","headline":"鏡頭一致性：8 段 previz vs 生成，每格約 30 秒","description":"角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排，逐段列出 Seedance 2.5 的 resolution、原生 4K 與 Topaz Starlight Precise 2.5 upscale。","url":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/","mainEntityOfPage":{"@type":"WebPage","@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#webpage"},"datePublished":"2026-12-21T00:00:00+08:00","dateModified":"2026-12-21T00:00:00+08:00","inLanguage":"zh-Hant-HK","author":{"@type":"Person","@id":"https://tangtangtongtong.ai/#person","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/"},"publisher":{"@type":"Organization","@id":"https://tangtangtongtong.ai/#organization","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/","sameAs":["https://www.youtube.com/@tangtang.tongtong"]},"image":["https://tangtangtongtong.ai/assets/images/previz-vs-final-cover-1600.webp"],"keywords":"鏡頭一致, Previz, Seedance 2.5, Topaz, Upscale","articleSection":"鏡頭設計","wordCount":1348,"timeRequired":"PT11M","isAccessibleForFree":true,"isPartOf":{"@id":"https://tangtangtongtong.ai/blog/#blog"},"breadcrumb":{"@id":"https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/#breadcrumb"}}]}</script>
+    <meta property="article:published_time" content="2026-12-21T00:00:00+08:00" />
+    <meta property="article:modified_time" content="2026-12-21T00:00:00+08:00" />
+    <meta property="article:section" content="鏡頭設計" />
+    <meta property="article:tag" content="鏡頭一致" />
+    <meta property="article:tag" content="Previz" />
+    <meta property="article:tag" content="Seedance 2.5" />
+    <meta property="article:tag" content="Topaz" />
+    <meta property="article:tag" content="Upscale" />
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+
+    <svg class="svg-sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-play" viewBox="0 0 24 24">
+        <path d="M8.2 5.2v13.6L19 12 8.2 5.2Z" fill="currentColor" />
+      </symbol>
+      <symbol id="i-arrow-up-right" viewBox="0 0 24 24">
+        <path d="M7 17 17 7M8.5 7H17v8.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24">
+        <path d="M12 4.5v15M6.2 13.8 12 19.6l5.8-5.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24">
+        <path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24">
+        <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <rect x="8.5" y="8.5" width="10.5" height="11" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <path d="M15.5 8.5V6.6c0-.8-.6-1.4-1.4-1.4H6.6c-.8 0-1.4.6-1.4 1.4v8.1c0 .8.6 1.4 1.4 1.4h1.9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-share" viewBox="0 0 24 24">
+        <circle cx="17.5" cy="6" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <circle cx="6.5" cy="12" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <circle cx="17.5" cy="18" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <path d="m8.6 10.9 6.8-3.7M8.6 13.1l6.8 3.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24">
+        <path d="M12 2.8c.7 5.3 3.4 8 9.2 9.2-5.8 1.2-8.5 3.9-9.2 9.2-.7-5.3-3.4-8-9.2-9.2 5.8-1.2 8.5-3.9 9.2-9.2Z" fill="currentColor" />
+        <path d="M19.3 16.4c.2 1.6 1 2.4 2.7 2.7-1.7.3-2.5 1.1-2.7 2.7-.2-1.6-1-2.4-2.7-2.7 1.7-.3 2.5-1.1 2.7-2.7Z" fill="currentColor" />
+      </symbol>
+    </svg>
+
+    <header class="site-header" data-header>
+      <div class="site-header__inner">
+        <a class="brand" href="../../" aria-label="糖糖 TONG TONG — 首頁">
+          <span class="brand__name">糖糖</span>
+          <span class="brand__latin">TONG TONG</span>
+          <span class="brand__dot" aria-hidden="true"></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+          <span data-menu-label>選單</span>
+          <span class="menu-toggle__lines" aria-hidden="true"><i></i><i></i></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="主要導覽">
+          <a href="../../works/">作品</a>
+          <a href="../../blog/" aria-current="page">Blog 教室</a>
+          <a href="../../#about">關於糖糖</a>
+          <a href="../../#film">音樂影像</a>
+          <a class="site-nav__external" href="https://www.youtube.com/@tangtang.tongtong" target="_blank" rel="noopener noreferrer" aria-label="糖糖 TONG TONG 的 YouTube 頻道（另開新視窗）">YouTube <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+          <a class="nav-cta" href="../../#film">看 MV <svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg></a>
+        </nav>
+      </div>
+    </header>
+    <main id="main-content">
+
+      <article class="lesson">
+        <header class="lesson-hero">
+          <div class="wrap lesson-hero__inner">
+            <nav class="breadcrumb" aria-label="麵包屑">
+              <a href="../../">首頁</a><span aria-hidden="true">/</span><a href="../">Blog 教室</a><span aria-hidden="true">/</span><span aria-current="page">鏡頭一致性：8 段 previz vs 生成，每格約 30 秒</span>
+            </nav>
+            <div class="lesson-hero__meta">
+              <span class="tag tag--category">鏡頭設計</span>
+              <time datetime="2026-12-21">2026.12.21</time>
+              <span>約 11 分鐘</span>
+            </div>
+            <h1>鏡頭一致性：8 段 previz vs 生成，每格約 30 秒</h1>
+            <p class="lesson-hero__summary">角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排，逐段列出 Seedance 2.5 的 resolution、原生 4K 與 Topaz Starlight Precise 2.5 upscale。</p>
+            <p class="lesson-hero__byline">文／糖糖 TONG TONG · 糖糖教室</p>
+          </div>
+        </header>
+
+        <div class="wrap lesson-layout">
+          <div class="lesson-body">
+            <figure class="lesson-cover">
+              <img src="../../assets/images/previz-vs-final-cover-1600.webp" alt="《雨の街で》鏡頭一致性比較：左邊是 3D previz 白模，右邊是 Seedance 2.5 生成完成版。" decoding="async" fetchpriority="high" width="1600" height="900" />
+            </figure>
+
+            <details class="lesson-toc-inline">
+              <summary>本文目錄 <span aria-hidden="true">＋</span></summary>
+              <nav aria-label="文章目錄（流動版）"><ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">先看數據：8 段、resolution、upscale</a></li><li class="toc-level-2"><a href="#sec-2">最後用什麼 upscale？</a></li><li class="toc-level-2"><a href="#sec-3">8 格逐段比較</a></li><li class="toc-level-2"><a href="#sec-4">看片時對什麼</a></li></ol></nav>
+            </details>
+
+            <div class="prose" data-prose>
+              <blockquote>
+<p>角色一致是同一張臉；鏡頭一致是同一條街、同一個方向、同一個速度。</p>
+</blockquote>
+<p>《雨の街で》完成版由 00:26 起一鏡到底，但「一鏡到底」唔等於一個 job 生成完。它係 <strong>8 段生成來源，用同一個機位邏輯接成一個連續鏡頭</strong>。每一段都有自己嘅 three.js previz，再交去 Seedance 2.5 做 video reference。</p>
+<p>以下每一格，左邊係該次 generation 真正用嘅 previz；右邊係完成版 4K 母片嘅公開安全版（已用 FFmpeg 打格烘焙）。唔係 mockup，全部係實際 output。</p>
+<h2 id="sec-1">先看數據：8 段、resolution、upscale</h2>
+<section class="prose-table" aria-label="資料表 1" tabindex="0"><table>
+<thead>
+<tr>
+<th>格</th>
+<th>完成版時間</th>
+<th>生成 model</th>
+<th>生成 resolution</th>
+<th>4K 完成</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>01 A0</td>
+<td>00:00–00:28</td>
+<td>Seedance 2.5</td>
+<td>854×480</td>
+<td>Starlight Precise 2.5 → 3838×2158</td>
+</tr>
+<tr>
+<td>02 A</td>
+<td>00:28–00:58</td>
+<td>Seedance 2.5</td>
+<td>3840×2160</td>
+<td>Native 4K</td>
+</tr>
+<tr>
+<td>03 B2</td>
+<td>00:58–01:28</td>
+<td>Seedance 2.5</td>
+<td>854×480</td>
+<td>Starlight Precise 2.5 → 3838×2158</td>
+</tr>
+<tr>
+<td>04 C5</td>
+<td>01:28–01:58</td>
+<td>Seedance 2.5</td>
+<td>854×480</td>
+<td>Starlight Precise 2.5 → 3838×2158</td>
+</tr>
+<tr>
+<td>05 D3</td>
+<td>01:58–02:28</td>
+<td>Seedance 2.5</td>
+<td>854×480</td>
+<td>Starlight Precise 2.5 → 3838×2158</td>
+</tr>
+<tr>
+<td>06 E3</td>
+<td>02:28–02:58</td>
+<td>Seedance 2.5</td>
+<td>3840×2160</td>
+<td>Native 4K</td>
+</tr>
+<tr>
+<td>07 F5</td>
+<td>02:58–03:28</td>
+<td>Seedance 2.5</td>
+<td>3840×2160</td>
+<td>Native 4K</td>
+</tr>
+<tr>
+<td>08 G6</td>
+<td>03:28–03:55</td>
+<td>Seedance 2.5</td>
+<td>3840×2160</td>
+<td>Native 4K</td>
+</tr>
+</tbody></table></section>
+<p><strong>全部 8 段都是 Seedance 2.5 生成。</strong> A、E3、F5、G6 最後是 <strong>4K native</strong>（3840×2160，沒有再 upscale）；A0、B2、C5、D3 是 <strong>480p 生成後用 Topaz Starlight Precise 2.5 升上 4K</strong>。</p>
+<h2 id="sec-2">最後用什麼 upscale？</h2>
+<p>最後用嘅係 <strong>Topaz Labs Starlight Precise 2.5</strong>，透過 Higgsfield 的 Topaz Video Upscale 做。對應嘅 model 值係 <strong><code>slp-2.5</code></strong>，輸出平時是 3838×2158，最後放入 3840×2160 的 4K canvas。檔案 metadata 都有寫 <code>topazcloud=slp-2.5</code>、<code>topazcloud_application=Topaz Cloud</code>。</p>
+<ul>
+<li>8 段之中，4 段（A0、B2、C5、D3）係 854×480 → Starlight Precise 2.5 → 4K。</li>
+<li>另外 4 段（A、E3、F5、G6）後期重新用 Seedance 2.5 出 4K native，<strong>冇經過 upscale</strong>。</li>
+<li>早期測試用過普通 Topaz 和 FFmpeg lanczos；呢次 final 4K cut 冇用佢哋。呢版亦唔係本地 Real-ESRGAN。</li>
+</ul>
+<p>整個 4K 母片是 3840×2160、30fps；首段 A0 的輸出是 24fps 生成，所以上面比較片用 <strong>24fps</strong> 對齊 previz，未改速度。剪接完成後的四段原生 4K 重出，分別是 A、E3、F5、G6。</p>
+<h2 id="sec-3">8 格逐段比較</h2>
+<p>每一格大約 30 秒。A0 同 G6 跟最後剪接，分別是 28 秒和 27.7 秒；其餘是 30.0 秒。片尾 3:55.75–3:58.87 的片名畫面唔喺呢 8 格入面。右邊全部嚟自公開 safe master，所以打格已經烘焙入片，唔係 CSS overlay。</p>
+<div class="shot-compare-stack">
+<figure class="shot-compare" id="shot-a0">
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-a0-960.webp" width="1280" height="720" aria-label="01 A0，00:00–00:28：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
+    <source src="../../assets/video/previz-vs-final-01-a0.mp4" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-01-a0.mp4">下載這段比較 MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">01 / 08 · A0 · <time>00:00–00:28</time></span>
+    <strong class="shot-compare__title">俯視進場</strong>
+    <span class="shot-compare__note">高空俯視 → 沿街下降 → 轉入後巷 → 越肩特寫</span>
+    <span class="shot-compare__tech">Seedance 2.5 · 854×480 → Topaz Starlight Precise 2.5 → 3838×2158 → 4K canvas 3840×2160</span>
+    <span class="shot-compare__file">previz：<code>previz_A0_30_v8.mp4</code></span>
+  </figcaption>
+</figure>
+<figure class="shot-compare" id="shot-a">
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-a-960.webp" width="1280" height="720" aria-label="02 A，00:28–00:58：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
+    <source src="../../assets/video/previz-vs-final-02-a.mp4" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-02-a.mp4">下載這段比較 MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">02 / 08 · A · <time>00:28–00:58</time></span>
+    <strong class="shot-compare__title">環繞開場</strong>
+    <span class="shot-compare__note">側面特寫 → 繞到背面 → 15s 正面 → 背面</span>
+    <span class="shot-compare__tech">Seedance 2.5 · 3840×2160 · 4K native（no upscale）</span>
+    <span class="shot-compare__file">previz：<code>previz_A30_v5.mp4</code></span>
+  </figcaption>
+</figure>
+<figure class="shot-compare" id="shot-b2">
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-b2-960.webp" width="1280" height="720" aria-label="03 B2，00:58–01:28：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
+    <source src="../../assets/video/previz-vs-final-03-b2.mp4" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-03-b2.mp4">下載這段比較 MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">03 / 08 · B2 · <time>00:58–01:28</time></span>
+    <strong class="shot-compare__title">便利店擁抱</strong>
+    <span class="shot-compare__note">背面跟拍 → 便利店情侶 → 煙化</span>
+    <span class="shot-compare__tech">Seedance 2.5 · 854×480 → Topaz Starlight Precise 2.5 → 3838×2158 → 4K canvas 3840×2160</span>
+    <span class="shot-compare__file">previz：<code>previz_B30.mp4</code></span>
+  </figcaption>
+</figure>
+<figure class="shot-compare" id="shot-c5">
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-c5-960.webp" width="1280" height="720" aria-label="04 C5，01:28–01:58：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
+    <source src="../../assets/video/previz-vs-final-04-c5.mp4" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-04-c5.mp4">下載這段比較 MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">04 / 08 · C5 · <time>01:28–01:58</time></span>
+    <strong class="shot-compare__title">背面到側面</strong>
+    <span class="shot-compare__note">背面 → 0:15 側面全身 → 對嘴</span>
+    <span class="shot-compare__tech">Seedance 2.5 · 854×480 → Topaz Starlight Precise 2.5 → 3838×2158 → 4K canvas 3840×2160</span>
+    <span class="shot-compare__file">previz：<code>previz_C30_v6.mp4</code></span>
+  </figcaption>
+</figure>
+<figure class="shot-compare" id="shot-d3">
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-d3-960.webp" width="1280" height="720" aria-label="05 D3，01:58–02:28：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
+    <source src="../../assets/video/previz-vs-final-05-d3.mp4" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-05-d3.mp4">下載這段比較 MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">05 / 08 · D3 · <time>01:58–02:28</time></span>
+    <strong class="shot-compare__title">咖啡店親嘴</strong>
+    <span class="shot-compare__note">側面 → 背面 → 咖啡店情侶 → 煙化</span>
+    <span class="shot-compare__tech">Seedance 2.5 · 854×480 → Topaz Starlight Precise 2.5 → 3838×2158 → 4K canvas 3840×2160</span>
+    <span class="shot-compare__file">previz：<code>previz_D30_v6.mp4</code></span>
+  </figcaption>
+</figure>
+<figure class="shot-compare" id="shot-e3">
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-e3-960.webp" width="1280" height="720" aria-label="06 E3，02:28–02:58：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
+    <source src="../../assets/video/previz-vs-final-06-e3.mp4" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-06-e3.mp4">下載這段比較 MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">06 / 08 · E3 · <time>02:28–02:58</time></span>
+    <strong class="shot-compare__title">收傘 / 唱歌 / 升鏡</strong>
+    <span class="shot-compare__note">背面 → 正面 → 鏡頭升成俯視</span>
+    <span class="shot-compare__tech">Seedance 2.5 · 3840×2160 · 4K native（no upscale）</span>
+    <span class="shot-compare__file">previz：<code>previz_E30_v6.mp4</code></span>
+  </figcaption>
+</figure>
+<figure class="shot-compare" id="shot-f5">
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-f5-960.webp" width="1280" height="720" aria-label="07 F5，02:58–03:28：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
+    <source src="../../assets/video/previz-vs-final-07-f5.mp4" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-07-f5.mp4">下載這段比較 MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">07 / 08 · F5 · <time>02:58–03:28</time></span>
+    <strong class="shot-compare__title">俯視旋轉</strong>
+    <span class="shot-compare__note">俯視 → 放傘 → 張臂 → 360° 旋轉</span>
+    <span class="shot-compare__tech">Seedance 2.5 · 3840×2160 · 4K native（no upscale）</span>
+    <span class="shot-compare__file">previz：<code>previz_F30_v9_block.mp4</code></span>
+  </figcaption>
+</figure>
+<figure class="shot-compare" id="shot-g6">
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-vs-final-g6-960.webp" width="1280" height="720" aria-label="08 G6，03:28–03:55：左邊是 3D previz，右邊是 Seedance 2.5 生成完成版。">
+    <source src="../../assets/video/previz-vs-final-08-g6.mp4" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/previz-vs-final-08-g6.mp4">下載這段比較 MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">08 / 08 · G6 · <time>03:28–03:55</time></span>
+    <strong class="shot-compare__title">雨後彩虹</strong>
+    <span class="shot-compare__note">俯視 → 拉遠升高 → 雨停 → 天晴＋彩虹</span>
+    <span class="shot-compare__tech">Seedance 2.5 · 3840×2160 · 4K native（no upscale）</span>
+    <span class="shot-compare__file">previz：<code>previz_G27_v11.mp4</code></span>
+  </figcaption>
+</figure>
+</div><h2 id="sec-4">看片時對什麼</h2>
+<ul>
+<li><strong>方向</strong>：鏡頭由背面去正面，靠的是相機繞，不是她突然轉身。</li>
+<li><strong>速度</strong>：30 秒內幾時到正面、幾時升到俯視，都要跟 previz 的拍子。</li>
+<li><strong>接位</strong>：每一段最後一個 frame，要接得到下一段第一個 frame。</li>
+<li><strong>動作</strong>：收傘、伸手、唱歌、開臂、旋轉——唔可以只係「靚」，而係同一個時序。</li>
+</ul>
+<p>角色一致同鏡頭一致，其實係同一份功課：<strong>少啲變數，多啲檢查。</strong> 有咗 previz，生成唔係盲盒；你可以逐格指出「唔係呢條街」、「唔係呢個方向」、「接唔到」。唔合格那段，就唔收貨。</p>
+<p><a href="../same-tangtang-character-consistency/">上一篇：同一個糖糖，點樣唔換樣？角色一致性的 6 個實戰規則</a><br><a href="../rainy-street-mv-breakdown/">再看：《雨の街で》初稿：由一首歌到 52 個鏡頭，再到一鏡到底</a></p>
+<blockquote>
+<p>比較片來源：<code>previz</code> 是該段生成時的實際 video reference；右邊是公開 1080p safe master。今次只做剪接及排版，冇新生成影片。所有 previz 檔案、4K 母片、job 紀錄、upscale metadata 均在本地專案；本頁只展示比較用嘅安全版。</p>
+</blockquote>
+
+            </div>
+
+            <footer class="lesson-foot">
+              <div class="lesson-foot__tags" role="group" aria-label="文章標籤"><span class="tag">鏡頭一致</span><span class="tag">Previz</span><span class="tag">Seedance 2.5</span><span class="tag">Topaz</span><span class="tag">Upscale</span></div>
+              <button class="copy-link" type="button" data-copy-link>複製文章連結 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button>
+            </footer>
+
+            <nav class="lesson-pager" aria-label="文章導覽">
+        <a class="lesson-pager__link" href="../pixelate-sensitive-video/"><span>上一篇</span><strong>敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶</strong></a>
+        <span class="lesson-pager__spacer" aria-hidden="true"></span>
+      </nav>
+          </div>
+
+          <aside class="lesson-aside" aria-label="文章目錄與延伸閱讀">
+            <div class="lesson-aside__sticky">
+              <nav class="lesson-toc" aria-label="本文目錄">
+                <h2>本文目錄</h2>
+                <ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">先看數據：8 段、resolution、upscale</a></li><li class="toc-level-2"><a href="#sec-2">最後用什麼 upscale？</a></li><li class="toc-level-2"><a href="#sec-3">8 格逐段比較</a></li><li class="toc-level-2"><a href="#sec-4">看片時對什麼</a></li></ol>
+              </nav>
+              <nav class="lesson-more" aria-label="更多教學">
+                <h2>更多教學</h2>
+                <ul>
+                  <li><a href="../rainy-street-mv-breakdown/"><span>AI MV</span><span class="nowrap">《雨の街で》</span>初稿：由一首歌到 52 個鏡頭，再到一鏡到底</a></li>
+                  <li><a href="../same-tangtang-character-consistency/"><span>角色塑造</span>同一個糖糖，點樣唔換樣？角色一致性的 6 個實戰規則</a></li>
+                  <li><a href="../mv-to-web-720p/"><span>網站製作</span>1.05 GB 的 4K MV，怎樣變成 37 MB 的網站影片？</a></li>
+                </ul>
+              </nav>
+              <div class="lesson-aside__card">
+                <h2>原創作品</h2>
+                <p>去看糖糖的音樂影像、影像集與街場故事。</p>
+                <a class="text-link" href="../../works/">看作品 <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="site-footer__top">
+          <div class="site-footer__brand">
+            <a class="site-footer__name" href="../../" aria-label="糖糖 TONG TONG — 首頁">糖糖</a>
+            <p>有些話，只在雨裡說。</p>
+          </div>
+          <nav class="site-footer__nav" aria-label="頁尾導覽">
+            <a href="../../#about">關於糖糖</a>
+            <a href="../../#film">音樂影像</a>
+            <a href="../../#worlds">兩種光</a>
+            <a href="../../#lyrics">歌詞</a>
+            <a href="../../#side-b">另一個她</a>
+            <a href="../../works/">作品</a>
+            <a href="../../blog/">Blog 教室</a>
+            <a href="https://www.youtube.com/@tangtang.tongtong" target="_blank" rel="noopener noreferrer">YouTube <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+            <a href="../../blog/feed.xml">RSS</a>
+          </nav>
+        </div>
+        <div class="site-footer__bottom">
+          <p>© 2026 糖糖 TONG TONG</p>
+          <p class="site-footer__note">A home for the songs that only make sense in the rain.</p>
+          <a href="#top">回到頂部 <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite" aria-atomic="true" data-toast></div>
+  </body>
+</html>

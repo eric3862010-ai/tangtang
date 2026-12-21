@@ -50,7 +50,7 @@ summary: "先有 52 個鏡頭、兩個世界的初稿，才有 00:26 起一鏡�
 - **身份：** 用同一個 Higgsfield Soul ID **B_JP**（`f04ad926-59e4-4d47-8a1e-19d405748a90`）做主參考，不是每個鏡頭都靠文字重新作一個女仔。實際資料同參考圖見[角色一致性那篇](../same-tangtang-character-consistency/)。
 - **世界：** 雨夜用冷光，回憶用暖光；輕微 film grain、淺景深、35mm 感覺統一全片。
 
-角色一致性的詳細做法，我寫咗另一篇：[同一個糖糖，點樣唔換樣？](../same-tangtang-character-consistency/)
+角色一致性的詳細做法，我寫咗另一篇：[同一個糖糖，點樣唔換樣？](../same-tangtang-character-consistency/)。鏡頭運動則有[8 段 previz vs 生成逐段比較](../shot-consistency-previz-vs-final/)，每段列明 model、resolution 同 upscale。
 
 ## 3. 先出首幀，逐張檢查
 

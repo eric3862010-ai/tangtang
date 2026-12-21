@@ -114,3 +114,5 @@ higgsfield generate list --image --size 100 --json
 想看初稿的實際流程：[《雨の街で》初稿：由一首歌到 52 個鏡頭](../rainy-street-mv-breakdown/)。
 
 > 資料：Higgsfield Soul ID API（2026-12-21 查閱）；圖：B_JP 訓練參考、場景驗證圖及 B_JP image job 輸出（2026-12-10）。
+
+[下一篇：鏡頭一致性：8 段 previz vs 生成，每格約 30 秒](../shot-consistency-previz-vs-final/)

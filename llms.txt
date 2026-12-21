@@ -16,6 +16,7 @@
 - [同一個糖糖，點樣唔換樣？角色一致性的 6 個實戰規則](https://tangtangtongtong.ai/blog/same-tangtang-character-consistency/): 不是一句 magic prompt，而是一組減少變數的規則：同一個身份、同一組記憶點、同一個世界觀、同一套檢查方法。附 Higgsfield Soul ID B_JP 的實際資料、參考圖與收片檢查板。
 - [1.05 GB 的 4K MV，怎樣變成 37 MB 的網站影片？](https://tangtangtongtong.ai/blog/mv-to-web-720p/): 把 4K 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。
 - [敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶](https://tangtangtongtong.ai/blog/pixelate-sensitive-video/): 有些 YouTube 影片會出現敏感畫面。原則很簡單：先打格，後發佈；網站和 YouTube 都只用打格版本。
+- [鏡頭一致性：8 段 previz vs 生成，每格約 30 秒](https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/): 角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排，逐段列出 Seedance 2.5 的 resolution、原生 4K 與 Topaz Starlight Precise 2.5 upscale。
 
 ## 音樂影像
 

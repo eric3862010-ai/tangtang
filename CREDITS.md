@@ -54,6 +54,14 @@ All new stills were extracted from the final 4K master at the times below, resiz
 - `assets/images/soul-id-bjp-review-1600.webp` ← six completed Higgsfield B_JP image results dated 2026-12-10: jobs `8d66956a-b47c-4bd8-8d78-f9aa6c947105`, `d87df6f9-9d07-4bf4-999f-163c67108a59`, `aa783dfd-eaa2-4a4a-a9f3-63ca4923ab5c`, `48cbfc5e-aff4-4610-8886-026e5ceea860`, `eef1494a-784c-4ad7-b41d-35ca755ac875`, `d22233d9-5250-4d4d-89e0-5517c4bfd1ec`. Labels/typeset added locally with Pillow (Heiti TC / Hiragino Sans GB); no new Higgsfield generation was run.
 - Also reflected in `content/blog/same-tangtang-character-consistency.md`; the initial-52-shot article now names Soul ID B_JP and links to this evidence page.
 
+## Shot-consistency comparison videos (added 2026-12-21)
+
+- **Eight clips**: `assets/video/previz-vs-final-{01-a0,02-a,03-b2,04-c5,05-d3,06-e3,07-f5,08-g6}.mp4` — 1280×720, 24 fps, H.264 CRF 26 + AAC 128k, faststart. Each is a side-by-side cut: left = the actual three.js previz video-reference for that generation; right = the same time range from the public `rainy-street-safe-1080p.mp4` (baked mosaic; no overlay).
+- **Ranges (safe master → previz file)**: 0.000–27.933s ← `mv/v2/previz/previz_A0_30_v8.mp4`; 27.933–57.833s ← `previz_A30_v5.mp4`; 57.833–88.000s ← `previz_B30.mp4`; 88.000–118.000s ← `previz_C30_v6.mp4`; 118.000–148.000s ← `previz_D30_v6.mp4`; 148.000–178.000s ← `previz_E30_v6.mp4`; 178.000–208.000s ← `previz_F30_v9_block.mp4`; 208.000–235.718s ← `previz_G27_v11.mp4`. The 3:55.75–3:58.87 credit/title tail is not in the comparisons.
+- **Model/resolution facts**: all eight segments were generated with Seedance 2.5 in Higgsfield. A0, B2, C5, D3: 854×480 → Topaz Starlight Precise 2.5 (`slp-2.5`) → 3838×2158 → 4K canvas. A, E3, F5, G6: 3840×2160 native 4K after re-generation (no upscale). Metadata on the upscaled files records `topazcloud=slp-2.5`; the final 4K master is 3840×2160 at 30 fps.
+- **Artwork**: 1280×720 cream/ink card typography and labels typeset locally (Pillow; Heiti TC / Hiragino Sans GB; Barlow Condensed for numbers). `assets/images/previz-vs-final-*-960.webp` posters are frames from each compare clip at 4/15/12/20/15/15/15/20 s respectively; `previz-vs-final-cover-1600.webp` is the A-card frame at 15 s. No new video generation was run for these comparisons: source reading, cutting, scaling and audio slice only.
+- Source model notes: `../mv/v2/TIMELINE_V2.md` and session records for the v2 generation round; file metadata in `../mv/v2/up4k_slp/*.mp4` and `../mv/v2/up4k_B2_src.mp4`, final source files `../mv/v2/sampleA4k/raw.mp4`, `sampleE4k/raw.mp4`, `sampleF4k/raw.mp4`, `sampleG7_4k/raw.mp4`.
+
 ## Fonts
 
 Self-hosted, text-subset WOFF2 files in `assets/fonts/`. Licences are included in `assets/fonts/licenses/`.
@@ -71,7 +79,7 @@ Self-hosted, text-subset WOFF2 files in `assets/fonts/`. Licences are included i
 
 - Site structure, styles and interaction code were written for this project. The runtime scripts (`app.js`, `content.js`) are dependency-free; the build-time content generator uses the public npm packages `marked` (Markdown) and `yaml` (front matter).
 - Editorial copy is based only on the sources above. The stated age (22) is the character setting and appears next to 「設定年齡」 in the profile. Claims of awards, clients, social accounts, ticket sales, pricing or release status were intentionally not invented.
-- Four initial lessons in `content/blog/` were written from `mv/README.md`, `mv/SHOTLIST.md`, `song/full/FULL_jp.srt`, the actual web encodes and the existing `capture/redact.py` pixelation method. The long-form tutorial information architecture was referenced from <https://www.freedidi.com/22567.html>; no text, images, layout or code were copied from it.
+- Five lessons in `content/blog/` (the initial four plus the shot-consistency comparison) were written from `mv/README.md`, `mv/SHOTLIST.md`, `song/full/FULL_jp.srt`, the actual web encodes and the existing `capture/redact.py` pixelation method. The long-form tutorial information architecture was referenced from <https://www.freedidi.com/22567.html>; no text, images, layout or code were copied from it.
 - Runtime JavaScript has no analytics, cookies or network calls. `scripts/mosaic.py` uses ffmpeg/ffprobe (subprocess) for video and Pillow for stills.
 
 ## Notes for future edits
