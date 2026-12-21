@@ -7,7 +7,7 @@ category: "AI MV"
 tags: ["音樂影像", "分鏡", "角色一致", "剪接", "初稿"]
 cover: "assets/images/hero-rain-1800.webp"
 coverAlt: "糖糖撐著透明雨傘，站在雨夜霓虹街頭。"
-summary: "先有 52 個鏡頭、兩個世界的初稿，才有 00:26 起一鏡到底的完成版。這篇拆開初稿的製作流程，以及它為何是找到最後版本的必要一步。"
+summary: "先有 52 個鏡頭、兩個世界的初稿，才有 00:26 起一鏡到底的完成版。這篇拆開初稿的製作流程，現在可以重溫初稿完整版，以及睇初稿 vs 完成版的全長對照。"
 ---
 
 > **更新：這篇寫的是《雨の街で》的初稿（3:53.75、52 個鏡頭）。** 真正上線的[完成版](../../#film)由 00:26 起一鏡到底、3:58.87。初稿不是白做：有咗佢，我先想到最後要玩的係鏡頭語言。下面保留初稿的製作流程，數字都是初稿的。
@@ -15,6 +15,38 @@ summary: "先有 52 個鏡頭、兩個世界的初稿，才有 00:26 起一鏡�
 > **先講結論：** 這是一條「有跡可尋」的製作流程，不是按一個掣就自動出片。歌曲先存在，然後用分鏡把時間切開，用角色參考把糖糖固定，再逐個鏡頭生成、揀片、剪接。
 
 想直接看完成版，可以[到首頁看一鏡到底的《雨の街で》](../../#film)。
+
+
+## 初稿完整版
+
+<figure class="shot-compare" id="draft-film">
+  <video controls playsinline preload="metadata" poster="../../assets/images/draft-film-cover-1600.webp" width="1280" height="720" aria-label="《雨の街で》初稿完整版：52 個鏡頭，3 分 53.75 秒。">
+    <source src="../../assets/video/rainy-street-draft-720p.mp4" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/rainy-street-draft-720p.mp4">下載初稿 MV</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">初稿 · 52 個鏡頭 · 3:53.75 · 24fps</span>
+    <strong class="shot-compare__title">雨の街で・初稿（完整版）</strong>
+    <span class="shot-compare__note">一句歌詞一個鏡頭；冷雨夜與暖金回憶，兩個世界。</span>
+  </figcaption>
+</figure>
+
+## 初稿 vs 完成版：同一個故事，兩種拍法
+
+<figure class="shot-compare" id="draft-vs-final">
+  <video controls playsinline preload="metadata" poster="../../assets/images/draft-vs-final-1600.webp" width="1920" height="1080" aria-label="初稿 vs 完成版 對照：左邊是 52 鏡初稿，右邊是一鏡到底完成版，以歌曲聲軌對齊。">
+    <source src="../../assets/video/rainy-street-draft-vs-final-1080p.mp4" type="video/mp4" />
+    <p>你的瀏覽器未支援影片播放。<a href="../../assets/video/rainy-street-draft-vs-final-1080p.mp4">下載初稿 vs 完成版比較 MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">DRAFT vs FINAL · 3:58.87 · 30fps</span>
+    <strong class="shot-compare__title">初稿 × 完成版：同一個故事，兩種拍法</strong>
+    <span class="shot-compare__note">左：初稿 · 52 個鏡頭 · 3:53.75。右：完成版 · 一鏡到底 · 3:58.87。</span>
+    <span class="shot-compare__tech">全長對照。兩邊用歌曲聲軌對齊：完成版時間 = 初稿時間 + 2.23 秒。初稿播完之後，右邊仍有約 2.89 秒的片名尾段。</span>
+  </figcaption>
+</figure>
+
+兩邊都無格仔。想單獨重溫，可以[睇初稿完整版](#draft-film)或[回主站睇完成版](../../#film)。
 
 ![透明雨傘下，糖糖以側臉望住雨夜的街頭。](../../assets/images/about-umbrella-1400.webp)
 

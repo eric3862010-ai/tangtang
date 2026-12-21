@@ -287,7 +287,7 @@ Actions are full pills (`999px`) or perfect circles (`50%`): primary buttons, th
 - **Do** use Aqua Wash only for teaching contexts (classroom band, blog hero, lesson callouts, badges); it is the classroom, not a second generic background.
 - **Do** edit posts in `content/blog/*.md` and works in `content/works.json`, then `npm run build:content`; generated HTML, feed and sitemap stay in sync.
 - **Do** put lesson commands in ink code blocks with copy actions, tables in focusable scroll regions, and meaningful alt text on every still.
-- **Do** mark a work `censored: true` only after its cover and video are the real, pixelated derivatives.
+- **Do** follow the 2026-12-21 evening directive: every public site video uses the clean master (no mosaic, no censor badge). Do not reintroduce `censored` flags without a new explicit request.
 
 ### Don't:
 - **Don't** add a new accent hue or turn sugar pink into a glowing shadow; the palette is ink, paper, sugar, aqua and berry only.
@@ -296,6 +296,6 @@ Actions are full pills (`999px`) or perfect circles (`50%`): primary buttons, th
 - **Don't** autoplay the film, auto-run the ticker, or hide essential copy until an entrance animation completes.
 - **Don't** make the reference site's exact blue/lime palette, its copy, or its offers the visual system; it is a craft bar, not the brand.
 - **Don't** use Mincho for long Chinese paragraphs or italic display type.
-- **Don't** publish uncensored sensitive works, link private YouTube uploads, or hide an uncensored master behind a player overlay.
+- **Don't** add mosaic/pixelation to current site videos unless the user explicitly reverses the 2026-12-21 directive; don't link private YouTube uploads.
 - **Don't** add card shadows and rounded corners to the blog/works lists just because they are cards; keep the same hairline rules, square plates and typographic hierarchy as the film programme.
 - **Don't** hand-edit generated `blog/`, `works/`, `feed.xml` or `sitemap.xml`; change `content/` and rebuild.

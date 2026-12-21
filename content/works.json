@@ -10,12 +10,26 @@
       "duration": "3:59",
       "cover": "assets/images/film-poster-1600.webp",
       "coverAlt": "《雨の街で》完成版劇照：糖糖撐著透明傘，在雨夜抬起頭。",
-      "description": "由 00:26 起，一鏡到底跟住糖糖行完一條雨夜街：背後跟拍、慢慢繞到正面、升到頭頂、拉 wide。日文原文與繁體中文字幕；網站放映打格安全版。",
+      "description": "由 00:26 起，一鏡到底跟住糖糖行完一條雨夜街：背後跟拍、慢慢繞到正面、升到頭頂、拉 wide。日文原文與繁體中文字幕，網站放映完成版。",
       "href": "../#film",
       "action": "看完成版",
       "badge": "網站放映中",
-      "featured": true,
-      "censored": true
+      "featured": true
+    },
+    {
+      "id": "rainy-street-draft",
+      "type": "music",
+      "typeLabel": "音樂影像",
+      "title": "雨の街で・初稿",
+      "subtitle": "52 個鏡頭 · 3:53.75",
+      "year": "2026",
+      "duration": "3:54",
+      "cover": "assets/images/draft-film-cover-1600.webp",
+      "coverAlt": "《雨の街で》初稿的封面：糖糖在雨夜霓虹街上望著鏡頭。",
+      "description": "一句歌詞一個鏡頭，52 次剪接，冷雨夜與暖金回憶兩個世界。完成版一鏡到底之前，把故事講清楚的初稿。",
+      "href": "../blog/rainy-street-mv-breakdown/#draft-film",
+      "action": "看初稿 MV",
+      "badge": "初稿 · 52 鏡"
     },
     {
       "id": "rainy-street-short",
@@ -31,8 +45,7 @@
       "href": "../?watch=short#film",
       "action": "看直式精華",
       "badge": "9:16",
-      "coverClass": "work-cover--tall",
-      "censored": true
+      "coverClass": "work-cover--tall"
     },
     {
       "id": "rain-night-vol-01",

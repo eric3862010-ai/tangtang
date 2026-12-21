@@ -12,10 +12,10 @@
 
 ## 糖糖教室文章
 
-- [《雨の街で》初稿：由一首歌到 52 個鏡頭，再到一鏡到底](https://tangtangtongtong.ai/blog/rainy-street-mv-breakdown/): 先有 52 個鏡頭、兩個世界的初稿，才有 00:26 起一鏡到底的完成版。這篇拆開初稿的製作流程，以及它為何是找到最後版本的必要一步。
+- [《雨の街で》初稿：由一首歌到 52 個鏡頭，再到一鏡到底](https://tangtangtongtong.ai/blog/rainy-street-mv-breakdown/): 先有 52 個鏡頭、兩個世界的初稿，才有 00:26 起一鏡到底的完成版。這篇拆開初稿的製作流程，現在可以重溫初稿完整版，以及睇初稿 vs 完成版的全長對照。
 - [同一個糖糖，點樣唔換樣？角色一致性的 6 個實戰規則](https://tangtangtongtong.ai/blog/same-tangtang-character-consistency/): 不是一句 magic prompt，而是一組減少變數的規則：同一個身份、同一組記憶點、同一個世界觀、同一套檢查方法。附 Higgsfield Soul ID B_JP 的實際資料、參考圖與收片檢查板。
 - [1.05 GB 的 4K MV，怎樣變成 37 MB 的網站影片？](https://tangtangtongtong.ai/blog/mv-to-web-720p/): 把 4K 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。
-- [敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶](https://tangtangtongtong.ai/blog/pixelate-sensitive-video/): 有些 YouTube 影片會出現敏感畫面。原則很簡單：先打格，後發佈；網站和 YouTube 都只用打格版本。
+- [敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶](https://tangtangtongtong.ai/blog/pixelate-sensitive-video/): FFmpeg 打格技術示範。2026-12-21 晚站長最新指示：公開網站全部影片不要格仔；本文只保留技術做法，不再是現行發佈政策。
 - [鏡頭一致性：8 段 previz vs 生成，每格約 30 秒](https://tangtangtongtong.ai/blog/shot-consistency-previz-vs-final/): 角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale 和四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K）。
 
 ## 音樂影像
@@ -25,7 +25,8 @@
 
 ## 原創作品
 
-- 雨の街で — 由 00:26 起，一鏡到底跟住糖糖行完一條雨夜街：背後跟拍、慢慢繞到正面、升到頭頂、拉 wide。日文原文與繁體中文字幕；網站放映打格安全版。
+- 雨の街で — 由 00:26 起，一鏡到底跟住糖糖行完一條雨夜街：背後跟拍、慢慢繞到正面、升到頭頂、拉 wide。日文原文與繁體中文字幕，網站放映完成版。
+- 雨の街で・初稿 — 一句歌詞一個鏡頭，52 次剪接，冷雨夜與暖金回憶兩個世界。完成版一鏡到底之前，把故事講清楚的初稿。
 - 75 秒・雨夜精華 — 由完成版 2:40–3:55 剪出的 75 秒 9:16 版本：貼面特寫、頭頂環繞、雨停 wide，適合在手機直向觀看。
 - 雨夜，一個人。 — 六張來自《雨の街で》完成版（一鏡到底）的定格：同一條雨街，由雨夜走到天光。
 - 街場・7 號 — 換上 7 號球衣，糖糖在日落街場遇上 Jun。輸了要請食飯的賭約，和一句很地道的廣東話。

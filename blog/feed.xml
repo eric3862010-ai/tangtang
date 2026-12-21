@@ -13,7 +13,7 @@
     <id>https://tangtangtongtong.ai/blog/rainy-street-mv-breakdown/</id>
     <published>2026-12-21T00:00:00+08:00</published>
     <updated>2026-12-21T00:00:00+08:00</updated>
-    <summary>先有 52 個鏡頭、兩個世界的初稿，才有 00:26 起一鏡到底的完成版。這篇拆開初稿的製作流程，以及它為何是找到最後版本的必要一步。</summary>
+    <summary>先有 52 個鏡頭、兩個世界的初稿，才有 00:26 起一鏡到底的完成版。這篇拆開初稿的製作流程，現在可以重溫初稿完整版，以及睇初稿 vs 完成版的全長對照。</summary>
     <category term="AI MV" />
   </entry>
   <entry>
@@ -40,7 +40,7 @@
     <id>https://tangtangtongtong.ai/blog/pixelate-sensitive-video/</id>
     <published>2026-12-21T00:00:00+08:00</published>
     <updated>2026-12-21T00:00:00+08:00</updated>
-    <summary>有些 YouTube 影片會出現敏感畫面。原則很簡單：先打格，後發佈；網站和 YouTube 都只用打格版本。</summary>
+    <summary>FFmpeg 打格技術示範。2026-12-21 晚站長最新指示：公開網站全部影片不要格仔；本文只保留技術做法，不再是現行發佈政策。</summary>
     <category term="安全與工具" />
   </entry>
   <entry>

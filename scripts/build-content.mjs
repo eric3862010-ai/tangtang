@@ -534,9 +534,7 @@ function youtubeLink(item, label = "YouTube") {
 }
 
 function badges(item) {
-  return `<span class="work-badge">${escapeHtml(item.badge)}</span>${
-    item.censored ? `<span class="work-badge work-badge--censor">打格版</span>` : ""
-  }`;
+  return `<span class="work-badge">${escapeHtml(item.badge)}</span>`;
 }
 
 function buildWorksIndex(items) {
@@ -626,17 +624,17 @@ function buildWorksIndex(items) {
           <p class="works-empty" data-works-empty hidden>呢個分類暫時未有作品。試下揀返「全部」。</p>
 
           <aside class="works-safety" aria-labelledby="works-safety-title">
-            <h2 id="works-safety-title">關於打格版本</h2>
+            <h2 id="works-safety-title">關於影片版本</h2>
             <div>
-              <p>部分作品如有敏感畫面，只會以打格版本出現。封面、預覽圖與影片用同一份已處理母帶；未打格的原始檔不會放上這個公開網站。</p>
-              <p>我們不會用播放器遮罩假裝打格：會在發佈前把像素真正改掉。做法可看<a class="text-link" href="../blog/pixelate-sensitive-video/">這篇教學</a>。</p>
+              <p>全站影片都直接用完成版 4K 母片轉檔，沒有格仔；字幕沿用完成版的日文原文與繁體中文。</p>
+              <p>完成版之前，還有一個 52 個鏡頭的初稿。想看兩種拍法的分別，可以讀<a class="text-link" href="../blog/rainy-street-mv-breakdown/">由初稿到一鏡到底的教學</a>。</p>
             </div>
           </aside>
         </div>
       </section>`;
 
   const worksDescription =
-    "糖糖 TONG TONG 的原創作品：雨の街で音樂影像、75 秒直式精華、雨夜影像集、街場・7 號。";
+    "糖糖 TONG TONG 的原創作品：雨の街で音樂影像與 52 鏡初稿、75 秒直式精華、雨夜影像集、街場・7 號。";
   const worksUrl = absolute("works/");
   const jsonLd = graph([
     ...entityNodes(),
