@@ -45,7 +45,9 @@
       "href": "../?watch=vertical#film",
       "action": "看 9:16 完整版",
       "badge": "9:16 完整版",
-      "coverClass": "work-cover--tall"
+      "coverClass": "work-cover--tall",
+      "lessonUrl": "../blog/rainy-street-mv-breakdown/",
+      "lessonLabel": "初稿完整版教學"
     },
     {
       "id": "rainy-street-short",

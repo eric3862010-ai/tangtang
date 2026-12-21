@@ -625,6 +625,7 @@ function buildWorksIndex(items) {
               <a class="work-card__action" href="${escapeHtml(item.href)}">${escapeHtml(item.action)} ${icon("i-arrow-right")}</a>
             </div>
             ${item.youtubeUrl ? `<div class="work-card__extra">${youtubeLink(item, "在 YouTube 看")}</div>` : ""}
+            ${item.lessonUrl ? `<div class="work-card__extra"><a class="text-link" href="${escapeHtml(item.lessonUrl)}">${escapeHtml(item.lessonLabel || "相關教學")} ${icon("i-arrow-right")}</a></div>` : ""}
           </article>`
     )
     .join("\n");
