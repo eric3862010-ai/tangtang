@@ -18,7 +18,7 @@ export const LANG = "zh-Hant-HK";
 export const DEFAULT_ROBOTS =
   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
 
-const SOCIAL_PROFILES = [SITE.channel, SITE.instagram];
+const SOCIAL_PROFILES = [SITE.channel, SITE.instagram, SITE.threads, SITE.skool];
 
 export const IDENTITY = {
   website: `${ORIGIN}/#website`,

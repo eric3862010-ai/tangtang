@@ -7,6 +7,7 @@ export const SITE = {
   channel: "https://www.youtube.com/@tangtang.tongtong",
   channelLabel: "@tangtang.tongtong",
   instagram: "https://www.instagram.com/tangtang.tongtong/",
+  threads: "https://www.threads.com/@tangtang.tongtong",
   skool: "https://www.skool.com/tong-tong-lab-2945/about",
   description:
     "糖糖 TONG TONG 的個人網站：音樂影像、原創作品、糖糖教室 Blog 教學。",
@@ -93,6 +94,7 @@ export function header(base, active = "") {
           <a href="${base}#film">音樂影像</a>
           <a class="site-nav__external" href="${SITE.channel}" target="_blank" rel="noopener noreferrer" aria-label="糖糖 TONG TONG 的 YouTube 頻道（另開新視窗）">YouTube ${icon("i-arrow-up-right")}</a>
           <a class="site-nav__external" href="${SITE.instagram}" target="_blank" rel="noopener noreferrer" aria-label="糖糖 TONG TONG 的 Instagram（另開新視窗）">Instagram ${icon("i-arrow-up-right")}</a>
+          <a class="site-nav__external" href="${SITE.threads}" target="_blank" rel="noopener noreferrer" aria-label="糖糖 TONG TONG 的 Threads（另開新視窗）">Threads ${icon("i-arrow-up-right")}</a>
           <a class="site-nav__external" href="${SITE.skool}" target="_blank" rel="noopener noreferrer" aria-label="糖糖研究所 TONG TONG LAB 的 Skool 社群（另開新視窗）">Skool ${icon("i-arrow-up-right")}</a>
           <a class="nav-cta" href="${base}#film">看 MV ${icon("i-play")}</a>
         </nav>
@@ -120,6 +122,9 @@ export function footer(base = "") {
             <a href="${base}blog/ai-mv-production-guide/">AI MV 指南</a>
             <a href="${base}about/">關於本站</a>
             <a href="${SITE.channel}" target="_blank" rel="noopener noreferrer">YouTube ${icon("i-arrow-up-right")}</a>
+            <a href="${SITE.instagram}" target="_blank" rel="noopener noreferrer">Instagram ${icon("i-arrow-up-right")}</a>
+            <a href="${SITE.threads}" target="_blank" rel="noopener noreferrer">Threads ${icon("i-arrow-up-right")}</a>
+            <a href="${SITE.skool}" target="_blank" rel="noopener noreferrer">Skool ${icon("i-arrow-up-right")}</a>
             <a href="${base}blog/feed.xml">RSS</a>
           </nav>
         </div>

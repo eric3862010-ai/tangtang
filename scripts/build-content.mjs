@@ -937,6 +937,8 @@ function llmsTxt(posts, works, series) {
     `- [Atom Feed](${absolute("blog/feed.xml")})`,
     `- [YouTube](${SITE.channel})`,
     `- [Instagram](${SITE.instagram})`,
+    `- [Threads](${SITE.threads})`,
+    `- [Skool](${SITE.skool})`,
     "",
   ];
   return lines.join("\n");
@@ -963,11 +965,12 @@ function buildAboutPage() {
             </nav>
             <h1>關於糖糖，<br />和這個網站。</h1>
             <p class="lesson-hero__summary">糖糖 TONG TONG 是一位住在雨聲裡的虛擬歌手。這是她的官方網站，也是《雨の街で》與糖糖教室的起點。</p>
-            <p class="lesson-hero__byline">最後更新：2026.12.21</p>
+            <p class="lesson-hero__byline">最後更新：2026.12.22</p>
             <ul class="intro-social">
               <li class="intro-social__label">追蹤糖糖</li>
               <li><a href="${SITE.channel}" target="_blank" rel="noopener noreferrer">YouTube</a></li>
               <li><a href="${SITE.instagram}" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+              <li><a href="${SITE.threads}" target="_blank" rel="noopener noreferrer">Threads</a></li>
               <li><a href="${SITE.skool}" target="_blank" rel="noopener noreferrer">Skool 糖糖研究所</a></li>
             </ul>
           </div>
@@ -1000,6 +1003,7 @@ function buildAboutPage() {
               <ul>
                 <li><a href="${SITE.channel}" target="_blank" rel="noopener noreferrer">YouTube @tangtang.tongtong</a></li>
                 <li><a href="${SITE.instagram}" target="_blank" rel="noopener noreferrer">Instagram @tangtang.tongtong</a></li>
+                <li><a href="${SITE.threads}" target="_blank" rel="noopener noreferrer">Threads @tangtang.tongtong</a></li>
                 <li><a href="${SITE.skool}" target="_blank" rel="noopener noreferrer">糖糖研究所 TONG TONG LAB</a></li>
               </ul>
               <p>本站以糖糖 TONG TONG 的名義發佈，內容來自《雨の街で》的製作紀錄。</p>
