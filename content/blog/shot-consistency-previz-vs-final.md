@@ -5,7 +5,7 @@ date: "2026-12-21"
 order: 5
 category: "鏡頭設計"
 tags: ["鏡頭一致", "Previz", "Seedance 2.5", "Topaz", "Upscale", "Lanczos"]
-cover: "assets/images/previz-vs-final-cover-1600.webp?v=2"
+cover: "assets/images/previz-vs-final-cover-1600.webp"
 coverAlt: "《雨の街で》鏡頭一致性比較：左邊是 3D previz 白模，右邊是 Seedance 2.5 生成完成版。"
 summary: "角色要對臉，鏡頭要對街。8 段 3D previz 與生成片段左右並排；同場用 1:1 crop 對比有／冇 upscale 和四種 4K 方法（Lanczos、Topaz、Starlight 2.5、原生 4K）。"
 ---
