@@ -30,3 +30,10 @@
   - 資料（成效）通常要 1–2 日才顯示；「資料處理中，請等約一天後再返回查看」。
 - GSC URL Inspection 每一頁的 URL 係 `https://search.google.com/search-console/inspect?resource_id=...&id=<id>`（id 每次 token）。要輸入 URL：頁頂搜尋框打 URL → **要喺 suggestion 揀「https://tangtangtongtong.ai/blog/」**（div.HA4KSe）→ 去檢查頁 →「要求建立索引」。
   - ⚠️ 可用 CDP；top input 之前的值要先 select() 覆蓋，否則會 append 舊 URL。
+
+## 2026-12-21 20:11 — 第 9 篇新文章
+
+- 新文章：`/blog/shot-consistency-previz-vs-final/`（鏡頭一致性 previz vs final）。
+- sitemap 已更新為 9 URLs（build 自動）；live SEO audit：9 頁、0 errors · 0 warnings。
+- IndexNow：9 URLs 重新提交 → HTTP 200 accepted。
+- GSC：已為新 URL 成功「要求建立索引」。
