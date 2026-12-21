@@ -1,4 +1,23 @@
+# 糖糖 TONG TONG — https://tangtangtongtong.ai/
+# Search engines: crawl everything except the internal SEO reports.
 User-agent: *
+Allow: /
+Disallow: /seo/
+
+# AI search crawlers are welcome: this site's content may be cited with a link.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://tangtangtongtong.ai/sitemap.xml

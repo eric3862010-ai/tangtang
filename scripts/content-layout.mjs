@@ -104,7 +104,7 @@ export function footer(base = "") {
           <nav class="site-footer__nav" aria-label="頁尾導覽">
             <a href="${base}#about">關於糖糖</a>
             <a href="${base}#film">音樂影像</a>
-            <a href="${base}#worlds">兩種天氣</a>
+            <a href="${base}#worlds">兩種光</a>
             <a href="${base}#lyrics">歌詞</a>
             <a href="${base}#side-b">另一個她</a>
             <a href="${base}works/">作品</a>
@@ -129,6 +129,7 @@ export function footer(base = "") {
  */
 export function page({
   title,
+  fullTitle = "",
   description,
   base,
   canonicalPath,
@@ -136,10 +137,14 @@ export function page({
   active = "",
   ogType = "website",
   ogImage = "assets/images/og-image.jpg",
+  ogImageWidth = 1200,
+  ogImageHeight = 630,
+  ogImageAlt = "糖糖 TONG TONG",
+  robots = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   extraHead = "",
   main,
 }) {
-  const fullTitle = title.includes("TONG TONG") ? title : `${title}｜糖糖 TONG TONG`;
+  const pageTitle = fullTitle || (title.includes("TONG TONG") ? title : `${title}｜糖糖 TONG TONG`);
   const canonical = `${SITE.origin}/${canonicalPath.replace(/^\/+/, "")}`;
   const image = /^https?:/.test(ogImage) ? ogImage : `${SITE.origin}/${ogImage}`;
   return `<!doctype html>
@@ -148,22 +153,29 @@ export function page({
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content="tangtang-content-builder" />
-    <title>${escapeHtml(fullTitle)}</title>
+    <title>${escapeHtml(pageTitle)}</title>
     <meta name="description" content="${escapeHtml(description)}" />
+    <meta name="robots" content="${escapeHtml(robots)}" />
+    <meta name="author" content="糖糖 TONG TONG" />
     <meta name="theme-color" content="#0b1825" />
     <link rel="canonical" href="${escapeHtml(canonical)}" />
+    <link rel="alternate" hreflang="zh-Hant-HK" href="${escapeHtml(canonical)}" />
+    <link rel="alternate" hreflang="x-default" href="${escapeHtml(canonical)}" />
     <meta property="og:type" content="${ogType}" />
     <meta property="og:url" content="${escapeHtml(canonical)}" />
     <meta property="og:site_name" content="糖糖 TONG TONG" />
     <meta property="og:locale" content="zh_HK" />
-    <meta property="og:title" content="${escapeHtml(fullTitle)}" />
+    <meta property="og:title" content="${escapeHtml(pageTitle)}" />
     <meta property="og:description" content="${escapeHtml(description)}" />
     <meta property="og:image" content="${escapeHtml(image)}" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="糖糖 TONG TONG" />
+    <meta property="og:image:width" content="${ogImageWidth}" />
+    <meta property="og:image:height" content="${ogImageHeight}" />
+    <meta property="og:image:alt" content="${escapeHtml(ogImageAlt)}" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="${escapeHtml(pageTitle)}" />
+    <meta name="twitter:description" content="${escapeHtml(description)}" />
     <meta name="twitter:image" content="${escapeHtml(image)}" />
+    <meta name="twitter:image:alt" content="${escapeHtml(ogImageAlt)}" />
     <link rel="icon" href="${base}assets/favicon.svg" type="image/svg+xml" />
     <link rel="alternate" type="application/atom+xml" title="糖糖教室 Atom Feed" href="${base}blog/feed.xml" />
     <link rel="stylesheet" href="${base}assets/fonts/fonts.css" />

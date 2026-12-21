@@ -264,8 +264,8 @@
       compareRange.setAttribute(
         "aria-valuetext",
         value === 50
-          ? "一半暖金回憶，一半雨夜現在"
-          : `${value}% 暖金回憶，${100 - value}% 雨夜現在`
+          ? "一半雨後天光，一半雨夜現在"
+          : `${value}% 雨後天光，${100 - value}% 雨夜現在`
       );
     };
 

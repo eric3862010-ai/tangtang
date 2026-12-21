@@ -3,51 +3,51 @@
   "title": "雨夜，一個人。",
   "label": "原創作品 / 影像集",
   "pageLabel": "《雨の街で》影像集 Vol.01",
-  "description": "六張來自《雨の街で》的定格：同一場雨、同一個她，冷暖兩種溫度。",
-  "intro": "六張定格，全部來自《雨の街で》音樂影像。沒有另外拍攝，只有同一場雨裡，不同溫度的糖糖。",
+  "description": "六張來自《雨の街で》完成版（一鏡到底）的定格：同一條雨街，由雨夜走到天光。",
+  "intro": "六張定格，全部來自《雨の街で》完成版。由 00:26 起一個長鏡頭，跟住糖糖行過雨夜、回憶，最後見到雨後的彩虹。",
   "photos": [
     {
       "src": "assets/images/about-umbrella-1400.webp",
-      "alt": "透明雨傘下，糖糖側臉望向雨夜街頭。",
-      "caption": "她在透明傘下等；雨把街燈拉得很長。",
+      "alt": "糖糖撐著透明雨傘，在雨夜街角側身望向遠處。",
+      "caption": "她在透明傘下停低；雨把街燈拉得很長。",
       "width": 1400,
       "height": 788
     },
     {
       "src": "assets/images/hero-rain-1800.webp",
-      "alt": "糖糖在雨夜霓虹街頭的正面近鏡。",
-      "caption": "正面望住鏡頭，像忽然被叫住。",
+      "alt": "糖糖撐著透明雨傘，正面站在雨夜霓虹街頭。",
+      "caption": "正面望住鏡頭，雨水慢慢築成她的世界。",
       "width": 1800,
       "height": 1012
     },
     {
       "src": "assets/images/world-rain-1600.webp",
-      "alt": "雨夜街頭，糖糖側臉望向遠方，臉上帶著雨水。",
-      "caption": "雨水滑過臉頰；她望住畫外。",
+      "alt": "雨夜街頭，糖糖撐著透明雨傘，背向鏡頭往前走。",
+      "caption": "她沿著雨街往後走，長鏡頭一直貼住她的背影。",
       "width": 1600,
       "height": 900
     },
     {
       "src": "assets/images/lyric-eyes-1200.webp",
-      "alt": "雨夜裡，糖糖閉上眼睛的近鏡。",
-      "caption": "閉上眼，讓雨聲成為旋律。",
+      "alt": "雨夜裡，糖糖含著眼淚、抬眼望向遠方的近鏡。",
+      "caption": "唱到「抱きしめて」，眼淚終於掉下來。",
       "width": 1200,
       "height": 675
     },
     {
-      "src": "assets/images/world-memory-1600.webp",
-      "alt": "暖金回憶裡，糖糖回頭笑著的近鏡。",
-      "caption": "同一場雨，另一種溫度；回憶是暖金色。",
+      "src": "assets/images/memory-twirl-1600.webp",
+      "alt": "糖糖在雨夜街道上抬頭，身後是一把跌落地上的透明傘。",
+      "caption": "轉圈、抬頭，讓最大的雨落在臉上。",
       "width": 1600,
       "height": 900
     },
     {
-      "src": "assets/images/memory-twirl-1600.webp",
-      "alt": "暖金回憶裡，糖糖張開雙手回頭笑著。",
-      "caption": "她回頭笑，像雨從沒有下過。",
+      "src": "assets/images/world-memory-1600.webp",
+      "alt": "雨後天光，糖糖在長街中央，遠遠望見彩虹。",
+      "caption": "雨停，彩虹出現；她繼續行，越行越遠。",
       "width": 1600,
       "height": 900
     }
   ],
-  "after": "想知這六張定格怎樣變成 52 個鏡頭？可以讀[《雨の街で》MV 製作流程](../../blog/rainy-street-mv-breakdown/)。"
+  "after": "想知完成版之前，為何要先做一個 52 個鏡頭的初稿？可以讀[《雨の街で》初稿製作紀錄](../../blog/rainy-street-mv-breakdown/)。"
 }

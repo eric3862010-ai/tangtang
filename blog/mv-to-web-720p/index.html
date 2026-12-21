@@ -4,22 +4,29 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content="tangtang-content-builder" />
-    <title>401 MB 的 MV，怎樣變成 28 MB 的網站影片？｜糖糖教室｜糖糖 TONG TONG</title>
-    <meta name="description" content="把 1080p 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。" />
+    <title>1.05 GB 的 4K MV，怎樣變成 37 MB 的網站影片？｜糖糖教室</title>
+    <meta name="description" content="把 4K 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="author" content="糖糖 TONG TONG" />
     <meta name="theme-color" content="#0b1825" />
     <link rel="canonical" href="https://tangtangtongtong.ai/blog/mv-to-web-720p/" />
+    <link rel="alternate" hreflang="zh-Hant-HK" href="https://tangtangtongtong.ai/blog/mv-to-web-720p/" />
+    <link rel="alternate" hreflang="x-default" href="https://tangtangtongtong.ai/blog/mv-to-web-720p/" />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://tangtangtongtong.ai/blog/mv-to-web-720p/" />
     <meta property="og:site_name" content="糖糖 TONG TONG" />
     <meta property="og:locale" content="zh_HK" />
-    <meta property="og:title" content="401 MB 的 MV，怎樣變成 28 MB 的網站影片？｜糖糖教室｜糖糖 TONG TONG" />
-    <meta property="og:description" content="把 1080p 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。" />
+    <meta property="og:title" content="1.05 GB 的 4K MV，怎樣變成 37 MB 的網站影片？｜糖糖教室" />
+    <meta property="og:description" content="把 4K 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。" />
     <meta property="og:image" content="https://tangtangtongtong.ai/assets/images/film-poster-1600.webp" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="糖糖 TONG TONG" />
+    <meta property="og:image:width" content="1600" />
+    <meta property="og:image:height" content="900" />
+    <meta property="og:image:alt" content="《雨の街で》完成版劇照：糖糖撐著透明雨傘，在雨夜抬起頭。" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="1.05 GB 的 4K MV，怎樣變成 37 MB 的網站影片？｜糖糖教室" />
+    <meta name="twitter:description" content="把 4K 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。" />
     <meta name="twitter:image" content="https://tangtangtongtong.ai/assets/images/film-poster-1600.webp" />
+    <meta name="twitter:image:alt" content="《雨の街で》完成版劇照：糖糖撐著透明雨傘，在雨夜抬起頭。" />
     <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
     <link rel="alternate" type="application/atom+xml" title="糖糖教室 Atom Feed" href="../../blog/feed.xml" />
     <link rel="stylesheet" href="../../assets/fonts/fonts.css" />
@@ -30,7 +37,14 @@
     </script>
     <script src="../../app.js" defer></script>
     <script src="../../content.js" defer></script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"401 MB 的 MV，怎樣變成 28 MB 的網站影片？","description":"把 1080p 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。","datePublished":"2026-12-21","dateModified":"2026-12-21","inLanguage":"zh-Hant","author":{"@type":"Person","name":"糖糖 TONG TONG"},"publisher":{"@type":"Organization","name":"糖糖 TONG TONG"},"image":["https://tangtangtongtong.ai/assets/images/film-poster-1600.webp"],"mainEntityOfPage":"https://tangtangtongtong.ai/blog/mv-to-web-720p/","keywords":"FFmpeg, Web, 影片壓縮, 字幕","articleSection":"網站製作"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tangtangtongtong.ai/#website","url":"https://tangtangtongtong.ai/","name":"糖糖 TONG TONG","alternateName":"糖糖教室","description":"糖糖 TONG TONG 的個人網站：音樂影像、原創作品、糖糖教室 Blog 教學。","inLanguage":"zh-Hant-HK","publisher":{"@id":"https://tangtangtongtong.ai/#organization"}},{"@type":"Organization","@id":"https://tangtangtongtong.ai/#organization","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/","sameAs":["https://www.youtube.com/@tangtang.tongtong"]},{"@type":"Person","@id":"https://tangtangtongtong.ai/#person","name":"糖糖 TONG TONG","alternateName":"糖糖","url":"https://tangtangtongtong.ai/","description":"糖糖——住在雨聲裡的虛擬歌手，用日文唱未說出口的心事，用廣東話說日常。","image":{"@type":"ImageObject","url":"https://tangtangtongtong.ai/assets/images/og-image.jpg","width":1200,"height":630},"sameAs":["https://www.youtube.com/@tangtang.tongtong"]},{"@type":"WebPage","@id":"https://tangtangtongtong.ai/blog/mv-to-web-720p/#webpage","url":"https://tangtangtongtong.ai/blog/mv-to-web-720p/","name":"1.05 GB 的 4K MV，怎樣變成 37 MB 的網站影片？","description":"把 4K 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。","inLanguage":"zh-Hant-HK","isPartOf":{"@id":"https://tangtangtongtong.ai/#website"},"about":{"@id":"https://tangtangtongtong.ai/#person"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tangtangtongtong.ai/assets/images/film-poster-1600.webp"},"breadcrumb":{"@id":"https://tangtangtongtong.ai/blog/mv-to-web-720p/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://tangtangtongtong.ai/blog/mv-to-web-720p/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://tangtangtongtong.ai/"},{"@type":"ListItem","position":2,"name":"Blog 教室","item":"https://tangtangtongtong.ai/blog/"},{"@type":"ListItem","position":3,"name":"1.05 GB 的 4K MV，怎樣變成 37 MB 的網站影片？","item":"https://tangtangtongtong.ai/blog/mv-to-web-720p/"}]},{"@type":"BlogPosting","@id":"https://tangtangtongtong.ai/blog/mv-to-web-720p/#article","headline":"1.05 GB 的 4K MV，怎樣變成 37 MB 的網站影片？","description":"把 4K 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。","url":"https://tangtangtongtong.ai/blog/mv-to-web-720p/","mainEntityOfPage":{"@type":"WebPage","@id":"https://tangtangtongtong.ai/blog/mv-to-web-720p/#webpage"},"datePublished":"2026-12-21T00:00:00+08:00","dateModified":"2026-12-21T00:00:00+08:00","inLanguage":"zh-Hant-HK","author":{"@type":"Person","@id":"https://tangtangtongtong.ai/#person","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/"},"publisher":{"@type":"Organization","@id":"https://tangtangtongtong.ai/#organization","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/","sameAs":["https://www.youtube.com/@tangtang.tongtong"]},"image":["https://tangtangtongtong.ai/assets/images/film-poster-1600.webp"],"keywords":"FFmpeg, Web, 影片壓縮, 字幕","articleSection":"網站製作","wordCount":724,"timeRequired":"PT3M","isAccessibleForFree":true,"isPartOf":{"@id":"https://tangtangtongtong.ai/blog/#blog"},"breadcrumb":{"@id":"https://tangtangtongtong.ai/blog/mv-to-web-720p/#breadcrumb"}}]}</script>
+    <meta property="article:published_time" content="2026-12-21T00:00:00+08:00" />
+    <meta property="article:modified_time" content="2026-12-21T00:00:00+08:00" />
+    <meta property="article:section" content="網站製作" />
+    <meta property="article:tag" content="FFmpeg" />
+    <meta property="article:tag" content="Web" />
+    <meta property="article:tag" content="影片壓縮" />
+    <meta property="article:tag" content="字幕" />
   </head>
   <body id="top">
     <a class="skip-link" href="#main-content">跳至主要內容</a>
@@ -95,15 +109,15 @@
         <header class="lesson-hero">
           <div class="wrap lesson-hero__inner">
             <nav class="breadcrumb" aria-label="麵包屑">
-              <a href="../../">首頁</a><span aria-hidden="true">/</span><a href="../">Blog 教室</a><span aria-hidden="true">/</span><span aria-current="page">網站製作</span>
+              <a href="../../">首頁</a><span aria-hidden="true">/</span><a href="../">Blog 教室</a><span aria-hidden="true">/</span><span aria-current="page">1.05 GB 的 4K MV，怎樣變成 37 MB 的網站影片？</span>
             </nav>
             <div class="lesson-hero__meta">
               <span class="tag tag--category">網站製作</span>
               <time datetime="2026-12-21">2026.12.21</time>
               <span>約 3 分鐘</span>
             </div>
-            <h1>401 MB 的 MV，怎樣變成 28 MB 的網站影片？</h1>
-            <p class="lesson-hero__summary">把 1080p 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。</p>
+            <h1>1.05 GB 的 4K MV，怎樣變成 37 MB 的網站影片？</h1>
+            <p class="lesson-hero__summary">把 4K 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。</p>
             <p class="lesson-hero__byline">文／糖糖 TONG TONG · 糖糖教室</p>
           </div>
         </header>
@@ -111,20 +125,20 @@
         <div class="wrap lesson-layout">
           <div class="lesson-body">
             <figure class="lesson-cover">
-              <img src="../../assets/images/film-poster-1600.webp" alt="《雨の街で》雨夜劇照，糖糖望向畫外。" decoding="async" fetchpriority="high" />
+              <img src="../../assets/images/film-poster-1600.webp" alt="《雨の街で》完成版劇照：糖糖撐著透明雨傘，在雨夜抬起頭。" decoding="async" fetchpriority="high" width="1600" height="900" />
             </figure>
 
             <details class="lesson-toc-inline">
               <summary>本文目錄 <span aria-hidden="true">＋</span></summary>
-              <nav aria-label="文章目錄（流動版）"><ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">1. 為什麼不直接播 401 MB？</a></li><li class="toc-level-2"><a href="#sec-2">2. 一條 FFmpeg 命令搞定</a></li><li class="toc-level-2"><a href="#sec-3">3. 保留字幕的兩種方法</a></li><li class="toc-level-2"><a href="#sec-4">4. 開啟 Range，章節跳轉才會 work</a></li><li class="toc-level-2"><a href="#sec-5">5. 不要在載入時就 download 兩條片</a></li><li class="toc-level-2"><a href="#sec-6">6. 圖片也順手瘦身</a></li><li class="toc-level-2"><a href="#sec-7">結果</a></li></ol></nav>
+              <nav aria-label="文章目錄（流動版）"><ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">1. 為什麼不直接播 1.05 GB？</a></li><li class="toc-level-2"><a href="#sec-2">2. 一條 FFmpeg 命令搞定</a></li><li class="toc-level-2"><a href="#sec-3">3. 保留字幕的兩種方法</a></li><li class="toc-level-2"><a href="#sec-4">4. 開啟 Range，章節跳轉才會 work</a></li><li class="toc-level-2"><a href="#sec-5">5. 不要在載入時就 download 兩條片</a></li><li class="toc-level-2"><a href="#sec-6">6. 圖片也順手瘦身</a></li><li class="toc-level-2"><a href="#sec-7">結果</a></li></ol></nav>
             </details>
 
             <div class="prose" data-prose>
               <blockquote>
-<p>原始 1080p 母帶是 401 MB。網站用的 720p 版是約 28 MB，3:53.75 一秒都沒有少；9:16 的 75 秒精華則是約 12 MB。以下是這次實際用過、也實測過的做法。</p>
+<p>原始 4K 母帶是約 1.05 GB。網站用的 720p 版是約 37 MB，3:58.87 一秒都沒有少；9:16 的 75 秒精華則是約 12 MB。公開版本先用 FFmpeg 打格、烘焙成安全母帶；以下是實際用過、也實測過的做法。</p>
 </blockquote>
-<h2 id="sec-1">1. 為什麼不直接播 401 MB？</h2>
-<p>手機用戶不需要為了一個 4 分鐘的 MV 下載 400 MB。網頁版只需要令 390px 闊的手機和 1440px 的電腦看起來清楚；H.264 720p 配 CRF 27 已經足夠。保留原本的 24fps，不重新插幀。</p>
+<h2 id="sec-1">1. 為什麼不直接播 1.05 GB？</h2>
+<p>手機用戶不需要為了一個 4 分鐘的 MV 下載 1 GB。網頁版只需要令 390px 闊的手機和 1440px 的電腦看起來清楚；H.264 720p 配 CRF 27 已經足夠。保留原本的 30fps，不重新插幀。</p>
 <section class="prose-table" aria-label="資料表 1" tabindex="0"><table>
 <thead>
 <tr>
@@ -135,26 +149,32 @@
 </tr>
 </thead>
 <tbody><tr>
-<td>1080p 原始母帶（保留作存檔）</td>
+<td>4K 原始母帶（保留作存檔）</td>
+<td>3840×2160</td>
+<td class="align-right">約 1.05 GB</td>
+<td class="align-right">3:58.87</td>
+</tr>
+<tr>
+<td>1080p 打格安全母帶</td>
 <td>1920×1080</td>
-<td class="align-right">約 401 MB</td>
-<td class="align-right">3:53.75</td>
+<td class="align-right">約 83 MB</td>
+<td class="align-right">3:58.87</td>
 </tr>
 <tr>
 <td>網站 720p 版</td>
 <td>1280×720</td>
-<td class="align-right">約 28 MB</td>
-<td class="align-right">3:53.75</td>
+<td class="align-right">約 37 MB</td>
+<td class="align-right">3:58.87</td>
 </tr>
 <tr>
 <td>9:16 精華</td>
 <td>720×1280</td>
 <td class="align-right">約 12 MB</td>
-<td class="align-right">1:14.67</td>
+<td class="align-right">1:15.00</td>
 </tr>
 </tbody></table></section>
 <h2 id="sec-2">2. 一條 FFmpeg 命令搞定</h2>
-<div class="code-block"><div class="code-block__bar"><span>bash</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>ffmpeg -i source_1080p.mp4 \
+<div class="code-block"><div class="code-block__bar"><span>bash</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>ffmpeg -i source_1080_safe.mp4 \
   -map 0:v:0 -map 0:a:0 \
   -vf &quot;scale=1280:720:flags=lanczos&quot; \
   -c:v libx264 -preset medium -crf 27 \
@@ -164,20 +184,20 @@
   website_720p.mp4
 </code></pre></div>
 <ul>
-<li><code>scale=1280:720:flags=lanczos</code>：用 Lanczos 由 1080p 縮到 720p。</li>
+<li><code>scale=1280:720:flags=lanczos</code>：用 Lanczos 由 1080p 打格安全母帶縮到 720p。</li>
 <li><code>-crf 27</code>：不看固定 bitrate，按畫面需要分配流量。畫面簡單的雨夜街景會比想像中更省。</li>
 <li><code>-movflags +faststart</code>：把 <code>moov</code> atom 放到檔頭，瀏覽器可以邊下載邊開始播。</li>
-<li>9:16 版只需把 scale 改成 <code>720:1280</code>，音訊用 <code>-b:a 128k</code>。</li>
+<li>9:16 版由完成版 2:40–3:55 裁出，scale 改成 <code>720:1280</code>，音訊用 <code>-b:a 128k</code>。</li>
 </ul>
 <h2 id="sec-3">3. 保留字幕的兩種方法</h2>
-<p>原始母帶本身有燒入畫面的日文原文＋繁中翻譯，網站版直接沿用，不用重新對時間。我們另外把 SRT 轉了一份 WebVTT，作為<strong>完整版的可選字幕軌</strong>。兩者不衝突：燒入字幕永遠在，字幕軌可以經播放器 CC 開關。9:16 精華只用燒入字幕。</p>
+<p>完成版畫面本身有燒入的日文原文＋繁中翻譯，網站版直接沿用。我們另外保留了一份可選的雙語 WebVTT 字幕軌；切到完成版之後，字幕軌的時間也重新對齊。兩者不衝突：燒入字幕永遠在，字幕軌可以經播放器 CC 開關。9:16 精華只用燒入字幕。</p>
 <h2 id="sec-4">4. 開啟 Range，章節跳轉才會 work</h2>
-<p>在 GitHub Pages，影片支援 HTTP Range（回 <code>206 Partial Content</code>），所以可以跳去 00:57 這一幕。本機預覽時，如果用沒有 Range 的伺服器，seek 可能會失敗。專案已附：</p>
+<p>在 GitHub Pages，影片支援 HTTP Range（回 <code>206 Partial Content</code>），所以可以跳去 01:27 這一幕。本機預覽時，如果用沒有 Range 的伺服器，seek 可能會失敗。專案已附：</p>
 <div class="code-block"><div class="code-block__bar"><span>bash</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>node scripts/serve.cjs
 </code></pre></div>
 <p>它會回 <code>Accept-Ranges: bytes</code>。</p>
 <h2 id="sec-5">5. 不要在載入時就 download 兩條片</h2>
-<p><code>&lt;video preload=&quot;metadata&quot;&gt;</code>、自訂 poster、用戶按 play 才開始載入正片；75 秒版只在按下「75 秒精華」時才更換 source。這樣首頁未睇片之前，不會先下載 40 MB。</p>
+<p><code>&lt;video preload=&quot;metadata&quot;&gt;</code>、自訂 poster、用戶按 play 才開始載入正片；75 秒版只在按下「75 秒精華」時才更換 source。這樣首頁未睇片之前，不會先下載 37 MB。</p>
 <p>另外：</p>
 <ul>
 <li>不要自動播放</li>
@@ -189,9 +209,9 @@
 <p>網站圖片全部轉成 WebP，並提供 1x 與 2x 的 <code>srcset</code>；hero 圖 1800px 闊的版本只約 89 KB。如果 hero 圖用了 <code>&lt;link rel=&quot;preload&quot;&gt;</code>，記得 <code>imagesrcset</code> 和 <code>imagesizes</code> 要跟 <code>&lt;picture&gt;</code> 一致，否則會 preload 錯檔案。</p>
 <h2 id="sec-7">結果</h2>
 <ul>
-<li>完整版 MV：約 28 MB，3:53.75</li>
+<li>完整版 MV：約 37 MB，3:58.87</li>
 <li>75 秒 9:16：約 12 MB</li>
-<li>章節 seek 在線上實測可跳到 00:57 並繼續播放</li>
+<li>章節 seek 在線上實測可跳到 01:27 並繼續播放</li>
 </ul>
 <p>如果你都想在自己的網站放長片，這套做法可以照抄；先用一條小片試，在手機流動網絡和 Wi-Fi 各試一次，再換上正式母帶。</p>
 <p>看實際成品：<a href="../../#film">回網站看《雨の街で》</a>。</p>
@@ -213,12 +233,12 @@
             <div class="lesson-aside__sticky">
               <nav class="lesson-toc" aria-label="本文目錄">
                 <h2>本文目錄</h2>
-                <ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">1. 為什麼不直接播 401 MB？</a></li><li class="toc-level-2"><a href="#sec-2">2. 一條 FFmpeg 命令搞定</a></li><li class="toc-level-2"><a href="#sec-3">3. 保留字幕的兩種方法</a></li><li class="toc-level-2"><a href="#sec-4">4. 開啟 Range，章節跳轉才會 work</a></li><li class="toc-level-2"><a href="#sec-5">5. 不要在載入時就 download 兩條片</a></li><li class="toc-level-2"><a href="#sec-6">6. 圖片也順手瘦身</a></li><li class="toc-level-2"><a href="#sec-7">結果</a></li></ol>
+                <ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">1. 為什麼不直接播 1.05 GB？</a></li><li class="toc-level-2"><a href="#sec-2">2. 一條 FFmpeg 命令搞定</a></li><li class="toc-level-2"><a href="#sec-3">3. 保留字幕的兩種方法</a></li><li class="toc-level-2"><a href="#sec-4">4. 開啟 Range，章節跳轉才會 work</a></li><li class="toc-level-2"><a href="#sec-5">5. 不要在載入時就 download 兩條片</a></li><li class="toc-level-2"><a href="#sec-6">6. 圖片也順手瘦身</a></li><li class="toc-level-2"><a href="#sec-7">結果</a></li></ol>
               </nav>
               <nav class="lesson-more" aria-label="更多教學">
                 <h2>更多教學</h2>
                 <ul>
-                  <li><a href="../rainy-street-mv-breakdown/"><span>AI MV</span>由一首歌到 52 個鏡頭：<span class="nowrap">《雨の街で》</span>MV 是怎樣做出來的</a></li>
+                  <li><a href="../rainy-street-mv-breakdown/"><span>AI MV</span><span class="nowrap">《雨の街で》</span>初稿：由一首歌到 52 個鏡頭，再到一鏡到底</a></li>
                   <li><a href="../same-tangtang-character-consistency/"><span>角色塑造</span>同一個糖糖，點樣唔換樣？角色一致性的 6 個實戰規則</a></li>
                   <li><a href="../pixelate-sensitive-video/"><span>安全與工具</span>敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶</a></li>
                 </ul>
@@ -244,7 +264,7 @@
           <nav class="site-footer__nav" aria-label="頁尾導覽">
             <a href="../../#about">關於糖糖</a>
             <a href="../../#film">音樂影像</a>
-            <a href="../../#worlds">兩種天氣</a>
+            <a href="../../#worlds">兩種光</a>
             <a href="../../#lyrics">歌詞</a>
             <a href="../../#side-b">另一個她</a>
             <a href="../../works/">作品</a>

@@ -8,12 +8,12 @@
   <updated>2026-12-21T00:00:00+08:00</updated>
   <author><name>糖糖 TONG TONG</name></author>
   <entry>
-    <title>由一首歌到 52 個鏡頭：《雨の街で》MV 是怎樣做出來的</title>
+    <title>《雨の街で》初稿：由一首歌到 52 個鏡頭，再到一鏡到底</title>
     <link rel="alternate" type="text/html" href="https://tangtangtongtong.ai/blog/rainy-street-mv-breakdown/" />
     <id>https://tangtangtongtong.ai/blog/rainy-street-mv-breakdown/</id>
     <published>2026-12-21T00:00:00+08:00</published>
     <updated>2026-12-21T00:00:00+08:00</updated>
-    <summary>一首 3 分 53 秒的歌，如何變成 52 個鏡頭、兩個世界的雨夜電影？由分鏡、鎖臉、首幀、生成影片到剪接，逐個步驟拆開。</summary>
+    <summary>先有 52 個鏡頭、兩個世界的初稿，才有 00:26 起一鏡到底的完成版。這篇拆開初稿的製作流程，以及它為何是找到最後版本的必要一步。</summary>
     <category term="AI MV" />
   </entry>
   <entry>
@@ -26,12 +26,12 @@
     <category term="角色塑造" />
   </entry>
   <entry>
-    <title>401 MB 的 MV，怎樣變成 28 MB 的網站影片？</title>
+    <title>1.05 GB 的 4K MV，怎樣變成 37 MB 的網站影片？</title>
     <link rel="alternate" type="text/html" href="https://tangtangtongtong.ai/blog/mv-to-web-720p/" />
     <id>https://tangtangtongtong.ai/blog/mv-to-web-720p/</id>
     <published>2026-12-21T00:00:00+08:00</published>
     <updated>2026-12-21T00:00:00+08:00</updated>
-    <summary>把 1080p 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。</summary>
+    <summary>把 4K 母帶變成手機也載入得快的 720p 版本：CRF、faststart、WebVTT、Range seek 與網站播放器的實際設定。</summary>
     <category term="網站製作" />
   </entry>
   <entry>

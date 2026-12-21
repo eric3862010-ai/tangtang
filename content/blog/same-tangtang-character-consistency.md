@@ -6,7 +6,7 @@ order: 2
 category: "角色塑造"
 tags: ["角色一致", "Soul ID", "造型", "AI 生成"]
 cover: "assets/images/world-memory-1600.webp"
-coverAlt: "暖金回憶裡，糖糖回頭笑著的近鏡。"
+coverAlt: "雨夜裡，糖糖抬頭望住天，雨水落在臉上。"
 summary: "不是一句 magic prompt，而是一組減少變數的規則：同一個身份、同一組記憶點、同一個世界觀、同一套檢查方法。"
 ---
 
@@ -71,4 +71,4 @@ summary: "不是一句 magic prompt，而是一組減少變數的規則：同一
 
 六條規則其實只有一句：**少啲變數，多啲檢查。** 你不需要每次重新發明一個角色；你只需要保護好她。
 
-想看實際流程：[由一首歌到 52 個鏡頭](../rainy-street-mv-breakdown/)。
+想看初稿的實際流程：[《雨の街で》初稿：由一首歌到 52 個鏡頭](../rainy-street-mv-breakdown/)。

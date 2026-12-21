@@ -1,51 +1,136 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://tangtangtongtong.ai/</loc>
     <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/hero-rain-1800.webp</image:loc>
+      <image:caption>糖糖的近鏡：黑色短髮、米色針織與駝色大衣，站在雨夜霓虹街頭。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/about-umbrella-1400.webp</image:loc>
+      <image:caption>透明雨傘下，糖糖以側臉望向雨夜的街頭。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/world-rain-1600.webp</image:loc>
+      <image:caption>雨夜街頭，糖糖撐著透明雨傘，背向鏡頭往前走。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/world-memory-1600.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/lyric-eyes-1200.webp</image:loc>
+      <image:caption>雨夜裡，糖糖含著眼淚、抬眼望向遠方的近鏡。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/bball-court-1280.webp</image:loc>
+      <image:caption>黃昏的街場上，糖糖與 Jun 對望，籃球在半空。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/bball-smile-960.webp</image:loc>
+      <image:caption>球場上的糖糖穿著白色球衣，帶著笑意看著 Jun。</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://tangtangtongtong.ai/works/</loc>
     <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/film-poster-1600.webp</image:loc>
+      <image:caption>《雨の街で》完成版劇照：糖糖撐著透明傘，在雨夜抬起頭。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/short-poster-720.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/lyric-eyes-1200.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/bball-court-1280.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://tangtangtongtong.ai/works/rain-night-vol-01/</loc>
     <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/about-umbrella-1400.webp</image:loc>
+      <image:caption>糖糖撐著透明雨傘，在雨夜街角側身望向遠處。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/hero-rain-1800.webp</image:loc>
+      <image:caption>糖糖撐著透明雨傘，正面站在雨夜霓虹街頭。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/world-rain-1600.webp</image:loc>
+      <image:caption>雨夜街頭，糖糖撐著透明雨傘，背向鏡頭往前走。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/lyric-eyes-1200.webp</image:loc>
+      <image:caption>雨夜裡，糖糖含著眼淚、抬眼望向遠方的近鏡。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/memory-twirl-1600.webp</image:loc>
+      <image:caption>糖糖在雨夜街道上抬頭，身後是一把跌落地上的透明傘。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/world-memory-1600.webp</image:loc>
+      <image:caption>雨後天光，糖糖在長街中央，遠遠望見彩虹。</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://tangtangtongtong.ai/blog/</loc>
     <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/hero-rain-1800.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/world-memory-1600.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/film-poster-1600.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/post-mosaic-demo-1600.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://tangtangtongtong.ai/blog/rainy-street-mv-breakdown/</loc>
     <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/hero-rain-1800.webp</image:loc>
+      <image:caption>糖糖撐著透明雨傘，站在雨夜霓虹街頭。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/about-umbrella-1400.webp</image:loc>
+      <image:caption>透明雨傘下，糖糖以側臉望住雨夜的街頭。</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://tangtangtongtong.ai/blog/same-tangtang-character-consistency/</loc>
     <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/world-memory-1600.webp</image:loc>
+      <image:caption>雨夜裡，糖糖抬頭望住天，雨水落在臉上。</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/world-rain-1600.webp</image:loc>
+      <image:caption>雨夜裡的糖糖：冷青綠霓虹、透明傘與駝色大衣，站在濕地街頭。</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://tangtangtongtong.ai/blog/mv-to-web-720p/</loc>
     <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/film-poster-1600.webp</image:loc>
+      <image:caption>《雨の街で》完成版劇照：糖糖撐著透明雨傘，在雨夜抬起頭。</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://tangtangtongtong.ai/blog/pixelate-sensitive-video/</loc>
     <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/post-mosaic-demo-1600.webp</image:loc>
+      <image:caption>示範圖片：以雨夜劇照示範局部打格的效果。</image:caption>
+    </image:image>
   </url>
 </urlset>

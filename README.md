@@ -12,15 +12,15 @@
 
 - **首頁／作品主視覺**：糖糖、雨夜近鏡、主標語與「看《雨の街で》」主行動。
 - **一半是糖，一半是雨**：人物介紹與資料列（22 歲為角色設定）。
-- **音樂影像**：3 分 53 秒完整版 MV（720p，28 MB）＋75 秒 9:16 精華（12 MB）。四幕跳轉、可選雙語 WebVTT 字幕軌、無聲文字版。`?watch=short#film` 可直接開短版。
-- **兩種天氣**：可拖動／鍵盤操作的雨夜 × 暖金回憶對比。
+- **音樂影像**：《雨の街で》完成版（一鏡到底）3 分 58.87 秒；720p 約 37 MB＋75 秒 9:16 精華約 12 MB。由 00:26 起一鏡到底、8 章節跳轉、可選雙語 WebVTT 字幕軌、無聲文字版。`?watch=short#film` 可直接開短版。3:53.75 的 52 鏡初稿保留在 Blog 製作紀錄。
+- **兩種光**：可拖動／鍵盤操作的雨夜 × 雨後天光對比。
 - **歌詞**：六句歌詞摘錄（日文＋繁體中文），切換、隨機、複製。
 - **糖糖教室**：首頁最新教學 band（由 builder 自動更新），連去 Blog 教學。
 - **Blog 教室**：4 篇首發教學、分類 filter、即時搜尋、推薦閱讀順序、每篇有目錄、code copy、上下篇。原始檔在 `content/blog/*.md`。
 - **原創作品**：`works/` 有 4 件作品（音樂影像／9:16 精華／影像集／街場）。影像集 `works/rain-night-vol-01/` 有 6 張 MV 定格。作品類型可 filter。
 - **打格版本流程**：敏感作品只以打格版本公開；`content/works.json` 支援 `censored: true` badge；`scripts/mosaic.py` 真正改像素。教學見 `blog/pixelate-sensitive-video/`。
 - **官方頻道**：YouTube [@tangtang.tongtong](https://www.youtube.com/@tangtang.tongtong) 已連結。YouTube 影片仍然 private，全部未經明確批准不會公開／排程；網站冇連結任何 private 上載。
-- **Instagram**：`@tangtang.tongtong` 已預留，但帳號未開，所以網站刻意未加 link。
+- **Instagram**：`@tangtang.tongtong` 已開；網站暫未加 link。
 
 ## 本機預覽
 
@@ -161,6 +161,10 @@ GitHub Pages 由 `main` branch root serve（`.nojekyll` 已加）。冇 build co
 Vercel 未登入，但 repo 可以直接 import（Framework preset: Other）作靜態 deploy；唔需要環境變數或改 code。
 
 生成新頁前記得：**唔好** commit 任何 private YouTube upload ID、token、未打格母帶或草稿教學。
+
+## 自動化 SEO
+
+`npm run build:content` 會同時生成 JSON-LD `@graph`（WebSite / Person / BlogPosting / BreadcrumbList / ImageGallery / VideoObject）、image sitemap、`llms.txt`、hreflang、OG/Twitter/article meta，並幫本地 `<img>` 補上 `width`/`height`。`npm run seo:audit` 做本地 SEO 檢查，`npm run seo:audit:live` 查 live，`npm run seo:postdeploy` 會等 GitHub Pages 上線後做 live audit 再提交 IndexNow。詳見 [seo/README.md](seo/README.md) 同 [seo/SEO_PLAN.md](seo/SEO_PLAN.md)。
 
 ## 驗證
 

@@ -22,6 +22,18 @@ import { fileURLToPath } from "node:url";
 import { marked } from "marked";
 import YAML from "yaml";
 import { SITE, page, escapeHtml, icon } from "./content-layout.mjs";
+import { imageSize } from "./image-size.mjs";
+import {
+  blogNode,
+  blogPostingNode,
+  breadcrumbNode,
+  entityNodes,
+  graph,
+  homeGraph,
+  imageGalleryNode,
+  webPageNode,
+  worksItemListNode,
+} from "./seo-schema.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const BLOG_DIR = path.join(ROOT, "content", "blog");
@@ -29,6 +41,8 @@ const WORKS_SRC = path.join(ROOT, "content", "works.json");
 const PHOTO_SRC = path.join(ROOT, "content", "photo-series.json");
 const HOME_LATEST_START = "<!-- BLOG_LATEST:START -->";
 const HOME_LATEST_END = "<!-- BLOG_LATEST:END -->";
+const HOME_SEO_START = "<!-- SEO_STRUCTURED_DATA:START -->";
+const HOME_SEO_END = "<!-- SEO_STRUCTURED_DATA:END -->";
 const CHECK_ONLY = process.argv.includes("--check");
 
 const outputs = new Map();
@@ -66,6 +80,18 @@ function readingMinutes(markdown) {
   const cjk = (plain.match(/[\u4e00-\u9fff]/g) || []).length;
   const words = (plain.replace(/[\u4e00-\u9fff]/g, " ").match(/[A-Za-z0-9]+/g) || []).length;
   return Math.max(2, Math.round(cjk / 280 + words / 180 + codeLines / 30));
+}
+
+function countWords(markdown) {
+  const plain = markdown
+    .replace(/```[\s\S]*?```/g, " ")
+    .replace(/`[^`]*`/g, " ")
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/<[^>]*>/g, " ");
+  const cjk = (plain.match(/[\u3400-\u9fff\uf900-\ufaff]/g) || []).length;
+  const words = (plain.match(/[A-Za-z0-9]+/g) || []).length;
+  return cjk + words;
 }
 
 function splitFrontmatter(raw, filename) {
@@ -128,6 +154,8 @@ function loadPosts() {
       html: rendered.html,
       toc: rendered.toc,
       reading: readingMinutes(body),
+      wordCount: countWords(body),
+      seoTitle: data.seoTitle ? String(data.seoTitle).trim() : "",
       search: [title, summary, category, ...tags].join(" ").toLowerCase(),
     });
   }
@@ -218,10 +246,6 @@ function tocHtml(toc) {
         `<li class="toc-level-${item.level}"><a href="#${item.id}">${escapeHtml(item.text)}</a></li>`
     )
     .join("")}</ol>`;
-}
-
-function jsonLdScript(data) {
-  return `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>`;
 }
 
 function absolute(pathname) {
@@ -333,28 +357,30 @@ function buildBlogIndex(posts) {
         </div>
       </section>`;
 
-  const jsonLd = jsonLdScript({
-    "@context": "https://schema.org",
-    "@type": "Blog",
-    name: "糖糖教室",
-    description: "糖糖的 AI 創作、角色養成、聲音與網站製作筆記。",
-    url: absolute("blog/"),
-    inLanguage: "zh-Hant",
-    blogPost: posts.map((post) => ({
-      "@type": "BlogPosting",
-      headline: post.title,
-      url: absolute(`blog/${post.slug}/`),
-      datePublished: post.date,
-    })),
-  });
+  const blogTitle = "Blog 教室｜糖糖教室：把魔法拆開來看";
+  const blogDescription =
+    "糖糖教室：AI 音樂影像、角色一致性、聲音、網站製作與敏感畫面打格的實戰筆記，持續更新。";
+  const jsonLd = graph([
+    ...entityNodes(),
+    webPageNode({
+      url: absolute("blog/"),
+      name: blogTitle,
+      description: blogDescription,
+      pageType: "CollectionPage",
+      image: absolute("assets/images/og-image.jpg"),
+      breadcrumb: false,
+    }),
+    blogNode(posts),
+  ]);
 
   return page({
-    title: "Blog 教室｜糖糖教室：把魔法拆開來看",
-    description:
-      "糖糖教室：AI 音樂影像、角色一致性、聲音、網站製作與敏感畫面打格的實戰筆記，持續更新。",
+    title: blogTitle,
+    fullTitle: blogTitle,
+    description: blogDescription,
     base,
     canonicalPath: "blog/",
     active: "blog",
+    ogImageAlt: "糖糖教室：把魔法拆開來看。",
     extraHead: jsonLd,
     main,
   });
@@ -385,7 +411,7 @@ function buildArticle(post, index, posts) {
         <header class="lesson-hero">
           <div class="wrap lesson-hero__inner">
             <nav class="breadcrumb" aria-label="麵包屑">
-              <a href="../../">首頁</a><span aria-hidden="true">/</span><a href="../">Blog 教室</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(post.category)}</span>
+              <a href="../../">首頁</a><span aria-hidden="true">/</span><a href="../">Blog 教室</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(post.title)}</span>
             </nav>
             <div class="lesson-hero__meta">
               <span class="tag tag--category">${escapeHtml(post.category)}</span>
@@ -448,31 +474,41 @@ function buildArticle(post, index, posts) {
         </div>
       </article>`;
 
-  const jsonLd = jsonLdScript({
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    headline: post.title,
-    description: post.summary,
-    datePublished: post.date,
-    dateModified: post.updated,
-    inLanguage: "zh-Hant",
-    author: { "@type": "Person", name: "糖糖 TONG TONG" },
-    publisher: { "@type": "Organization", name: "糖糖 TONG TONG" },
-    image: [absolute(post.cover)],
-    mainEntityOfPage: canonical,
-    keywords: post.tags.join(", "),
-    articleSection: post.category,
-  });
+  const coverSize = imageSize(path.join(ROOT, post.cover)) || { width: 1200, height: 630 };
+  const articleTitle = post.seoTitle || `${post.title}｜糖糖教室`;
+  const articleMeta = `<meta property="article:published_time" content="${post.date}T00:00:00+08:00" />
+    <meta property="article:modified_time" content="${post.updated || post.date}T00:00:00+08:00" />
+    <meta property="article:section" content="${escapeHtml(post.category)}" />
+    ${post.tags.map((tag) => `<meta property="article:tag" content="${escapeHtml(tag)}" />`).join("\n    ")}`;
+  const jsonLd = graph([
+    ...entityNodes(),
+    webPageNode({
+      url: canonical,
+      name: post.title,
+      description: post.summary,
+      image: absolute(post.cover),
+    }),
+    breadcrumbNode(canonical, [
+      { name: "首頁", url: `${SITE.origin}/` },
+      { name: "Blog 教室", url: absolute("blog/") },
+      { name: post.title, url: canonical },
+    ]),
+    blogPostingNode(post),
+  ]);
 
   return page({
-    title: `${post.title}｜糖糖教室`,
+    title: post.title,
+    fullTitle: articleTitle,
     description: post.summary,
     base,
     canonicalPath: `blog/${post.slug}/`,
     active: "blog",
     ogType: "article",
     ogImage: post.cover,
-    extraHead: jsonLd,
+    ogImageWidth: coverSize.width,
+    ogImageHeight: coverSize.height,
+    ogImageAlt: post.coverAlt,
+    extraHead: `${jsonLd}\n    ${articleMeta}`,
     main,
   });
 }
@@ -599,21 +635,29 @@ function buildWorksIndex(items) {
         </div>
       </section>`;
 
+  const worksDescription =
+    "糖糖 TONG TONG 的原創作品：雨の街で音樂影像、75 秒直式精華、雨夜影像集、街場・7 號。";
+  const worksUrl = absolute("works/");
+  const jsonLd = graph([
+    ...entityNodes(),
+    webPageNode({
+      url: worksUrl,
+      name: "糖糖 TONG TONG 原創作品",
+      description: worksDescription,
+      pageType: "CollectionPage",
+      image: absolute("assets/images/og-image.jpg"),
+      breadcrumb: false,
+    }),
+    worksItemListNode(items, worksUrl),
+  ]);
+
   return page({
     title: "原創作品｜音樂影像、影像集與街場故事",
-    description:
-      "糖糖 TONG TONG 的原創作品：雨の街で音樂影像、75 秒直式精華、雨夜影像集、街場・7 號。",
+    description: worksDescription,
     base,
     canonicalPath: "works/",
     active: "works",
-    extraHead: jsonLdScript({
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      name: "糖糖 TONG TONG 原創作品",
-      url: absolute("works/"),
-      inLanguage: "zh-Hant",
-      hasPart: items.map((item) => ({ "@type": "CreativeWork", name: item.title })),
-    }),
+    extraHead: jsonLd,
     main,
   });
 }
@@ -646,7 +690,7 @@ function buildPhotoSeries(series) {
         <header class="photo-hero">
           <div class="wrap photo-hero__inner">
             <nav class="breadcrumb" aria-label="麵包屑">
-              <a href="../../">首頁</a><span aria-hidden="true">/</span><a href="../">作品</a><span aria-hidden="true">/</span><span aria-current="page">影像集</span>
+              <a href="../../">首頁</a><span aria-hidden="true">/</span><a href="../">作品</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(series.title)}</span>
             </nav>
             <h1>${escapeHtml(series.title)}</h1>
             <p class="photo-hero__lede">${escapeHtml(series.intro)}</p>
@@ -664,6 +708,23 @@ function buildPhotoSeries(series) {
         </div>
       </article>`;
 
+  const seriesUrl = absolute(`works/${series.slug}/`);
+  const jsonLd = graph([
+    ...entityNodes(),
+    webPageNode({
+      url: seriesUrl,
+      name: series.title,
+      description: series.description,
+      image: absolute(series.photos[0].src),
+    }),
+    breadcrumbNode(seriesUrl, [
+      { name: "首頁", url: `${SITE.origin}/` },
+      { name: "作品", url: absolute("works/") },
+      { name: series.title, url: seriesUrl },
+    ]),
+    imageGalleryNode(series),
+  ]);
+
   return page({
     title: `${series.title}｜原創作品`,
     description: series.description,
@@ -671,14 +732,10 @@ function buildPhotoSeries(series) {
     canonicalPath: `works/${series.slug}/`,
     active: "works",
     ogImage: series.photos[0].src,
-    extraHead: jsonLdScript({
-      "@context": "https://schema.org",
-      "@type": "ImageGallery",
-      name: series.title,
-      description: series.description,
-      url: absolute(`works/${series.slug}/`),
-      inLanguage: "zh-Hant",
-    }),
+    ogImageWidth: Number(series.photos[0].width) || 1200,
+    ogImageHeight: Number(series.photos[0].height) || 630,
+    ogImageAlt: series.photos[0].alt,
+    extraHead: jsonLd,
     main,
   });
 }
@@ -737,37 +794,137 @@ ${entries}
 `;
 }
 
+function xmlEscape(value = "") {
+  return String(value)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&apos;");
+}
+
+/**
+ * All <img> URLs that a built page actually shows, resolved to absolute URLs.
+ * Used for the Google image sitemap extension.
+ */
+function pageImages(file, loc) {
+  const html = outputs.get(path.join(ROOT, file)) || "";
+  const pageUrl = absolute(loc);
+  const found = new Map();
+  for (const match of html.matchAll(/<img\b[^>]*>/g)) {
+    const tag = match[0];
+    const src = (tag.match(/\bsrc="([^"]+)"/) || [])[1];
+    if (!src || src.startsWith("data:")) continue;
+    const url = new URL(src, pageUrl).href;
+    if (!url.startsWith(SITE.origin + "/")) continue;
+    const alt = ((tag.match(/\balt="([^"]*)"/) || [])[1] || "").trim();
+    if (!found.has(url)) found.set(url, alt);
+  }
+  return [...found].map(([url, caption]) => ({ url, caption }));
+}
+
 function sitemapXml(posts, photoSeries) {
-  const lastmod = posts[0].date;
+  const newest = posts[0].updated || posts[0].date;
   const pages = [
-    { loc: "", priority: "1.0", changefreq: "weekly" },
-    { loc: "works/", priority: "0.8", changefreq: "monthly" },
-    { loc: "works/" + photoSeries.slug + "/", priority: "0.6", changefreq: "monthly" },
-    { loc: "blog/", priority: "0.8", changefreq: "weekly" },
+    { file: "index.html", loc: "", lastmod: newest },
+    { file: "works/index.html", loc: "works/", lastmod: newest },
+    { file: `works/${photoSeries.slug}/index.html`, loc: `works/${photoSeries.slug}/`, lastmod: newest },
+    { file: "blog/index.html", loc: "blog/", lastmod: newest },
     ...posts.map((post) => ({
+      file: `blog/${post.slug}/index.html`,
       loc: `blog/${post.slug}/`,
-      priority: "0.7",
-      changefreq: "monthly",
+      lastmod: post.updated || post.date,
     })),
   ];
+  const rows = pages
+    .map((item) => {
+      const images = pageImages(item.file, item.loc)
+        .map(
+          (image) =>
+            `    <image:image>\n      <image:loc>${xmlEscape(image.url)}</image:loc>${
+              image.caption ? `\n      <image:caption>${xmlEscape(image.caption)}</image:caption>` : ""
+            }\n    </image:image>`
+        )
+        .join("\n");
+      return `  <url>\n    <loc>${xmlEscape(absolute(item.loc))}</loc>\n    <lastmod>${item.lastmod}</lastmod>${
+        images ? "\n" + images : ""
+      }\n  </url>`;
+    })
+    .join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${pages
-  .map(
-    (item) => `  <url>
-    <loc>${absolute(item.loc)}</loc>
-    <lastmod>${lastmod}</lastmod>
-    <changefreq>${item.changefreq}</changefreq>
-    <priority>${item.priority}</priority>
-  </url>`
-  )
-  .join("\n")}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+${rows}
 </urlset>
 `;
 }
 
+function llmsTxt(posts, works, series) {
+  const lines = [
+    "# 糖糖 TONG TONG",
+    "",
+    "> 糖糖——住在雨聲裡的虛擬歌手。她用日文唱出未說出口的心事，用廣東話說日常。",
+    "> 這是她的官方個人網站：音樂影像、原創作品、影像集與糖糖教室的 AI 創作教學。",
+    "",
+    "## 主要頁面",
+    "",
+    `- [首頁](${absolute("")}): 簡介、音樂影像《雨の街で》與最新教學`,
+    `- [原創作品](${absolute("works/")}): 音樂影像、75 秒直式精華、影像集與街場故事`,
+    `- [雨夜，一個人。影像集](${absolute(`works/${series.slug}/`)}): 六張《雨の街で》完成版定格`,
+    `- [Blog 教室](${absolute("blog/")}): AI 音樂影像、角色一致性、聲音與網站製作的實戰筆記`,
+    "",
+    "## 糖糖教室文章",
+    "",
+    ...posts.map((post) => `- [${post.title}](${absolute(`blog/${post.slug}/`)}): ${post.summary}`),
+    "",
+    "## 音樂影像",
+    "",
+    "- [《雨の街で》完整版](https://tangtangtongtong.ai/#film): 3 分 59 秒，一鏡到底；日文原文與繁體中文字幕",
+    "- 《雨の街で》75 秒・雨夜精華: https://tangtangtongtong.ai/?watch=short#film （9:16）",
+    "",
+    "## 原創作品",
+    "",
+    ...works.map((item) => `- ${item.title} — ${item.description}`),
+    "",
+    "## 其他",
+    "",
+    `- [Sitemap](${absolute("sitemap.xml")})`,
+    `- [Atom Feed](${absolute("blog/feed.xml")})`,
+    `- [YouTube](${SITE.channel})`,
+    "",
+  ];
+  return lines.join("\n");
+}
+
 function setOutput(relativePath, content) {
-  outputs.set(path.join(ROOT, relativePath), content.replace(/[ \t]+$/gm, ""));
+  const file = path.join(ROOT, relativePath);
+  let text = content.replace(/[ \t]+$/gm, "");
+  if (relativePath.endsWith(".html")) text = addImageDimensions(text, file);
+  outputs.set(file, text);
+}
+
+/**
+ * Add intrinsic width/height to local <img> tags that don't have them yet.
+ * This reserves the image box before it loads (a CLS fix) and is purely a
+ * build-time enrichment — the source HTML is unchanged.
+ */
+function addImageDimensions(html, file) {
+  return html.replace(/<img\b[^>]*>/gi, (tag) => {
+    if (/\swidth\s*=/.test(tag) && /\sheight\s*=/.test(tag)) return tag;
+    const src = (tag.match(/\bsrc="([^"]+)"/) || [])[1];
+    if (!src || /^(https?:|data:|\/\/)/.test(src)) return tag;
+    let size = null;
+    try {
+      size = imageSize(path.resolve(path.dirname(file), decodeURIComponent(src)));
+    } catch {
+      return tag;
+    }
+    if (!size || !size.width || !size.height) return tag;
+    let out = tag;
+    if (!/\swidth\s*=/.test(out)) out = out.replace(/\s*\/?>$/, (tail) => ` width="${size.width}"${tail}`);
+    if (!/\sheight\s*=/.test(out)) out = out.replace(/\s*\/?>$/, (tail) => ` height="${size.height}"${tail}`);
+    return out;
+  });
 }
 
 function main() {
@@ -780,7 +937,7 @@ function main() {
   setOutput("blog/feed.xml", feedXml(posts));
   setOutput("works/index.html", buildWorksIndex(works));
   setOutput(`works/${photos.slug}/index.html`, buildPhotoSeries(photos));
-  setOutput("sitemap.xml", sitemapXml(posts, photos));
+  setOutput("llms.txt", llmsTxt(posts, works, photos));
 
   const homePath = path.join(ROOT, "index.html");
   const home = fs.readFileSync(homePath, "utf8");
@@ -791,7 +948,21 @@ function main() {
   }
   const prefix = home.slice(0, start + HOME_LATEST_START.length);
   const suffix = home.slice(end);
-  setOutput("index.html", `${prefix}\n${homeLatestHtml(posts)}\n${HOME_LATEST_END}${suffix.slice(HOME_LATEST_END.length)}`);
+  let homeOut = `${prefix}\n${homeLatestHtml(posts)}\n${HOME_LATEST_END}${suffix.slice(HOME_LATEST_END.length)}`;
+
+  const seoStart = homeOut.indexOf(HOME_SEO_START);
+  const seoEnd = homeOut.indexOf(HOME_SEO_END);
+  if (seoStart === -1 || seoEnd === -1 || seoEnd < seoStart) {
+    fail("index.html needs <!-- SEO_STRUCTURED_DATA:START --> and <!-- SEO_STRUCTURED_DATA:END --> markers");
+  }
+  const homeTitle = (homeOut.match(/<title>([\s\S]*?)<\/title>/) || [])[1]?.trim() || SITE.name;
+  const homeDescription =
+    (homeOut.match(/<meta\s+name="description"\s+content="([\s\S]*?)"\s*\/?>/) || [])[1]?.trim() || SITE.description;
+  homeOut = `${homeOut.slice(0, seoStart)}${HOME_SEO_START}
+    ${homeGraph({ pageTitle: homeTitle, pageDescription: homeDescription })}
+    ${HOME_SEO_END}${homeOut.slice(seoEnd + HOME_SEO_END.length)}`;
+  setOutput("index.html", homeOut);
+  setOutput("sitemap.xml", sitemapXml(posts, photos));
 
   let stale = 0;
   for (const [file, content] of outputs) {

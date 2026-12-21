@@ -7,14 +7,15 @@
       "title": "雨の街で",
       "subtitle": "糖糖 · 音樂影像",
       "year": "2026",
-      "duration": "3:53",
+      "duration": "3:59",
       "cover": "assets/images/film-poster-1600.webp",
-      "coverAlt": "《雨の街で》劇照：糖糖在雨夜街頭望向畫外。",
-      "description": "霓虹街頭、透明傘、一個還在回憶裡的人。由 52 個鏡頭組成的雨夜電影，日文原文與繁體中文字幕。",
+      "coverAlt": "《雨の街で》完成版劇照：糖糖撐著透明傘，在雨夜抬起頭。",
+      "description": "由 00:26 起，一鏡到底跟住糖糖行完一條雨夜街：背後跟拍、慢慢繞到正面、升到頭頂、拉 wide。日文原文與繁體中文字幕；網站放映打格安全版。",
       "href": "../#film",
-      "action": "看完整版",
+      "action": "看完成版",
       "badge": "網站放映中",
-      "featured": true
+      "featured": true,
+      "censored": true
     },
     {
       "id": "rainy-street-short",
@@ -26,11 +27,12 @@
       "duration": "1:15",
       "cover": "assets/images/short-poster-720.webp",
       "coverAlt": "《雨の街で》75 秒直式精華的雨夜畫面。",
-      "description": "把同一場雨壓縮成 75 秒的 9:16 版本，適合在手機直向觀看。",
+      "description": "由完成版 2:40–3:55 剪出的 75 秒 9:16 版本：貼面特寫、頭頂環繞、雨停 wide，適合在手機直向觀看。",
       "href": "../?watch=short#film",
       "action": "看直式精華",
       "badge": "9:16",
-      "coverClass": "work-cover--tall"
+      "coverClass": "work-cover--tall",
+      "censored": true
     },
     {
       "id": "rain-night-vol-01",
@@ -41,8 +43,8 @@
       "year": "2026",
       "duration": "6 張",
       "cover": "assets/images/lyric-eyes-1200.webp",
-      "coverAlt": "雨夜裡，糖糖閉上眼睛的近鏡。",
-      "description": "六張來自同一支音樂影像的定格：傘下、街口、閉眼、回頭。同一場雨，兩種溫度。",
+      "coverAlt": "雨夜裡，糖糖含著眼淚、抬眼望向遠方的近鏡。",
+      "description": "六張來自《雨の街で》完成版（一鏡到底）的定格：同一條雨街，由雨夜走到天光。",
       "href": "rain-night-vol-01/",
       "action": "走入影像集",
       "badge": "6 張定格"
