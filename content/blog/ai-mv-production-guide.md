@@ -9,8 +9,8 @@ tags: ["AI MV", "製作流程", "指南", "雨の街で", "一鏡到底"]
 cover: "assets/images/film-poster-1600.webp"
 coverAlt: "《雨の街で》完成版劇照：糖糖撐著透明雨傘，在雨夜抬起頭。"
 summary: "由一首歌到 3:58.87 的一鏡到底：《雨の街で》由分鏡、角色一致、鏡頭 previz、生成、剪接，到網站播放的完整流程，串連全站實戰教學。"
-topicCost: "約 HK$4,400"
-topicCostDetail: "13,235 credits · 2026-12-10–22 全項目，包括試錯"
+topicCost: "約 HK$4,570"
+topicCostDetail: "Higgsfield 13,235 credits≈HK$4,412 + DSH≈HK$157 · 全項目（包括試錯）"
 topicCostTip: "唔好照抄全部試錯。8 段最後採用 take 的 generation 約 HK$1,370（4,110 credits），加 3 次 Starlight 約 HK$99；先用 1 段 480p 30 秒（≈HK$30）驗 prompt，最省。"
 seoTitle: "AI MV 製作完整指南：《雨の街で》由歌到完成版｜糖糖教室"
 faq:
@@ -70,6 +70,7 @@ faq:
 「一鏡到底」不是一個 job 生成完：完成版由 8 段生成來源組成，每段先做 three.js previz 白模，再用 video reference 交給 Seedance 2.5。8 段之中 4 段是 4K native，1 段（A0）是 1080p 直接生成，3 段（B2、C5、D3）由 854×480 用 Topaz Starlight Precise 2.5 升到 4K。
 
 → 讀：[鏡頭一致性：8 段 previz vs 生成，每格約 30 秒](../shot-consistency-previz-vs-final/)
+→ 想自己整： [Previz 點做？Blender vs three.js 時間、成本＋DSH 設定](../previz-blender-threejs-dsh/)
 → 複製設定：[《雨の街で》8 段生成設定：prompt、references、Higgsfield 設定](../rainy-street-generation-prompts/)
 
 ### 5. 生成、剪接與聲音
@@ -97,6 +98,7 @@ faq:
 | 角色每次生成都不一樣 | [同一個糖糖，點樣唔換樣？](../same-tangtang-character-consistency/) |
 | 鏡頭一轉就變樣、想對齊機位 | [鏡頭一致性：8 段 previz vs 生成](../shot-consistency-previz-vs-final/) |
 | 想睇 4K native 定 upscale 邊個清 | [4K native 一定最清？A0 質素目視比較](../native-4k-vs-starlight-a0/) |
+| 想學用 DSH 整 previz | [Previz 點做？Blender vs three.js＋DSH 設定](../previz-blender-threejs-dsh/) |
 | 1 GB 的 MV 怎樣放上網站 | [1.05 GB 的 4K MV，怎樣變成 37 MB 的網站影片？](../mv-to-web-720p/) |
 | 想用 FFmpeg 學打格 | [敏感畫面怎樣打格？先用 FFmpeg 做一份安全母帶](../pixelate-sensitive-video/) |
 

@@ -133,7 +133,7 @@ export function footer(base = "") {
           <p class="site-footer__note">A home for the songs that only make sense in the rain.</p>
           <a href="#top">回到頂部 ${icon("i-arrow-up-right")}</a>
         </div>
-        <p class="site-footer__cost"><a href="${base}blog/site-production-costs/">製作成本公開：全站所有內容約 HK$4,400 →</a></p>
+        <p class="site-footer__cost"><a href="${base}blog/site-production-costs/">製作成本公開：全站所有內容約 HK$4,570 →</a></p>
       </div>
     </footer>
 

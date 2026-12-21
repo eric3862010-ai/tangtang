@@ -17,13 +17,22 @@
     <category term="鏡頭設計" />
   </entry>
   <entry>
-    <title>製作成本公開：這個網站所有內容，大約花了 HK$4,400</title>
+    <title>製作成本公開：這個網站所有內容，大約花了 HK$4,570</title>
     <link rel="alternate" type="text/html" href="https://tangtangtongtong.ai/blog/site-production-costs/" />
     <id>https://tangtangtongtong.ai/blog/site-production-costs/</id>
     <published>2026-12-22T00:00:00+08:00</published>
     <updated>2026-12-22T00:00:00+08:00</updated>
-    <summary>截至 2026-12-22：全站文字、Blog、影片、圖片用了約 13,235 Higgsfield credits（約 HK$4,400）；期內入帳約 HK$5,200。逐項說明各類內容的製作費。</summary>
+    <summary>截至 2026-12-22：全站用咗約 13,235 Higgsfield credits（HK$4,412）＋ DSH／DeepSeek API 約 HK$157（3.42B tokens），合計約 HK$4,570。逐項說明文字、Blog、影片、圖片同 previz 的製作費。</summary>
     <category term="製作紀錄" />
+  </entry>
+  <entry>
+    <title>Previz 點做？Blender vs three.js 時間、成本＋DSH 設定全紀錄</title>
+    <link rel="alternate" type="text/html" href="https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/" />
+    <id>https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/</id>
+    <published>2026-12-22T00:00:00+08:00</published>
+    <updated>2026-12-22T00:00:00+08:00</updated>
+    <summary>一鏡到底要由 previz 開始：用平價 3D 替身試真鏡頭、真時間、真走位。實測 Blender 首次 17分12秒（≈HK$1.5）、three.js 首次 27分06秒（≈HK$1.3）；附 DSH 操控 Blender MCP 同 three.js render 設定。</summary>
+    <category term="鏡頭設計" />
   </entry>
   <entry>
     <title>AI MV 製作完整指南：《雨の街で》由歌到完成版</title>

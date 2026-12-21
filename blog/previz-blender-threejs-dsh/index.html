@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="zh-Hant" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content="tangtang-content-builder" />
+    <title>Previz 點做？Blender vs three.js 成本＋DSH 設定｜糖糖教室</title>
+    <meta name="description" content="一鏡到底要由 previz 開始：用平價 3D 替身試真鏡頭、真時間、真走位。實測 Blender 首次 17分12秒（≈HK$1.5）、three.js 首次 27分06秒（≈HK$1.3）；附 DSH 操控 Blender MCP 同 three.js render 設定。" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="author" content="糖糖 TONG TONG" />
+    <meta name="theme-color" content="#0b1825" />
+    <link rel="canonical" href="https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/" />
+    <link rel="alternate" hreflang="zh-Hant-HK" href="https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/" />
+    <link rel="alternate" hreflang="x-default" href="https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/" />
+    <meta property="og:site_name" content="糖糖 TONG TONG" />
+    <meta property="og:locale" content="zh_HK" />
+    <meta property="og:title" content="Previz 點做？Blender vs three.js 成本＋DSH 設定｜糖糖教室" />
+    <meta property="og:description" content="一鏡到底要由 previz 開始：用平價 3D 替身試真鏡頭、真時間、真走位。實測 Blender 首次 17分12秒（≈HK$1.5）、three.js 首次 27分06秒（≈HK$1.3）；附 DSH 操控 Blender MCP 同 three.js render 設定。" />
+    <meta property="og:image" content="https://tangtangtongtong.ai/assets/images/previz-blender-threejs-cover-1600.webp" />
+    <meta property="og:image:width" content="1600" />
+    <meta property="og:image:height" content="900" />
+    <meta property="og:image:alt" content="左邊是 Blender 做的 12 秒 café previz，右邊是 three.js 做的霓虹街 A0 previz，比較首次時間及 DSH 成本。" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Previz 點做？Blender vs three.js 成本＋DSH 設定｜糖糖教室" />
+    <meta name="twitter:description" content="一鏡到底要由 previz 開始：用平價 3D 替身試真鏡頭、真時間、真走位。實測 Blender 首次 17分12秒（≈HK$1.5）、three.js 首次 27分06秒（≈HK$1.3）；附 DSH 操控 Blender MCP 同 three.js render 設定。" />
+    <meta name="twitter:image" content="https://tangtangtongtong.ai/assets/images/previz-blender-threejs-cover-1600.webp" />
+    <meta name="twitter:image:alt" content="左邊是 Blender 做的 12 秒 café previz，右邊是 three.js 做的霓虹街 A0 previz，比較首次時間及 DSH 成本。" />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/atom+xml" title="糖糖教室 Atom Feed" href="../../blog/feed.xml" />
+    <link rel="stylesheet" href="../../assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../../content.css" />
+    <script>
+      document.documentElement.classList.replace("no-js", "js");
+    </script>
+    <script src="../../app.js" defer></script>
+    <script src="../../content.js" defer></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tangtangtongtong.ai/#website","url":"https://tangtangtongtong.ai/","name":"糖糖 TONG TONG","alternateName":"糖糖教室","description":"糖糖 TONG TONG 的個人網站：音樂影像、原創作品、糖糖教室 Blog 教學。","inLanguage":"zh-Hant-HK","publisher":{"@id":"https://tangtangtongtong.ai/#organization"}},{"@type":"Organization","@id":"https://tangtangtongtong.ai/#organization","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/","sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/","https://www.threads.com/@tangtang.tongtong","https://www.skool.com/tong-tong-lab-2945/about"]},{"@type":"Person","@id":"https://tangtangtongtong.ai/#person","name":"糖糖 TONG TONG","alternateName":"糖糖","url":"https://tangtangtongtong.ai/","description":"糖糖——住在雨聲裡的虛擬歌手，用日文唱未說出口的心事，用廣東話說日常。","jobTitle":"虛擬歌手・原創角色","knowsAbout":["AI 音樂影像","角色一致性","鏡頭設計","AI 歌聲","網站製作"],"image":{"@type":"ImageObject","url":"https://tangtangtongtong.ai/assets/images/og-image.jpg","width":1200,"height":630},"sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/","https://www.threads.com/@tangtang.tongtong","https://www.skool.com/tong-tong-lab-2945/about"]},{"@type":"WebPage","@id":"https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/#webpage","url":"https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/","name":"Previz 點做？Blender vs three.js 時間、成本＋DSH 設定全紀錄","description":"一鏡到底要由 previz 開始：用平價 3D 替身試真鏡頭、真時間、真走位。實測 Blender 首次 17分12秒（≈HK$1.5）、three.js 首次 27分06秒（≈HK$1.3）；附 DSH 操控 Blender MCP 同 three.js render 設定。","inLanguage":"zh-Hant-HK","isPartOf":{"@id":"https://tangtangtongtong.ai/#website"},"about":{"@id":"https://tangtangtongtong.ai/#person"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://tangtangtongtong.ai/assets/images/previz-blender-threejs-cover-1600.webp"},"breadcrumb":{"@id":"https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://tangtangtongtong.ai/"},{"@type":"ListItem","position":2,"name":"Blog 教室","item":"https://tangtangtongtong.ai/blog/"},{"@type":"ListItem","position":3,"name":"Previz 點做？Blender vs three.js 時間、成本＋DSH 設定全紀錄","item":"https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/"}]},{"@type":"BlogPosting","@id":"https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/#article","headline":"Previz 點做？Blender vs three.js 時間、成本＋DSH 設定全紀錄","description":"一鏡到底要由 previz 開始：用平價 3D 替身試真鏡頭、真時間、真走位。實測 Blender 首次 17分12秒（≈HK$1.5）、three.js 首次 27分06秒（≈HK$1.3）；附 DSH 操控 Blender MCP 同 three.js render 設定。","url":"https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/","mainEntityOfPage":{"@type":"WebPage","@id":"https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/#webpage"},"datePublished":"2026-12-22T00:00:00+08:00","dateModified":"2026-12-22T00:00:00+08:00","inLanguage":"zh-Hant-HK","author":{"@type":"Person","@id":"https://tangtangtongtong.ai/#person","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/"},"publisher":{"@type":"Organization","@id":"https://tangtangtongtong.ai/#organization","name":"糖糖 TONG TONG","url":"https://tangtangtongtong.ai/","sameAs":["https://www.youtube.com/@tangtang.tongtong","https://www.instagram.com/tangtang.tongtong/","https://www.threads.com/@tangtang.tongtong","https://www.skool.com/tong-tong-lab-2945/about"]},"image":["https://tangtangtongtong.ai/assets/images/previz-blender-threejs-cover-1600.webp"],"keywords":"Previz, Blender, three.js, DSH, MCP, 成本","articleSection":"鏡頭設計","wordCount":2735,"timeRequired":"PT14M","isAccessibleForFree":true,"isPartOf":{"@id":"https://tangtangtongtong.ai/blog/#blog"},"breadcrumb":{"@id":"https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/#breadcrumb"}},{"@type":"FAQPage","@id":"https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/#faq","mainEntity":[{"@type":"Question","name":"Previz 係唔係只係華麗嘅 preview？","acceptedAnswer":{"@type":"Answer","text":"不是。它是給 video model 的 video reference：交代鏡頭點行、速度快慢、人物走位、一秒對一秒的時間。這些都是 prompting 好難講清楚的東西。最重要的是它讓你用低成本先發現接位、機位和節奏問題，之後才付款生成。"}},{"@type":"Question","name":"Blender 定 three.js 好？","acceptedAnswer":{"@type":"Answer","text":"不是同類比賽。Blender 適合短鏡、需要真實 3D 物件／角色姿勢的 shot；three.js 適合 8–16 段連續時間表、鏡頭曲線、大量重 render。今次 Blender 是 12 秒單鏡，three.js 是 207.7 秒 16 段；我們用『每 1 秒 previz 片需要幾多分鐘』來比較首次投入，但不能說哪個工具一定較快。"}},{"@type":"Question","name":"今次做 previz 用了幾多錢？","acceptedAnswer":{"@type":"Answer","text":"兩條首次預視的 DSH token 成本合計約 US$0.35＝HK$2.73；Blender、three.js、Puppeteer 和本機 render 都是 HK$0。之後的反覆修改用了更多 DSH token，全站同期 DSH 成本約 HK$157，已計入全站製作成本公開的 HK$4,570 總額；不是另外再加。"}},{"@type":"Question","name":"DSH 控制 Blender 要裝什麼？","acceptedAnswer":{"@type":"Answer","text":"Blender 安裝 MCP for Blender 的 legacy add-on，開 N 面板 → Start MCP Server（127.0.0.1:9876）；DSH profile 用 @deepseek-ai/dsh-mcp-client 經 uvx 啟動 mcp-for-blender，serverName: blender。工具就會以 mcp__blender__* 出現。唔好同時開 Higgsfield 的 MCP Control，它也是同一 port。"}},{"@type":"Question","name":"DSH 控制 three.js 要 MCP 嗎？","acceptedAnswer":{"@type":"Answer","text":"不用。three.js 只是一個 local folder：npm install three puppeteer-core，DSH 用正常的 bash 工具寫 scene.js／timeline.js，開 local HTTP server，再用 Chrome headless take frame、ffmpeg 合片。最關鍵是 window.setTime(t) 要可以由外面逐格 deterministic 設定。"}}]}]}</script>
+    <meta property="article:published_time" content="2026-12-22T00:00:00+08:00" />
+    <meta property="article:modified_time" content="2026-12-22T00:00:00+08:00" />
+    <meta property="article:section" content="鏡頭設計" />
+    <meta property="article:tag" content="Previz" />
+    <meta property="article:tag" content="Blender" />
+    <meta property="article:tag" content="three.js" />
+    <meta property="article:tag" content="DSH" />
+    <meta property="article:tag" content="MCP" />
+    <meta property="article:tag" content="成本" />
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+
+    <svg class="svg-sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-play" viewBox="0 0 24 24">
+        <path d="M8.2 5.2v13.6L19 12 8.2 5.2Z" fill="currentColor" />
+      </symbol>
+      <symbol id="i-arrow-up-right" viewBox="0 0 24 24">
+        <path d="M7 17 17 7M8.5 7H17v8.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24">
+        <path d="M12 4.5v15M6.2 13.8 12 19.6l5.8-5.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24">
+        <path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24">
+        <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <rect x="8.5" y="8.5" width="10.5" height="11" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <path d="M15.5 8.5V6.6c0-.8-.6-1.4-1.4-1.4H6.6c-.8 0-1.4.6-1.4 1.4v8.1c0 .8.6 1.4 1.4 1.4h1.9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-share" viewBox="0 0 24 24">
+        <circle cx="17.5" cy="6" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <circle cx="6.5" cy="12" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <circle cx="17.5" cy="18" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <path d="m8.6 10.9 6.8-3.7M8.6 13.1l6.8 3.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24">
+        <path d="M12 2.8c.7 5.3 3.4 8 9.2 9.2-5.8 1.2-8.5 3.9-9.2 9.2-.7-5.3-3.4-8-9.2-9.2 5.8-1.2 8.5-3.9 9.2-9.2Z" fill="currentColor" />
+        <path d="M19.3 16.4c.2 1.6 1 2.4 2.7 2.7-1.7.3-2.5 1.1-2.7 2.7-.2-1.6-1-2.4-2.7-2.7 1.7-.3 2.5-1.1 2.7-2.7Z" fill="currentColor" />
+      </symbol>
+    </svg>
+
+    <header class="site-header" data-header>
+      <div class="site-header__inner">
+        <a class="brand" href="../../" aria-label="糖糖 TONG TONG — 首頁">
+          <span class="brand__name">糖糖</span>
+          <span class="brand__latin">TONG TONG</span>
+          <span class="brand__dot" aria-hidden="true"></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+          <span data-menu-label>選單</span>
+          <span class="menu-toggle__lines" aria-hidden="true"><i></i><i></i></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="主要導覽">
+          <a href="../../works/">作品</a>
+          <a href="../../blog/" aria-current="page">Blog 教室</a>
+          <a href="../../#about">關於糖糖</a>
+          <a href="../../#film">音樂影像</a>
+          <a class="site-nav__external" href="https://www.youtube.com/@tangtang.tongtong" target="_blank" rel="noopener noreferrer" aria-label="糖糖 TONG TONG 的 YouTube 頻道（另開新視窗）">YouTube <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+          <a class="site-nav__external" href="https://www.instagram.com/tangtang.tongtong/" target="_blank" rel="noopener noreferrer" aria-label="糖糖 TONG TONG 的 Instagram（另開新視窗）">Instagram <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+          <a class="site-nav__external" href="https://www.threads.com/@tangtang.tongtong" target="_blank" rel="noopener noreferrer" aria-label="糖糖 TONG TONG 的 Threads（另開新視窗）">Threads <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+          <a class="site-nav__external" href="https://www.skool.com/tong-tong-lab-2945/about" target="_blank" rel="noopener noreferrer" aria-label="糖糖研究所 TONG TONG LAB 的 Skool 社群（另開新視窗）">Skool <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+          <a class="nav-cta" href="../../#film">看 MV <svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg></a>
+        </nav>
+      </div>
+    </header>
+    <main id="main-content">
+
+      <article class="lesson">
+        <header class="lesson-hero">
+          <div class="wrap lesson-hero__inner">
+            <nav class="breadcrumb" aria-label="麵包屑">
+              <a href="../../">首頁</a><span aria-hidden="true">/</span><a href="../">Blog 教室</a><span aria-hidden="true">/</span><span aria-current="page">Previz 點做？Blender vs three.js 時間、成本＋DSH 設定全紀錄</span>
+            </nav>
+            <div class="lesson-hero__meta">
+              <span class="tag tag--category">鏡頭設計</span>
+              <span>發佈 <time datetime="2026-12-22">2026.12.22</time></span>
+              <span>最後更新 <time datetime="2026-12-22">2026.12.22</time></span>
+              <span>約 14 分鐘</span>
+            </div>
+            <h1>Previz 點做？Blender vs three.js 時間、成本＋DSH 設定全紀錄</h1>
+            <p class="lesson-hero__summary">一鏡到底要由 previz 開始：用平價 3D 替身試真鏡頭、真時間、真走位。實測 Blender 首次 17分12秒（≈HK$1.5）、three.js 首次 27分06秒（≈HK$1.3）；附 DSH 操控 Blender MCP 同 three.js render 設定。</p>
+            <div class="lesson-cost">
+              <div class="lesson-cost__main">
+                <span class="lesson-cost__label">本篇主題成本 <a href="../site-production-costs/">成本點計 →</a></span>
+                <strong class="lesson-cost__amount">約 HK$3</strong>
+                <span class="lesson-cost__detail">首次兩個 previz 的 DSH 成本：Blender ≈HK$1.5 ＋ three.js ≈HK$1.3；Blender／three.js 軟件費 HK$0</span>
+              </div>
+              <p class="lesson-cost__tip"><span class="lesson-cost__tip-label">最省錢做法</span>最省錢：先用免費 Blender 或 three.js 做 previz，唔好未試機位就出 30 秒 4K（840 credits≈HK$280）。先用 480p 30 秒（≈HK$30）試生成，確認時間、走位、接位才放大。</p>
+            </div>
+            <p class="lesson-hero__byline">文／糖糖 TONG TONG · 糖糖教室</p>
+          </div>
+        </header>
+
+        <div class="wrap lesson-layout">
+          <div class="lesson-body">
+            <figure class="lesson-cover">
+              <img src="../../assets/images/previz-blender-threejs-cover-1600.webp" alt="左邊是 Blender 做的 12 秒 café previz，右邊是 three.js 做的霓虹街 A0 previz，比較首次時間及 DSH 成本。" decoding="async" fetchpriority="high" width="1600" height="900" />
+            </figure>
+
+            <details class="lesson-toc-inline">
+              <summary>本文目錄 <span aria-hidden="true">＋</span></summary>
+              <nav aria-label="文章目錄（流動版）"><ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">先講結論：錢同時間大約係這樣</a></li><li class="toc-level-2"><a href="#sec-2">為什麼 previz 值錢：其實是減少你燒錢</a></li><li class="toc-level-2"><a href="#sec-3">兩次實測：時間是怎樣計出來</a></li><li class="toc-level-3"><a href="#sec-4">錢：首次加埋大約 HK$3</a></li><li class="toc-level-2"><a href="#sec-5">DSH 怎樣控制 Blender：MCP 設定</a></li><li class="toc-level-3"><a href="#sec-6">1. Blender 那一邊</a></li><li class="toc-level-3"><a href="#sec-7">2. DSH 那一邊：profile 加 MCP client</a></li><li class="toc-level-3"><a href="#sec-8">3. 怎樣用</a></li><li class="toc-level-2"><a href="#sec-9">DSH 怎樣控制 three.js：唔需要 MCP</a></li><li class="toc-level-3"><a href="#sec-10">1. 安裝及啟動</a></li><li class="toc-level-3"><a href="#sec-11">2. 做一個 deterministic 的 window.setTime(t)</a></li><li class="toc-level-3"><a href="#sec-12">3. Chrome headless 逐格 render</a></li><li class="toc-level-2"><a href="#sec-13">親眼睇：兩條 original previz</a></li><li class="toc-level-2"><a href="#sec-14">今次實戰學到：幾時用邊個</a></li><li class="toc-level-2"><a href="#sec-15">你的起手 checklist</a></li></ol></nav>
+            </details>
+
+            <div class="prose" data-prose>
+              <blockquote>
+<p><strong>Previz 不是靚的畫面；它是一條用低成本買時間、買機位、買走位的 video reference。</strong> 先用 3D 替身試錯，確認才花錢生成。</p>
+</blockquote>
+<p>《雨の街で》完成版由 00:26 起一鏡到底。睇起來是一個鏡頭，但背後是 16 段、207.7 秒的 three.js previz 交去 Seedance 做 video reference，再抽換成最終畫面。這頁不講抽象理論：直接拆我實際做過的兩條路——<strong>Blender</strong>（12 月 1 日，12 秒 café 單鏡）同 <strong>three.js</strong>（12 月 11 日起，一鏡到底街景）——時間、錢，以及 DSH 的設定。</p>
+<h2 id="sec-1">先講結論：錢同時間大約係這樣</h2>
+<section class="prose-table" aria-label="資料表 1" tabindex="0"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th class="align-right">Blender 5.3</th>
+<th class="align-right">three.js r169</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>首次任務</td>
+<td class="align-right">12 秒 café 單鏡</td>
+<td class="align-right"><strong>207.7 秒・16 段</strong>街景</td>
+</tr>
+<tr>
+<td>由要求到第一條可播</td>
+<td class="align-right">19:28:14 → 19:45:26</td>
+<td class="align-right">04:23:56 → 04:51:02</td>
+</tr>
+<tr>
+<td>實測 wall-clock</td>
+<td class="align-right"><strong>17 分 12 秒</strong></td>
+<td class="align-right"><strong>27 分 06 秒</strong></td>
+</tr>
+<tr>
+<td>每 1 秒 previz 成片需時</td>
+<td class="align-right">1.43 分鐘／秒</td>
+<td class="align-right"><strong>0.13 分鐘／秒</strong></td>
+</tr>
+<tr>
+<td>首次 DSH token 成本</td>
+<td class="align-right">US$0.19 ≈ <strong>HK$1.5</strong></td>
+<td class="align-right">US$0.16 ≈ <strong>HK$1.3</strong></td>
+</tr>
+<tr>
+<td>軟件／render 費</td>
+<td class="align-right"><strong>HK$0</strong></td>
+<td class="align-right"><strong>HK$0</strong></td>
+</tr>
+<tr>
+<td>之後</td>
+<td class="align-right">12 秒 v1 → 24 秒 3 鏡</td>
+<td class="align-right">A0 一段改到 v25；folder 77 個 previz 檔案</td>
+</tr>
+</tbody></table></section>
+<p><strong>兩者不是同等份量</strong>：Blender 第一條是 12 秒、一個 shot；three.js 第一條已經是 16 段、207.7 秒的完整時間表。所以唔可以直接話「three.js 快過 Blender」；要比較的是<strong>每 1 秒 previz 成片要用幾多分鐘首次投入</strong>。用這個口徑，今次 three.js 嘅首次投入約少 11 倍，但也要留意場景複雜度、角色動作和是否由零起。</p>
+<figure class="data-chart" data-chart>
+  <figcaption class="data-chart__title">每 1 秒 previz 成片，需要幾多分鐘？<span class="data-chart__sub">首次實測 wall-clock ÷ 成片秒數。Blender = 12s；three.js = 207.7s・16 段。</span></figcaption>
+  <div class="data-chart__bars">
+    <div class="data-chart__row" data-value="1.43" style="--bar:100.00%"><span class="data-chart__label">Blender（1 shot，12s）</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">1.43 分鐘／秒</span></div>
+    <div class="data-chart__row data-chart__row--alt" data-value="0.13" style="--bar:9.09%"><span class="data-chart__label">three.js（16 段，207.7s）</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">0.13 分鐘／秒</span></div>
+  </div>
+  <p class="data-chart__note">17 分 12 秒 ÷ 12 秒 = 1.43；27 分 06 秒 ÷ 207.7 秒 = 0.13。兩者範圍不同、不是受控 benchmark；只用作理解「首次由零建立」的成本。</p>
+</figure><h2 id="sec-2">為什麼 previz 值錢：其實是減少你燒錢</h2>
+<p>Seedance 2.5 的價錢（30 秒）：480p 90 credits（≈HK$30）；1080p 480 credits（≈HK$160）；4K 840 credits（≈HK$280）。你用自然語言寫「鏡頭由背面慢慢繞到正面」，模型可以有無限種理解。Previz 把答案變成影片：</p>
+<ul>
+<li><strong>鏡頭運動</strong>：邊一秒正面、邊一秒背面、何時升高、何時拉遠。</li>
+<li><strong>時間</strong>：對住原曲，逐秒對上；哪一句歌詞要幾秒。</li>
+<li><strong>走位／blocking</strong>：她在街中間行幾快、可否在終點接下一格。</li>
+<li><strong>接位</strong>：上一段最後一格是否接得上下段第一格。</li>
+<li><strong>情緒節奏</strong>：幾時近、幾時遠、幾時停；不用等到 AI 出了 4K 才發現太慢。</li>
+</ul>
+<p>最重要的是：<strong>改一個 3D camera 是免費的，錯一條 4K 生成是 HK$280。</strong> 第一次 Blender 的 DSH 成本只是約 HK$1.5，等於一次 4K 生成價錢的約 0.5%。先做 previz，不是額外工序；是用很小成本買一份「唔好亂花錢」的保險。</p>
+<p>可以直接對照<a href="../shot-consistency-previz-vs-final/">8 段 previz vs 完成版</a>；你見到左邊的白模（機位、走位、時間）就是 video reference，右邊才是 Seedance 最終畫面。</p>
+<h2 id="sec-3">兩次實測：時間是怎樣計出來</h2>
+<ul>
+<li><strong>Blender</strong>：12 月 1 日 19:28:14 收到要求「用 Blender 起 3D 環境、角色、動作片，再做 Seedance reference」；同日 <strong>19:45:26</strong> 第一條完成：12.0 秒、1280×720、24fps、288 幀。即 <strong>17 分 12 秒</strong>。之後用現有場景再出 24 秒三鏡，20:10:39 → 20:17:23 = 6 分 44 秒。</li>
+<li><strong>three.js</strong>：12 月 11 日 <strong>04:23:56</strong> 收到要求，要把全部 MV 改成同一個街景、用 three.js 造 previz；同日 <strong>04:51:02</strong> 第一條完成：207.7 秒、16 段完整 timeline、960×540。即 <strong>27 分 06 秒</strong>。後來到 12 月 17 日 21:19:33，A0 一段改到 <strong>v25</strong>，由第一次要求計共 <strong>6 日 16 小時 55 分</strong>（日曆時間，不是純工作時間）。</li>
+<li>上述時間全是實際 session log 的 message timestamp，包括了 DSH 思考、寫 script、render、睇圖微調，<strong>不是</strong>只計 render。兩次都係首次起場景，所以唔係一個嚴格 controlled experiment；對你來說，重點是「首次投入 + 之後點迭代」。</li>
+</ul>
+<h3 id="sec-4">錢：首次加埋大約 HK$3</h3>
+<ul>
+<li>Blender：112 個 DSH usage record、26,157,636 tokens → US$0.19 ≈ <strong>HK$1.5</strong>。</li>
+<li>three.js：86 個 usage record、37,622,444 tokens → US$0.16 ≈ <strong>HK$1.3</strong>。</li>
+<li>兩個工具：Blender 5.3 開源免費；three.js（MIT）＋ Puppeteer＋本機 Chrome 免費；<strong>0 credits、HK$0</strong>。</li>
+<li>之後的反覆修改當然會用多啲 DSH tokens。以上只是「第一次由零到第一條」的數字，不是整個 project 的全部成本。全站同期 DSH 成本約 HK$157，已計入<a href="../site-production-costs/">全站製作成本公開</a> 的 HK$4,570 總額。</li>
+</ul>
+<figure class="data-chart" data-chart>
+  <figcaption class="data-chart__title">首次 previz 的 DSH token 成本<span class="data-chart__sub">由要求到第一條可播：Blender 17m12s / three.js 27m06s。</span></figcaption>
+  <div class="data-chart__bars">
+    <div class="data-chart__row" data-value="1.47" style="--bar:100.00%"><span class="data-chart__label">Blender（12 秒單鏡）</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">US$0.19 ≈ HK$1.5</span></div>
+    <div class="data-chart__row data-chart__row--alt" data-value="1.26" style="--bar:85.71%"><span class="data-chart__label">three.js（207.7 秒・16 段）</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">US$0.16 ≈ HK$1.3</span></div>
+  </div>
+  <p class="data-chart__note">軟件及本地 render = HK$0。兩條加埋 ≈HK$2.73。DeepSeek API 以官方 deepseek-flash peak／off-peak 價，按實際 usage record 的 timestamp 計。</p>
+</figure><p><strong>最貴的是時間，不是 API。</strong> three.js 的 first-pass 只有 27 分鐘，但之後還有 6 日 16 小時的來回：A0 一個 shot 由 v1 改到 v25；whole previz folder 最後有 79 個 previz 檔案。這些迭代大部分不是 render 慢，而是「睇完片後改機位、改時間、改走向」。所以: <strong>Previz 的價值是把這些改動放在便宜的 3D 階段，不是放在付費生成之後。</strong></p>
+<h2 id="sec-5">DSH 怎樣控制 Blender：MCP 設定</h2>
+<p>一句話：<strong>Blender 開 MCP server → DSH 用 MCP client 連上去 → DSH 用 <code>mcp__blender__execute_blender_code</code> 跑 <code>bpy</code>。</strong></p>
+<h3 id="sec-6">1. Blender 那一邊</h3>
+<ol>
+<li>在 Blender 安裝 <strong>MCP for Blender</strong> add-on（<code>mcp-for-blender</code>）。</li>
+<li><code>Preferences → Add-ons → Interface: MCP for Blender</code> 啟用。</li>
+<li>在 3D View 按 <strong>N</strong>，開 <strong>MCP Server → Start MCP Server</strong>。它要 listening on <strong>127.0.0.1:9876</strong>。</li>
+<li><strong>不要同時開 Higgsfield 的 MCP Control</strong>：它也用同一個 port，但用另一套 HMAC secret；我們這個 client 連線會 fail。</li>
+</ol>
+<h3 id="sec-7">2. DSH 那一邊：profile 加 MCP client</h3>
+<p>在 DSH profile 的 <code>cordis.patch.yml</code> 加入以下（這是今次實際用的設定；<code>uvx</code> 路徑用 <code>which uvx</code> 換成你的）：</p>
+<div class="code-block"><div class="code-block__bar"><span>yaml</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>- insert:
+    - id: mcp-blender
+      name: &#39;@deepseek-ai/dsh-mcp-client&#39;
+      config:
+        serverName: blender
+        transport: stdio
+        command: /Users/wingkanchan/.local/bin/uvx
+        args: [&#39;mcp-for-blender&#39;]
+        startupTimeoutMs: 120000
+        toolCallTimeoutMs: 180000
+        failOnStartupError: false
+        reconnect:
+          enabled: true
+          maxAttempts: 10
+</code></pre></div>
+<h3 id="sec-8">3. 怎樣用</h3>
+<ul>
+<li>連上後 DSH 的工具會以 <strong><code>mcp__blender__*</code></strong> 出現：<code>get_addon_status</code>、<code>get_scene_info</code>、<code>execute_blender_code</code>、<code>look</code> 等。</li>
+<li>第一句叫 DSH：<strong>「先用 <code>get_scene_info</code> 睇現有 scene；開一個新 scene <code>PREVIZ_TEST</code>，唔好改我現有 scene」</strong>。</li>
+<li>之後叫它砌 primitive、camera、animation，再 <code>execute_blender_code</code> 跑 <code>bpy</code>。最後 <code>save_as_mainfile</code> + set frame range 24fps + Workbench render。</li>
+<li><code>failOnStartupError: false</code>：Blender 未開 DSH 一樣可以 boot，但 tool 會 fail；開返 Blender 後 reconnect。</li>
+<li>⚠️ DSH 動嘅係你<strong>正在開住個 scene</strong>；改之前先 save／用新 scene。DSH 的改動並唔係一個普通 undo。</li>
+</ul>
+<h2 id="sec-9">DSH 怎樣控制 three.js：唔需要 MCP</h2>
+<p>three.js 是 local 的 code project；DSH 用一般 <strong>bash</strong> 工具就可以完全控制，唔使 plugin。實際 folder：</p>
+<div class="code-block"><div class="code-block__bar"><span>code</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>mv/v2/previz/
+  package.json
+  index.html      # importmap three.js
+  scene.js        # 3D 街景、角色、燈光
+  timeline.js     # 16 段：時間、camera、走位、事件
+  render.mjs      # Chrome headless -&gt; frames
+</code></pre></div>
+<h3 id="sec-10">1. 安裝及啟動</h3>
+<div class="code-block"><div class="code-block__bar"><span>bash</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>cd mv/v2/previz
+npm init -y
+npm install three puppeteer-core
+python3 -m http.server 8123      # 另一個 terminal / DSH background job
+</code></pre></div>
+<p><code>index.html</code> 要有 importmap（避免 bundler）：</p>
+<div class="code-block"><div class="code-block__bar"><span>html</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>&lt;script type=&quot;importmap&quot;&gt;
+  { &quot;imports&quot;: { &quot;three&quot;: &quot;./node_modules/three/build/three.module.js&quot; } }
+&lt;/script&gt;
+&lt;script type=&quot;module&quot; src=&quot;./scene.js&quot;&gt;&lt;/script&gt;
+</code></pre></div>
+<h3 id="sec-11">2. 做一個 deterministic 的 <code>window.setTime(t)</code></h3>
+<p><strong>不要用 requestAnimationFrame 實時錄。</strong> 由 DSH 控制時間：當 <code>setTime(t)</code> 被叫，直接把 camera、角色、雨勢、傘和事件 set 去第 <code>t</code> 秒的狀態。</p>
+<div class="code-block"><div class="code-block__bar"><span>js</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>window.setTime = (t) =&gt; {
+  // 例：由 timeline.js 的 SEGMENTS 找 t 所屬的 shot
+  // 用 smoothstep 在 cam.a 和 cam.b 之間 interpolate
+  // 再 set 主角位置、雨量、表情、走位
+};
+window.ready = true;   // DSH 等待這個才開始 render
+</code></pre></div>
+<p><code>timeline.js</code> 是唯一真相：每段寫 <code>t0</code>、<code>t1</code>、camera 角度/距離/高度、走路速度、傘、雨、事件。所有改動都是改這個檔。</p>
+<h3 id="sec-12">3. Chrome headless 逐格 render</h3>
+<div class="code-block"><div class="code-block__bar"><span>js</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>// render.mjs（重點）
+const browser = await puppeteer.launch({
+  executablePath: &#39;/Applications/Google Chrome.app/Contents/MacOS/Google Chrome&#39;,
+  headless: &#39;new&#39;,
+  args: [&#39;--no-sandbox&#39;, &#39;--use-angle=metal&#39;, &#39;--enable-webgl&#39;,
+         &#39;--ignore-gpu-blocklist&#39;, &#39;--window-size=960,540&#39;],
+  defaultViewport: { width: 960, height: 540, deviceScaleFactor: 1 },
+});
+const page = await browser.newPage();
+await page.goto(&#39;http://127.0.0.1:8123/index.html&#39;, { waitUntil: &#39;networkidle0&#39; });
+await page.waitForFunction(&#39;window.ready === true&#39;);
+for (let i = 0; i &lt; n; i++) {
+  await page.evaluate((t) =&gt; window.setTime(t), T0 + i / FPS);
+  await page.screenshot({ path: `frames/f${String(i).padStart(5,&#39;0&#39;)}.jpg`, type: &#39;jpeg&#39;, quality: 88 });
+}
+</code></pre></div>
+<div class="code-block"><div class="code-block__bar"><span>bash</span><button class="code-copy" type="button" data-copy-code aria-label="複製這段程式碼">複製 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button></div><pre tabindex="0"><code>FPS=24 T0=26 T1=233.75 node render.mjs frames
+ffmpeg -framerate 24 -i frames/f%05d.jpg -i ../audio/song.wav \
+  -c:v libx264 -pix_fmt yuv420p -shortest out.mp4
+</code></pre></div>
+<ul>
+<li><strong>DSH 的 loop</strong>：寫 <code>scene.js</code> / <code>timeline.js</code> → 背景跑 <code>node render.mjs frames</code> → 睇 <code>look</code> / contact sheet → 糾正燈光、距離、角度 → render 一條 → 等你確認。</li>
+<li><code>preserveDrawingBuffer: true</code>（scene.js 的 WebGLRenderer）可以避免 headless screenshot 空白。</li>
+<li>Chrome 用 <code>--use-angle=metal</code>（Mac）開 WebGL；<code>window.ready</code> + <code>waitForFunction</code> 才可以安全開始捉格。</li>
+<li>207.7 秒 24fps 的 4985 格，24fps 全片 render log 係 <strong>208.9 秒</strong>。真正的時間成本是寫 timeline、改機位和逐輪 review。</li>
+</ul>
+<h2 id="sec-13">親眼睇：兩條 original previz</h2>
+<figure class="shot-compare">
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-blender-12s-poster-960.webp" width="1280" height="720" aria-label="Blender 做的 12 秒咖啡店 previz：白模糖糖在 cafe 內走動，鏡頭跟住她。">
+    <source src="../../assets/video/previz-blender-12s.mp4" type="video/mp4" />
+    <p><a href="../../assets/video/previz-blender-12s.mp4">下載 Blender previz MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">01 · BLENDER · 12.0s · 1280×720 · 24fps · 無聲</span>
+    <strong class="shot-compare__title">Blender 5.3 previz：café 行走鏡（首次完成）</strong>
+    <span class="shot-compare__note">由 user request 到這條：17 分 12 秒。DSH token ≈HK$1.5；Blender = HK$0。目標是試鏡頭／時間，不是最終畫質。</span>
+  </figcaption>
+</figure><figure class="shot-compare">
+  <video controls playsinline preload="metadata" poster="../../assets/images/previz-threejs-a0-v25-poster-960.webp" width="960" height="540" aria-label="three.js 做的 A0 30 秒 previz：由高空俯視霓虹街，慢慢下降，最後到糖糖身邊。">
+    <source src="../../assets/video/previz-threejs-a0-v25.mp4" type="video/mp4" />
+    <p><a href="../../assets/video/previz-threejs-a0-v25.mp4">下載 three.js previz MP4</a></p>
+  </video>
+  <figcaption>
+    <span class="shot-compare__kicker">02 · THREE.JS · 30.0s · 960×540 · 24fps</span>
+    <strong class="shot-compare__title">three.js previz：A0 俯視進場（最後 v25）</strong>
+    <span class="shot-compare__note">這條是後來的 A0 v25，不是第一版。第一版是 207.7 秒 16 段的完整 locked-street 時間表：27 分 06 秒完成。</span>
+  </figcaption>
+</figure><h2 id="sec-14">今次實戰學到：幾時用邊個</h2>
+<section class="prose-table" aria-label="資料表 2" tabindex="0"><table>
+<thead>
+<tr>
+<th>你現在要做的</th>
+<th>比較適合</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1–2 個 shot，要擺人物、物件、姿勢</td>
+<td><strong>Blender</strong>：直接 3D viewport、有真實 mesh 和 camera</td>
+</tr>
+<tr>
+<td>8–16 段長時間表、鏡頭曲線、逐秒動作</td>
+<td><strong>three.js</strong>：timeline data 可一改全段重 render</td>
+</tr>
+<tr>
+<td>想快速試不同 camera 參數</td>
+<td><strong>three.js</strong>：改一個數字再 render</td>
+</tr>
+<tr>
+<td>想直接睇人類動作、舉手、擁抱</td>
+<td><strong>Blender</strong>：pose/edit 容易</td>
+</tr>
+<tr>
+<td>未有一個好畫面，但想試「一唔一鏡到底接得順」</td>
+<td><strong>three.js</strong>：先做 16 段 timeline，再逐段換 final</td>
+</tr>
+</tbody></table></section>
+<p><strong>最緊要唔好做「太靚」的 previz。</strong> 白模、方塊人、沒有 texture 都可以。它只需要傳遞 motion、timing、blocking。把時間花在鏡頭節奏，不是花在材質；把細節留給 final。</p>
+<h2 id="sec-15">你的起手 checklist</h2>
+<ul>
+<li><input aria-label="先寫時間表：每段 t0 、 t1 、camera、糖糖走位、event（not 30 個 sentence prompt）" disabled type="checkbox"> 先寫時間表：每段 <code>t0</code>、<code>t1</code>、camera、糖糖走位、event（not 30 個 sentence prompt）</li>
+<li><input aria-label="只起低模：街、人、傘、雨量；不需要 texture" disabled type="checkbox"> 只起低模：街、人、傘、雨量；不需要 texture</li>
+<li><input aria-label="用 24fps，把影片長度對齊原曲／對白" disabled type="checkbox"> 用 24fps，把影片長度對齊原曲／對白</li>
+<li><input aria-label="輸出 clean version + 有 timecode 的 review version" disabled type="checkbox"> 輸出 clean version + 有 timecode 的 review version</li>
+<li><input aria-label="睇 look / contact sheet 確認：鏡頭、時間、接位" disabled type="checkbox"> 睇 <code>look</code> / contact sheet 確認：鏡頭、時間、接位</li>
+<li><input aria-label="確認先用 480p（約 HK$30）試一段，唔好未試就 4K" disabled type="checkbox"> 確認先用 480p（約 HK$30）試一段，唔好未試就 4K</li>
+<li><input aria-label="才把 previz 做 video reference，交給 Seedance prompt 和 references" disabled type="checkbox"> 才把 previz 做 video reference，交給 Seedance prompt 和 references</li>
+<li><input aria-label="全程記住： 本地 previz 是 HK$0 credits；錯一次 4K = HK$280。" disabled type="checkbox"> 全程記住：<strong>本地 previz 是 HK$0 credits；錯一次 4K = HK$280。</strong></li>
+</ul>
+<p><strong>相關文章：</strong> <a href="../shot-consistency-previz-vs-final/">8 段 previz vs 完成版</a> · <a href="../rainy-street-generation-prompts/">8 段 prompt、references、settings</a> · <a href="../site-production-costs/">全站製作成本公開</a></p>
+<p><strong>DSH 成本點計：</strong> 本文首次 Blender（US$0.19）＋ three.js（US$0.16）四捨五入約 HK$3。計法是用實際 DSH usage tokens，按 <a href="https://api-docs.deepseek.com/quick_start/pricing/" target="_blank" rel="noopener noreferrer">DeepSeek 官方 deepseek-flash 價目</a> 的 peak／off-peak 價逐條計；全站同期 DSH 成本約 HK$157 已計入總額，這篇的數字是其中一部分，不會重複加。</p>
+
+            </div>
+
+            <section class="lesson-faq" aria-labelledby="lesson-faq-title">
+              <h2 id="lesson-faq-title">常見問題</h2>
+              <details class="lesson-faq__item"><summary>Previz 係唔係只係華麗嘅 preview？</summary><p>不是。它是給 video model 的 video reference：交代鏡頭點行、速度快慢、人物走位、一秒對一秒的時間。這些都是 prompting 好難講清楚的東西。最重要的是它讓你用低成本先發現接位、機位和節奏問題，之後才付款生成。</p></details>
+              <details class="lesson-faq__item"><summary>Blender 定 three.js 好？</summary><p>不是同類比賽。Blender 適合短鏡、需要真實 3D 物件／角色姿勢的 shot；three.js 適合 8–16 段連續時間表、鏡頭曲線、大量重 render。今次 Blender 是 12 秒單鏡，three.js 是 207.7 秒 16 段；我們用『每 1 秒 previz 片需要幾多分鐘』來比較首次投入，但不能說哪個工具一定較快。</p></details>
+              <details class="lesson-faq__item"><summary>今次做 previz 用了幾多錢？</summary><p>兩條首次預視的 DSH token 成本合計約 US$0.35＝HK$2.73；Blender、three.js、Puppeteer 和本機 render 都是 HK$0。之後的反覆修改用了更多 DSH token，全站同期 DSH 成本約 HK$157，已計入全站製作成本公開的 HK$4,570 總額；不是另外再加。</p></details>
+              <details class="lesson-faq__item"><summary>DSH 控制 Blender 要裝什麼？</summary><p>Blender 安裝 MCP for Blender 的 legacy add-on，開 N 面板 → Start MCP Server（127.0.0.1:9876）；DSH profile 用 @deepseek-ai/dsh-mcp-client 經 uvx 啟動 mcp-for-blender，serverName: blender。工具就會以 mcp__blender__* 出現。唔好同時開 Higgsfield 的 MCP Control，它也是同一 port。</p></details>
+              <details class="lesson-faq__item"><summary>DSH 控制 three.js 要 MCP 嗎？</summary><p>不用。three.js 只是一個 local folder：npm install three puppeteer-core，DSH 用正常的 bash 工具寫 scene.js／timeline.js，開 local HTTP server，再用 Chrome headless take frame、ffmpeg 合片。最關鍵是 window.setTime(t) 要可以由外面逐格 deterministic 設定。</p></details>
+            </section>
+
+            <footer class="lesson-foot">
+              <div class="lesson-foot__tags" role="group" aria-label="文章標籤"><span class="tag">Previz</span><span class="tag">Blender</span><span class="tag">three.js</span><span class="tag">DSH</span><span class="tag">MCP</span><span class="tag">成本</span></div>
+              <button class="copy-link" type="button" data-copy-link>複製文章連結 <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg></button>
+            </footer>
+
+            <aside class="lesson-author" aria-label="關於作者">
+              <p class="lesson-author__label">關於作者</p>
+              <p><strong>糖糖 TONG TONG</strong> — 原創虛擬歌手，以日文歌唱，用廣東話說日常。這裡記錄《雨の街で》的製作過程與 AI 創作筆記。</p>
+              <a class="text-link" href="../../about/">關於糖糖與這個網站 <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+            </aside>
+
+            <nav class="lesson-pager" aria-label="文章導覽">
+        <a class="lesson-pager__link" href="../site-production-costs/"><span>上一篇</span><strong>製作成本公開：這個網站所有內容，大約花了 HK$4,570</strong></a>
+        <a class="lesson-pager__link lesson-pager__link--next" href="../ai-mv-production-guide/"><span>下一篇</span><strong>AI MV 製作完整指南：<span class="nowrap">《雨の街で》</span>由歌到完成版</strong></a>
+      </nav>
+          </div>
+
+          <aside class="lesson-aside" aria-label="文章目錄與延伸閱讀">
+            <div class="lesson-aside__sticky">
+              <nav class="lesson-toc" aria-label="本文目錄">
+                <h2>本文目錄</h2>
+                <ol class="toc-list"><li class="toc-level-2"><a href="#sec-1">先講結論：錢同時間大約係這樣</a></li><li class="toc-level-2"><a href="#sec-2">為什麼 previz 值錢：其實是減少你燒錢</a></li><li class="toc-level-2"><a href="#sec-3">兩次實測：時間是怎樣計出來</a></li><li class="toc-level-3"><a href="#sec-4">錢：首次加埋大約 HK$3</a></li><li class="toc-level-2"><a href="#sec-5">DSH 怎樣控制 Blender：MCP 設定</a></li><li class="toc-level-3"><a href="#sec-6">1. Blender 那一邊</a></li><li class="toc-level-3"><a href="#sec-7">2. DSH 那一邊：profile 加 MCP client</a></li><li class="toc-level-3"><a href="#sec-8">3. 怎樣用</a></li><li class="toc-level-2"><a href="#sec-9">DSH 怎樣控制 three.js：唔需要 MCP</a></li><li class="toc-level-3"><a href="#sec-10">1. 安裝及啟動</a></li><li class="toc-level-3"><a href="#sec-11">2. 做一個 deterministic 的 window.setTime(t)</a></li><li class="toc-level-3"><a href="#sec-12">3. Chrome headless 逐格 render</a></li><li class="toc-level-2"><a href="#sec-13">親眼睇：兩條 original previz</a></li><li class="toc-level-2"><a href="#sec-14">今次實戰學到：幾時用邊個</a></li><li class="toc-level-2"><a href="#sec-15">你的起手 checklist</a></li></ol>
+              </nav>
+              <nav class="lesson-more" aria-label="更多教學">
+                <h2>更多教學</h2>
+                <ul>
+                  <li><a href="../native-4k-vs-starlight-a0/"><span>鏡頭設計</span>4K native 一定最清？A0：4K vs 1080p vs 480p→Starlight 2.5 目視比較</a></li>
+                  <li><a href="../site-production-costs/"><span>製作紀錄</span>製作成本公開：這個網站所有內容，大約花了 HK$4,570</a></li>
+                  <li><a href="../ai-mv-production-guide/"><span>完整指南</span>AI MV 製作完整指南：<span class="nowrap">《雨の街で》</span>由歌到完成版</a></li>
+                </ul>
+              </nav>
+              <div class="lesson-aside__card">
+                <h2>原創作品</h2>
+                <p>去看糖糖的音樂影像、影像集與街場故事。</p>
+                <a class="text-link" href="../../works/">看作品 <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+              </div>
+              <div class="lesson-aside__card">
+                <h2>完整指南</h2>
+                <p>由歌到一鏡到底，將 5 篇教學串成一個流程。</p>
+                <a class="text-link" href="../ai-mv-production-guide/">AI MV 製作完整指南 <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="site-footer__top">
+          <div class="site-footer__brand">
+            <a class="site-footer__name" href="../../" aria-label="糖糖 TONG TONG — 首頁">糖糖</a>
+            <p>有些話，只在雨裡說。</p>
+          </div>
+          <nav class="site-footer__nav" aria-label="頁尾導覽">
+            <a href="../../#about">關於糖糖</a>
+            <a href="../../#film">音樂影像</a>
+            <a href="../../#worlds">兩種光</a>
+            <a href="../../#lyrics">歌詞</a>
+            <a href="../../#side-b">另一個她</a>
+            <a href="../../works/">作品</a>
+            <a href="../../blog/">Blog 教室</a>
+            <a href="../../blog/ai-mv-production-guide/">AI MV 指南</a>
+            <a href="../../about/">關於本站</a>
+            <a href="https://www.youtube.com/@tangtang.tongtong" target="_blank" rel="noopener noreferrer">YouTube <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+            <a href="https://www.instagram.com/tangtang.tongtong/" target="_blank" rel="noopener noreferrer">Instagram <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+            <a href="https://www.threads.com/@tangtang.tongtong" target="_blank" rel="noopener noreferrer">Threads <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+            <a href="https://www.skool.com/tong-tong-lab-2945/about" target="_blank" rel="noopener noreferrer">Skool <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+            <a href="../../blog/feed.xml">RSS</a>
+          </nav>
+        </div>
+        <div class="site-footer__bottom">
+          <p>© 2026 糖糖 TONG TONG</p>
+          <p class="site-footer__note">A home for the songs that only make sense in the rain.</p>
+          <a href="#top">回到頂部 <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+        </div>
+        <p class="site-footer__cost"><a href="../../blog/site-production-costs/">製作成本公開：全站所有內容約 HK$4,570 →</a></p>
+      </div>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite" aria-atomic="true" data-toast></div>
+    <!-- Cloudflare Web Analytics -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4df8648fe273441eb523e0a14c7e2757"}'></script>
+    <!-- End Cloudflare Web Analytics -->
+  </body>
+</html>

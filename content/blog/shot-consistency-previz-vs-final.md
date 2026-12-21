@@ -22,6 +22,8 @@ topicCostTip: "最平：先用 0 credits 的 Lanczos／no upscale 看 baseline�
 
 **每一段嘅完整 prompt、references 同 Higgsfield 設定：**[8 段生成設定](../rainy-street-generation-prompts/)
 
+**自己整 previz：** [Previz 點做？Blender vs three.js 時間、成本＋DSH 設定](../previz-blender-threejs-dsh/)
+
 ## 先看數據：8 段、resolution、upscale
 
 | 格 | 完成版時間 | 生成 model | 生成 resolution | 4K 完成 |

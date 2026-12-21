@@ -101,6 +101,9 @@
       <image:loc>https://tangtangtongtong.ai/assets/images/film-poster-1600.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/previz-blender-threejs-cover-1600.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://tangtangtongtong.ai/assets/images/hero-rain-1800.webp</image:loc>
     </image:image>
     <image:image>
@@ -127,6 +130,14 @@
     <image:image>
       <image:loc>https://tangtangtongtong.ai/assets/images/film-poster-1600.webp</image:loc>
       <image:caption>《雨の街で》完成版劇照：糖糖撐著透明傘，在雨夜抬起頭；本頁公開全站製作成本。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image>
+      <image:loc>https://tangtangtongtong.ai/assets/images/previz-blender-threejs-cover-1600.webp</image:loc>
+      <image:caption>左邊是 Blender 做的 12 秒 café previz，右邊是 three.js 做的霓虹街 A0 previz，比較首次時間及 DSH 成本。</image:caption>
     </image:image>
   </url>
   <url>

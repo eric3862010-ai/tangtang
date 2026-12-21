@@ -13,7 +13,42 @@
     "Higgsfield account status balance snapshots recorded in the generation sessions",
     "Higgsfield job pricing notes: Seedance 2.5 4K 30s = 840 credits; 1080p 30s = 480 credits; 480p 30s = 90 credits; Topaz Starlight Precise 2.5 30s = 99 credits; Topaz Video standard 30s = 16 credits"
   ],
-  "not_included": ["tax/FX/card fees", "Adobe/CapCut/DSH or other subscriptions", "labour time, hardware and electricity", "costs before 2026-12-10 or after 2026-12-22 01:27 HKT"]
-,
-  "per_topic_disclosure": "Every blog post shows its own 本篇主題成本, 最省錢做法, credits detail; these local figures may overlap the site total and should not be summed."
+  "not_included": [
+    "tax/FX/card fees",
+    "Adobe/CapCut/DSH or other subscriptions",
+    "labour time, hardware and electricity",
+    "costs before 2026-12-10 or after 2026-12-22 01:27 HKT"
+  ],
+  "per_topic_disclosure": "Every blog post shows its own 本篇主題成本, 最省錢做法, credits detail; these local figures may overlap the site total and should not be summed.",
+  "hkd_dsh_approx": 157.35,
+  "hkd_total_approx": 4569.11,
+  "dsh": {
+    "period": "2026-12-10 00:00 to 2026-12-22 01:27 HKT",
+    "assistant_usage_records": 8388,
+    "uncached_input_tokens": 19225559,
+    "cache_read_tokens": 3390795646,
+    "output_tokens": 6468938,
+    "total_tokens": 3416490143,
+    "peak_records": 1600,
+    "offpeak_records": 6788,
+    "usd_approx": 20.1735,
+    "hkd_approx": 157.3531,
+    "pricing": "DeepSeek deepseek-flash official list price, peak/off-peak per 1M tokens: cache hit 0.003/0.006, cache miss 0.15/0.30, output 0.6/1.2 USD; HKD at 7.8"
+  },
+  "previz": {
+    "tool_cost_hkd": 0,
+    "blender_first_pass": {
+      "duration_s": 12,
+      "elapsed": "17m12s",
+      "dsh_usd": 0.189,
+      "dsh_hkd": 1.47
+    },
+    "threejs_first_pass": {
+      "duration_s": 207.7,
+      "elapsed": "27m06s",
+      "dsh_usd": 0.161,
+      "dsh_hkd": 1.26
+    },
+    "note": "DSH first-pass costs are inside the site-wide DSH total; do not add separately."
+  }
 }
