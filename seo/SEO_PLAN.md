@@ -86,7 +86,7 @@
 1. **Google Search Console — 2026-12-21 已連接**：URL 前綴資源已用 `googleef422a5f73e48cfb.html` 驗證；`sitemap.xml` 提交成功（8 URLs discovered）；首頁已 request indexing。`/blog/` 提交時 GSC 彈「糟糕！發生錯誤」要遲啲再試；其餘 6 URL 等 sitemap 處理。詳見 [GSC.md](GSC.md)。
 2. **Search Console API — 暫時 blocked**：OAuth token（webmasters + siteverification）有，但 API 未喺 OAuth project `622988481608` enable，account 又冇該 GCP project 權限（403）。要開新 GCP project／新 OAuth client 才可自動拉 query / pages / CTR / position。之後可加 weekly report。
 3. **Bing Webmaster Tools**（可選）：IndexNow 已覆蓋；可加驗證看 Bing 的 query report。
-4. **每週自動 audit**：等有 GitHub workflow scope（gh token 現在只有 gist/read:org/repo）就加 `.github/workflows/seo.yml`（push + 每週 schedule）；未有 scope 之前用 DSH 排程／手動 `npm run seo:postdeploy`。
+4. **每週自動 audit**：已設 DSH scheduled task `schedule-50bdadeb-ad6c-412c-863a-d43fad4d7d99`（每週一 09:00 HKT，2026-12-28 起，新 session）跑 `seo-audit.mjs --live --report --snapshot`。等有 GitHub workflow scope（gh token 現在只有 gist/read:org/repo）就加 `.github/workflows/seo.yml`（push + 每週 schedule）；手動即時檢查用 `npm run seo:postdeploy`。
 5. **Content / backlinks**：
    - 在 YouTube 頻道 About 的 links 加 `https://tangtangtongtong.ai/`（需用戶批准，因為會公開改頻道）。
    - IG bio 已經可能有 link；確認。

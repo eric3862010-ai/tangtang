@@ -105,6 +105,7 @@ OAuth token（`webmasters` + `siteverification` scopes）已存 workspace `.secr
 
 ## 自動化排程（現況）
 
+- **DSH scheduled task** `schedule-50bdadeb-ad6c-412c-863a-d43fad4d7d99` — 每週一 09:00 HKT（2026-12-28 起）開新 session 做 `node scripts/seo-audit.mjs --live --report --snapshot`；有 error 才做最小修正，否則只報告。可用 `schedule_list` 查／改。
 - 目前 repo 未有 GitHub Actions workflow（新增 `.github/workflows/*.yml` 需要 `gh` token 的 `workflow` scope，現有 token 只有 `gist, read:org, repo`）。
 - 若之後取得 workflow scope，可以加 `seo-audit.yml`：`on: push` + `schedule` 每週一 09:00 HKT → `node scripts/seo-audit.mjs --live --report`，artifact/上載 report。
 - 未取得 scope 前，用 DSH scheduled task（每週 SEO 檢查）或手動 `npm run seo:postdeploy`。
