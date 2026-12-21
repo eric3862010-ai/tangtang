@@ -18,7 +18,7 @@ faq:
   - q: "Blender 定 three.js 好？"
     a: "不是同類比賽。Blender 適合短鏡、需要真實 3D 物件／角色姿勢的 shot；three.js 適合 8–16 段連續時間表、鏡頭曲線、大量重 render。今次 Blender 是 12 秒單鏡，three.js 是 207.7 秒 16 段；我們用『每 1 秒 previz 片需要幾多分鐘』來比較首次投入，但不能說哪個工具一定較快。"
   - q: "今次做 previz 用了幾多錢？"
-    a: "兩條首次預視的 DSH token 成本合計約 US$0.35＝HK$2.73；Blender、three.js、Puppeteer 和本機 render 都是 HK$0。之後的反覆修改用了更多 DSH token，全站同期 DSH 成本約 HK$157，已計入全站製作成本公開的 HK$4,570 總額；不是另外再加。"
+    a: "兩條首次預視的 DSH token 成本合計約 US$0.35＝HK$2.73；Blender、three.js、Puppeteer 和本機 render 都是 HK$0。之後的反覆修改用了更多 DSH token，全站同期 DSH 成本約 HK$287，已計入全站製作成本公開的 HK$4,700 總額；不是另外再加。"
   - q: "DSH 控制 Blender 要裝什麼？"
     a: "Blender 安裝 MCP for Blender 的 legacy add-on，開 N 面板 → Start MCP Server（127.0.0.1:9876）；DSH profile 用 @deepseek-ai/dsh-mcp-client 經 uvx 啟動 mcp-for-blender，serverName: blender。工具就會以 mcp__blender__* 出現。唔好同時開 Higgsfield 的 MCP Control，它也是同一 port。"
   - q: "DSH 控制 three.js 要 MCP 嗎？"
@@ -77,7 +77,7 @@ Seedance 2.5 的價錢（30 秒）：480p 90 credits（≈HK$30）；1080p 480 c
 - Blender：112 個 DSH usage record、26,157,636 tokens → US$0.19 ≈ **HK$1.5**。
 - three.js：86 個 usage record、37,622,444 tokens → US$0.16 ≈ **HK$1.3**。
 - 兩個工具：Blender 5.3 開源免費；three.js（MIT）＋ Puppeteer＋本機 Chrome 免費；**0 credits、HK$0**。
-- 之後的反覆修改當然會用多啲 DSH tokens。以上只是「第一次由零到第一條」的數字，不是整個 project 的全部成本。全站同期 DSH 成本約 HK$157，已計入[全站製作成本公開](../site-production-costs/) 的 HK$4,570 總額。
+- 之後的反覆修改當然會用多啲 DSH tokens。以上只是「第一次由零到第一條」的數字，不是整個 project 的全部成本。全站同期 DSH 成本約 HK$287，已計入[全站製作成本公開](../site-production-costs/) 的 HK$4,700 總額。
 
 <figure class="data-chart" data-chart>
   <figcaption class="data-chart__title">首次 previz 的 DSH token 成本<span class="data-chart__sub">由要求到第一條可播：Blender 17m12s / three.js 27m06s。</span></figcaption>
@@ -258,4 +258,4 @@ ffmpeg -framerate 24 -i frames/f%05d.jpg -i ../audio/song.wav \
 
 **相關文章：** [8 段 previz vs 完成版](../shot-consistency-previz-vs-final/) · [8 段 prompt、references、settings](../rainy-street-generation-prompts/) · [全站製作成本公開](../site-production-costs/)
 
-**DSH 成本點計：** 本文首次 Blender（US$0.19）＋ three.js（US$0.16）四捨五入約 HK$3。計法是用實際 DSH usage tokens，按 [DeepSeek 官方 deepseek-flash 價目](https://api-docs.deepseek.com/quick_start/pricing/) 的 peak／off-peak 價逐條計；全站同期 DSH 成本約 HK$157 已計入總額，這篇的數字是其中一部分，不會重複加。
+**DSH 成本點計：** 本文首次 Blender（US$0.19）＋ three.js（US$0.16）四捨五入約 HK$3。計法是用實際 DSH usage tokens，按 [DeepSeek 官方 deepseek-flash 價目](https://api-docs.deepseek.com/quick_start/pricing/) 的 peak／off-peak 價逐條計；全站同期 DSH 成本約 HK$287 已計入總額，這篇的數字是其中一部分，不會重複加。

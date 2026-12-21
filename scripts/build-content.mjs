@@ -654,7 +654,7 @@ function buildWorksIndex(items) {
               唱過的、演過的、被拍下的。這裡收集糖糖的音樂影像、影像集與街場故事；有些已經放映，有些仍在製作。
             </p>
           </div>
-          <p class="works-hero__note">由《雨の街で》的一場雨開始，<br />再走到另一個故事。<br /><a class="text-link text-link--light" href="../blog/site-production-costs/">製作成本公開：全站所有內容約 HK$4,570 →</a></p>
+          <p class="works-hero__note">由《雨の街で》的一場雨開始，<br />再走到另一個故事。<br /><a class="text-link text-link--light" href="../blog/site-production-costs/">製作成本公開：全站所有內容約 HK$4,700 →</a></p>
         </div>
       </section>
 

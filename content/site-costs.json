@@ -15,25 +15,47 @@
   ],
   "not_included": [
     "tax/FX/card fees",
-    "Adobe/CapCut/DSH or other subscriptions",
+    "Adobe or other subscriptions (DSH included; CapCut not found paid)",
     "labour time, hardware and electricity",
     "costs before 2026-12-10 or after 2026-12-22 01:27 HKT"
   ],
   "per_topic_disclosure": "Every blog post shows its own 本篇主題成本, 最省錢做法, credits detail; these local figures may overlap the site total and should not be summed.",
-  "hkd_dsh_approx": 157.35,
-  "hkd_total_approx": 4569.11,
+  "hkd_dsh_approx": 287.45,
+  "hkd_total_approx": 4699.21,
   "dsh": {
     "period": "2026-12-10 00:00 to 2026-12-22 01:27 HKT",
-    "assistant_usage_records": 8388,
-    "uncached_input_tokens": 19225559,
-    "cache_read_tokens": 3390795646,
-    "output_tokens": 6468938,
-    "total_tokens": 3416490143,
-    "peak_records": 1600,
-    "offpeak_records": 6788,
-    "usd_approx": 20.1735,
-    "hkd_approx": 157.3531,
-    "pricing": "DeepSeek deepseek-flash official list price, peak/off-peak per 1M tokens: cache hit 0.003/0.006, cache miss 0.15/0.30, output 0.6/1.2 USD; HKD at 7.8"
+    "models": [
+      {
+        "route": "deepseek-account/deepseek-flash (DeepSeek V4.1 Flash 1214)",
+        "usage_records": 8402,
+        "assistant_records": 8389,
+        "compaction_records": 13,
+        "input_tokens": 25616406,
+        "cache_read_tokens": 3391598590,
+        "output_tokens": 6571192,
+        "total_tokens": 3423786188,
+        "usd_approx": 21.3722,
+        "hkd_approx": 166.7
+      },
+      {
+        "route": "perplexity/anthropic/claude-opus-5-5",
+        "usage_records": 67,
+        "input_tokens": 1762295,
+        "cache_read_tokens": 36920382,
+        "output_tokens": 52370,
+        "total_tokens": 38735047,
+        "usd_approx": 15.4807,
+        "hkd_approx": 120.75
+      }
+    ],
+    "usage_records": 8469,
+    "input_tokens": 27378701,
+    "cache_read_tokens": 3428518972,
+    "output_tokens": 6623562,
+    "total_tokens": 3462521235,
+    "usd_approx": 36.8529,
+    "hkd_approx": 287.45,
+    "pricing": "DeepSeek: cache hit 0.003/0.006, cache miss 0.15/0.30, output 0.6/1.2 USD per 1M tokens (off-peak/peak); Claude Opus 5.5 via Perplexity Agent API: input 4, output 20, cache read 0.2 USD per 1M; USD×7.8 = HKD"
   },
   "previz": {
     "tool_cost_hkd": 0,
@@ -50,5 +72,19 @@
       "dsh_hkd": 1.26
     },
     "note": "DSH first-pass costs are inside the site-wide DSH total; do not add separately."
+  },
+  "capcut": {
+    "software_cost_hkd": 0,
+    "software_cost_note": "No CapCut payment or subscription record found; excludes any unrecorded Pro fee",
+    "draft_created": "2026-12-12 13:39:06 HKT",
+    "first_4k_output": "2026-12-17 02:33 HKT",
+    "final_16x9_v2": "2026-12-18 11:42 HKT",
+    "user_9x16_v1": "2026-12-21 21:28 HKT",
+    "user_9x16_v2": "2026-12-22 00:50 HKT",
+    "draft_last_modified": "2026-12-21 20:58:26 HKT",
+    "draft_create_to_final_16x9_span": "5d 22h 03m (calendar span incl. waiting; not active editing time)",
+    "first_4k_to_final_16x9_span": "1d 9h 09m",
+    "final_16x9_to_user_9x16_span": "3d 9h 46m",
+    "user_9x16_v1_to_v2_span": "3h 22m"
   }
 }
