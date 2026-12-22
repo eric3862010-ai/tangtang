@@ -2406,3 +2406,35 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* Full final lyrics disclosure (song lesson) ------------------------------ */
+
+.song-lyrics {
+  margin: 24px 0;
+  padding: 16px 20px;
+  border: 1px solid var(--line-dark);
+  background: #fbf7f1;
+}
+
+.song-lyrics summary {
+  cursor: pointer;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.song-lyrics[open] summary {
+  margin-bottom: 14px;
+}
+
+.song-lyrics p {
+  margin: 0 0 16px;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.song-lyrics p:last-child {
+  margin-bottom: 0;
+}

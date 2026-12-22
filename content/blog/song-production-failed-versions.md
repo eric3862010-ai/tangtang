@@ -1,5 +1,5 @@
 ---
-title: "《雨の街で》最終歌曲係點煉成？失敗版本逐個聽"
+title: "《雨の街で》完整歌曲創作過程：歌詞、節奏、音調"
 slug: "song-production-failed-versions"
 date: "2026-12-22"
 order: 10
@@ -7,11 +7,11 @@ category: "音樂製作"
 tags: ["歌曲製作", "YuE2", "SeedVC", "heartlib", "MuLaCover", "失敗紀錄"]
 cover: "assets/images/song-final-making-cover-1600.webp"
 coverAlt: "《雨の街で》歌曲製作全紀錄的波形封面：38 小時 35 分、US$1.03 DSH、本地模型 HK$0 credits。"
-summary: "一首 3 分 53.7 秒的歌，背後是 SoulX-Singer、YuE2、SeedVC、heartlib、MuLaCover 等失敗與半成品，加上被耳朵否決的 Rap、對唱、粵語等風格。38 小時、US$1.03 DSH、0 credits，逐個版本聽。"
+summary: "由粵語原詞改寫日文歌詞、把 99 BPM 放慢到 68、用 E major 寫 308 個音的旋律；再試盡 YuE2、SeedVC、SoulX 等失敗版本。完整歌曲創作過程與 8 個音檔。"
 topicCost: "約 HK$8"
 topicCostDetail: "DSH 586 replies ≈ US$1.03；本地 GPU、0 credits；時間 12-08 15:48→12-10 06:23（38 小時 35 分）"
 topicCostTip: "最省錢：先做 30 秒 A/B 聲音 test，唔好一晚花 38 小時才發現旋律轉譜錯。先驗 F0／melody，再驗唱法，最後才跑全曲；呢次全用本地模型，無 paid credits。"
-seoTitle: "《雨の街で》最終歌曲係點煉成？失敗版本逐個聽｜糖糖教室"
+seoTitle: "《雨の街で》完整歌曲創作過程：歌詞、節奏、音調｜糖糖教室"
 faq:
   - q: "最後真正用邊個版本？"
     a: "《雨の街で》 MV 用 song/full/FULL_jp.mp3，3 分 53.72 秒。這是 YuE2 在 12-08 生成的日文女聲版。它唔係最初計劃的 Aya 日文＋Jun 粵語＋Rap 對唱，也沒有 Pre-Chorus、Bridge 和 Rap；但係 12-10 00:26 真正開始拍 MV 時，放上時間線的就是這一條。"
@@ -67,7 +67,101 @@ faq:
 3. 第一次 30 秒測試 `PILOT_RB_30s` 是用 Demucs 分軌 + 拉慢，再做一個 43.85 秒 demo。方向可行，但只係「改編」；人聲音色、完整歌詞、Rap 全部未解決。
 4. **第一個關鍵決定：唔可以一次過改太多。** 之後每次只試一樣：先換聲 → 再對歌詞 → 再對節奏 → 再對結構。
 
-## 二、失敗版本逐個聽
+## 二、創作拆解：歌詞、節奏、音調
+
+### 歌詞：唔係逐字譯，係跟住旋律重寫
+
+原曲嘅粵語詞由潘偉源填寫；最終上線係日文女聲版本。我先寫咗一份完整「Aya 日文＋Jun 粵語＋Rap」設計稿，副歌以日文直譯為主，Verse 就保留畫面、改掉字面意思，再將句子長度校到可以唱。最常見嘅 4 個手法：
+
+- **保留畫面**：「隔片沙玻璃」→「ガラス越しに」；「交通燈邊的我」→「信号の下で」。
+- **壓縮／改寫**：「聽呼吸聲 確已急速到死」→「このままでいて」（留在這一刻）。
+- **副歌直球**：「狂抱擁」→「抱きしめて」；「不需呼吸空氣」→「息もできない」；「剩下獨是我跟你」→「残るのは君と僕」。
+- **新 hook**：「この夜だけ」係新寫嘅，令副歌有一個可記住嘅句尾。
+
+| 粵語原詞 | 日文版（設計稿／最終） | 點樣寫 |
+|---|---|---|
+| 街邊焦急的我 | 雨の街で | 改成「雨街」，做全首歌名 |
+| 餐廳憂鬱的你 | 君を待ってた | 場景改成「等你」 |
+| 隔片沙玻璃 | ガラス越しに | 保留畫面、直譯 |
+| 兩眼帶些傷悲 | 目が濡れてた | 「眼濕」代替「傷悲」 |
+| 交通燈邊的我 | 信号の下で | 保留畫面、直譯 |
+| 聽呼吸聲 確已急速到死 | このままでいて | 改成「留在這一刻」 |
+| 狂抱擁 | 抱きしめて | 副歌 hook 直譯 |
+| 不需呼吸空氣 | 息もできない | 直譯 |
+| 微雨中 身邊車輛飛過 | 小雨の中では／車が水を跳ねて | 一句拆兩句 |
+| （原詞冇） | この夜だけ | 新寫的句尾 |
+
+**要數 mora，不是數字數。** 設計稿每句日文後面都有 mora 數（日文節奏單位）：`抱きしめて（5）`、`休めないキス（7）`、`息もできない（7）`、`残るのは君と僕（8）`；Pre-Chorus 例子係 `冷たい雨が降る（9）`。太多字會吞字，太少字要拉長；所以先對旋律嘅音數，再定每個字放邊一拍。
+
+<details class="song-lyrics">
+<summary>完整《FULL_jp》最終日文歌詞（點開）</summary>
+<div lang="ja">
+<p><strong>Verse 1</strong><br>雨の街で<br>君を待ってた<br>ガラス越しに<br>目が濡れてた<br>信号の下で<br>息が止まる<br>このままでいて</p>
+<p><strong>Chorus 1</strong><br>抱きしめて<br>休めないキス<br>息もできない<br>誰も見てない<br>小雨の中では<br>車が水を跳ねて<br>残るのは君と僕<br>この夜だけ</p>
+<p><strong>Verse 2</strong><br>傘を捨てて<br>君に触れた<br>濡れた指先<br>震えてた<br>冷たい雨が<br>頬を伝う<br>離さないで</p>
+<p><strong>Chorus 2</strong><br>抱きしめて<br>休めないキス<br>息もできない<br>誰も見てない<br>小雨の中では<br>車が水を跳ねて<br>残るのは君と僕<br>この夜だけ</p>
+<p><strong>尾段（3:01–3:20）</strong><br>小雨の中では<br>車が水を跳ねて<br>残るのは君と僕<br>この夜だけ</p>
+</div>
+</details>
+
+最後 `FULL_jp` 有 **7＋8＋7＋8＋4 句**。原本設計稿嘅 Pre-Chorus（×2）同 Bridge 沒有出現在最終版，所以 Verse 1 同 Chorus 1 之間留低咗約 1.2 秒空白（0:54.8–0:57.0）。完整 4 段歌詞係「副歌重唱，尾段再唱最後四句」；設計稿有日文 Pre-Chorus 8 句及 Bridge 4 句，寫好但冇用。
+
+### 節奏：99.4 → 68 BPM，4/4 慢版 R＆B
+
+| 項目 | 數值 |
+|---|---|
+| 原曲速度 | 約 **99.4 BPM** |
+| 目標 | 68–72 BPM 愛情慢歌、中間 R＆B |
+| 最終 ABC | **68 BPM**（`Q:1/4=68`） |
+| 拍號／解析度 | **4/4**；`L:1/16` |
+| 一拍 | 60 ÷ 68 = **0.88 秒** |
+| 一個小節 | 等於 4 拍 ≈ **3.53 秒** |
+| 慢咗 | 比原速慢約 **31.6%** |
+
+<figure class="data-chart" data-chart>
+  <figcaption class="data-chart__title">速度：原曲 99.4 BPM → 最終 68 BPM<span class="data-chart__sub">BPM（每分鐘拍數）；最終數字來自 <code>full/jp.abc</code> 的 Q:1/4=68。</span></figcaption>
+  <div class="data-chart__bars">
+    <div class="data-chart__row" data-value="99.4" style="--bar:100.00%"><span class="data-chart__label">原曲 ~99.4 BPM</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">99.4 BPM</span></div>
+    <div class="data-chart__row data-chart__row--alt" data-value="68" style="--bar:68.41%"><span class="data-chart__label">最終《雨の街で》68 BPM</span><span class="data-chart__track" aria-hidden="true"><span class="data-chart__fill"></span></span><span class="data-chart__value">68 BPM</span></div>
+  </div>
+  <p class="data-chart__note">原曲每拍約 0.60 秒，最終版每拍 0.88 秒；同一個 4 拍小節由約 2.41 秒拉長到 3.53 秒。</p>
+</figure>
+
+**慢版 R＆B 嘅設計**：先用 Demucs 拆出 drums／bass／other／vocals，把 `other` 用 rubberband 拉慢（保留 formant），丟掉原本鼓同 bass，再用 numpy 合成 **808 sub、half-time snare、8 分音符 hat、snap layer、雨聲 foley**。這就是 43.85 秒 `PILOT_RB_30s` 的改編示範：一個 30 秒原曲段落變成慢版 R＆B，證明「改節奏」呢一步可行。最後 ship 嘅 `FULL_jp` 則是用 ABC 譜成首交俾 YuE2 生成的 68 BPM 版本；這個手砌 arrangement 冇取代 final。
+
+### 音調與旋律：E major、308 個音、E4–C#6
+
+最終 `full/jp.abc` 寫明：
+
+- **Key：E major**（`K:E`，四個 sharp：F#、C#、G#、D#）。
+- **Vocal melody：308 個音符**；由 E4 到 C#6，跨約 **20 個 semitone**。
+- 開頭動機是下行階梯：`A4 – G#4 – G#4 – F#4 – F#4 – E4`，下一句再來一次；副歌最高去 C#6。
+- 旋律並非「靚旋律靈感」一下子寫出：是從原唱人聲抽取。第一步 SheetSage2 轉譜，交咗 **122 小節、628 個音（510 個 vocal）**；後來才發現只有 48.1% 同原唱 ±1 半音內。用 F0 直接追原唱重寫後變成 272 個音，準確度 84.4%，相關系數 0.348→0.985。
+- **但要老實：最終上線嘅 `FULL_jp` 係用早期 SheetSage2 旋律，唔係後來 84.4% 的 F0 旋律。** 新旋律 render 喺 12-10 06:23 才開始，當時 MV 已開工；它沒有進入 final。這就是「為何 final 嘅音高唔完全似原唱」的技術原因。
+
+**和弦與調性**：起初用 chroma 重建和弦是 F major 的 `F–C–Dm–Bb`；後來更正時間基準（0.125 秒／16th）同調性，改為 E major 的 `A–E–C#m–B–E`。這些是為 MuLaCover 修正的和弦；`FULL_jp` 是 YuE2 直接用 ABC 生成的伴奏，所以最終唔係我手動逐個 chord 彈出來。
+
+**音高操作（嘗試過）**：SeedVC 用 `--f0-condition True` 保留原唱歌手音高；為 Aya 測試過 +5／+7／+12 semitone，Jun 則試過 −5、−11 semitone。最後 ship 的 `FULL_jp` 是 YuE2 日文女聲原檔，不是這些 SVC 版本。
+
+### 結構：4:55 → 3:53.7，刪走 61 秒
+
+| 時間 | 段落 | 句數／內容 |
+|---|---|---:|
+| 0:00–0:24 | 前奏 | 雨聲、琴 |
+| 0:24–0:55 | Verse 1 | 7 句 |
+| 0:57–1:24 | Chorus 1 | 8 句 |
+| 1:26–1:54 | Chorus 1 重唱 | 8 句 |
+| 1:54–2:04 | 間奏 | |
+| 2:04–2:31 | Verse 2 | 7 句 |
+| 2:33–3:01 | Chorus 2 | 8 句 |
+| 3:01–3:20 | 尾段 | 重唱最後 4 句 |
+| 3:20–3:53.7 | 尾奏 | fade／片名卡位 |
+
+原曲 4:55；最終 3:53.72。**短咗 61 秒**，刪走兩段 Pre-Chorus 同 Bridge，一共 16 句。原定仲有 Aya×Jun 對唱、日文×粵語合唱、約 25.6 秒 Rap R＆B：全部有試，最後因為唔好聽／太過改編／九唔搭八而否決（下面「同場加映」有 demo）。
+
+**混音／響度**：最終檔案係 `FULL_jp.mp3`（48 kHz stereo，233.72 秒）。以 ffmpeg ebur128 量到 **−16.3 LUFS integrated、LRA 8.9 LU、true peak −0.4 dBFS**。我冇再另做手動 mastering 把呢個檔案換走；之後有冇用 EQ／剪接嘅版本都已唔係這次 MV 用的原檔。
+
+## 三、失敗版本逐個聽
 
 ### 01｜SoulX-Singer 3 分鐘版：似講嘢，唔係唱
 
@@ -148,7 +242,7 @@ faq:
 
 12-10 06:23 用新旋律＋修好的 E major 和弦（`A–E–C#m–B–E`）開咗新 render，但當時已經開始 MV 製作，這個「最有希望」的版本沒有成為 final。
 
-## 同場加映：被否決的其他風格同 AI 音樂
+## 四、同場加映：被否決的其他風格同 AI 音樂
 
 除咗上面幾條主線，我們仲試過幾個「唔同風格嘅版本」。最後冇揀佢哋，唔係因為 render 唔到，而係**人聽落唔好聽、太過改編、九唔搭八**。
 
@@ -193,7 +287,7 @@ faq:
 - **有諗過但冇 train**：**RVC** 需要大約 5–10 分鐘乾淨人聲；當時手上只有約 60 秒，所以改用 zero-shot SeedVC。
 - **其他 AI 音樂工具**（ACE-Step、MusicGen 等）：冇用過，不在這次實驗之內。
 
-## 三、時間／成本：38 小時 35 分，HK$8 DSH
+## 五、時間／成本：38 小時 35 分，HK$8 DSH
 
 | 指標 | 數字 |
 |---|---:|
@@ -209,7 +303,7 @@ faq:
 - 呢段時間在 12-10 00:07「全站製作成本公開」起計之前，所以 **HK$8 唔包在全站 HK$4,700 內**。全站其後仲有其他 DSH token 成本。
 - 數字來自 `song/PLAN.md`、session log 同 audio metadata；demo 檔全部由原檔直接 copy，沒有改聲。
 
-## 四、如果讀者想自己試：最省錢的 step-by-step
+## 六、如果讀者想自己試：最省錢的 step-by-step
 
 1. **先做 30 秒 pilot**：唔好一開波出 4 分鐘全曲。先拿 30–45 秒，驗 2 件事：聲音像不像、唱法是不是一回事。
 2. **先分軌**：Demucs `htdemucs_ft` 抽 vocals + no_vocals。
