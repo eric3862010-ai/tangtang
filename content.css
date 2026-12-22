@@ -2438,3 +2438,269 @@
 .song-lyrics p:last-child {
   margin-bottom: 0;
 }
+
+/* PILOT_RB_30s arrangement timeline --------------------------------------- */
+
+.rb-timeline {
+  margin: 26px 0 30px;
+  border: 1px solid var(--line-dark);
+  border-top: 4px solid var(--berry);
+  background: #fbf7f1;
+}
+
+.rb-timeline__head {
+  display: block;
+  padding: 15px 20px 12px;
+  border-bottom: 1px solid var(--line-dark);
+}
+
+.rb-timeline__kicker {
+  display: block;
+  color: var(--berry);
+  font-family: var(--font-latin);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.rb-timeline__title {
+  display: block;
+  margin: 3px 0 4px;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2.2vw, 1.45rem);
+  line-height: 1.4;
+}
+
+.rb-timeline__meta {
+  display: block;
+  color: var(--muted-dark);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.rb-timeline__scroll {
+  overflow-x: auto;
+  padding: 15px 20px 10px;
+}
+
+.rb-timeline__scroll:focus-visible {
+  outline: 3px solid var(--aqua);
+  outline-offset: -3px;
+}
+
+.rb-timeline__inner {
+  min-width: 650px;
+}
+
+.rb-timeline__row {
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+
+.rb-timeline__row--chord {
+  margin-bottom: 10px;
+}
+
+.rb-timeline__label b {
+  display: block;
+  color: var(--ink);
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.rb-timeline__label small {
+  display: block;
+  color: var(--muted-dark);
+  font-size: 10.5px;
+  line-height: 1.45;
+}
+
+.rb-timeline__chords {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--line-dark);
+  list-style: none;
+}
+
+.rb-timeline__chords li {
+  min-width: 0;
+  padding: 3px 1px 4px;
+  border-left: 1px solid var(--line-dark);
+  background: rgba(166, 232, 224, 0.16);
+  text-align: center;
+}
+
+.rb-timeline__chords li:nth-child(even) {
+  background: rgba(238, 154, 177, 0.13);
+}
+
+.rb-timeline__chords li:first-child {
+  border-left: 0;
+}
+
+.rb-timeline__chords li span {
+  display: block;
+  color: var(--muted-dark);
+  font-family: var(--font-latin);
+  font-size: 9px;
+  line-height: 1.25;
+}
+
+.rb-timeline__chords li strong {
+  display: block;
+  color: var(--ink);
+  font-family: var(--font-latin);
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.rb-timeline__chords li small {
+  display: block;
+  color: var(--muted-dark);
+  font-family: var(--font-latin);
+  font-size: 8.5px;
+  line-height: 1.2;
+}
+
+.rb-timeline__track {
+  position: relative;
+  height: 26px;
+  border: 1px solid var(--line-dark);
+  background-color: #f6f0e8;
+  background-image: linear-gradient(
+    to right,
+    transparent calc(100% - 1px),
+    rgba(11, 24, 37, 0.11) 100%
+  );
+  background-size: calc(100% / 13) 100%;
+  overflow: hidden;
+}
+
+.rb-timeline__band {
+  position: absolute;
+  inset: 4px 0;
+  border-radius: 2px;
+}
+
+.rb-timeline__band--other {
+  background: rgba(166, 232, 224, 0.8);
+}
+
+.rb-timeline__band--vocal {
+  background: rgba(238, 154, 177, 0.7);
+}
+
+.rb-timeline__band--rain {
+  background: rgba(102, 143, 185, 0.32);
+}
+
+.rb-timeline__mark {
+  position: absolute;
+  top: 50%;
+  display: block;
+  transform: translate(-50%, -50%);
+}
+
+.rb-timeline__mark--sub {
+  width: 4px;
+  height: 18px;
+  border-radius: 2px;
+  background: var(--berry);
+}
+
+.rb-timeline__mark--kick {
+  width: 2px;
+  height: 15px;
+  background: var(--ink);
+}
+
+.rb-timeline__mark--snare {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--berry);
+}
+
+.rb-timeline__mark--ghost {
+  width: 5px;
+  height: 5px;
+  opacity: 0.38;
+}
+
+.rb-timeline__mark--hat {
+  width: 1px;
+  height: 9px;
+  background: var(--muted-dark);
+  opacity: 0.8;
+}
+
+.rb-timeline__mark--snap {
+  width: 4px;
+  height: 4px;
+  transform: translate(-50%, -50%) rotate(45deg);
+  background: var(--aqua);
+  border: 1px solid var(--ink);
+}
+
+.rb-timeline__foot {
+  margin: 0;
+  padding: 0 20px 15px;
+  color: var(--muted-dark);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.rb-timeline__foot code {
+  font-size: 0.95em;
+}
+
+@media (max-width: 700px) {
+  .rb-timeline__scroll {
+    padding: 13px 14px 8px;
+  }
+
+  .rb-timeline__inner {
+    min-width: 0;
+  }
+
+  .rb-timeline__row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .rb-timeline__label {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 3px 8px;
+  }
+
+  .rb-timeline__label b {
+    display: inline-block;
+  }
+
+  .rb-timeline__label small {
+    display: inline-block;
+  }
+
+  .rb-timeline__row--chord {
+    margin-bottom: 12px;
+  }
+
+  .rb-timeline__chords li {
+    padding: 3px 0 4px;
+  }
+
+  .rb-timeline__chords li strong {
+    font-size: 12px;
+  }
+
+  .rb-timeline__chords li small {
+    display: none;
+  }
+}
