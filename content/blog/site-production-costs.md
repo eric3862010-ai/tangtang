@@ -194,6 +194,6 @@ DSH（DeepSeek Harness）不只 `deepseek-flash` 一個 model。將 2026-12-10 0
 - 稅、信用卡外幣手續費、匯率波動、優惠、退款。
 - Adobe 或其他軟件／AI 月費、其他工具訂閱——DSH 已計；CapCut 冇付款紀錄，未計可能的 Pro 月費。
 - 寫作、設計、剪接、重試所花的時間；本地電腦的電費與硬件。
-- 2026-12-10 之前或 2026-12-22 01:27 之後的支出。
+- 2026-12-10 之前或 2026-12-22 01:27 之後的支出。例如歌曲前期（12-08→12-10）的 DSH 約 HK$8 已在[〈最終歌曲係點煉成？〉](../song-production-failed-versions/) 另外公開，不在上面的 HK$4,700 之內。
 
 [4K native 一定最清？A0 質素目視比較](../native-4k-vs-starlight-a0/) · [8 段生成設定](../rainy-street-generation-prompts/) · [完整製作指南](../ai-mv-production-guide/)

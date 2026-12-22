@@ -17,7 +17,7 @@
 - **歌詞**：44 段完成版歌詞（日文＋繁體中文，照完成版 MV 畫面字幕原文，含重複段）。上一句／下一句、隨機、複製這句；「全部歌詞」可選任一句及複製全文。
 - **糖糖教室**：首頁最新教學 band（由 builder 自動更新），連去 Blog 教學。
 - **8 段生成設定**：`blog/rainy-street-generation-prompts/` 公開完成版 8 段 prompt、start/end image、image/video/audio references 同 Higgsfield 設定；原檔在 `assets/references/rainy-street/`，可用 `generation-prompts.json` 下載。
-- **Blog 教室**：10 篇首發教學、分類 filter、即時搜尋、推薦閱讀順序、每篇有目錄、code copy、上下篇。原始檔在 `content/blog/*.md`。
+- **Blog 教室**：11 篇首發教學、分類 filter、即時搜尋、推薦閱讀順序、每篇有目錄、code copy、上下篇。原始檔在 `content/blog/*.md`。
 - **原創作品**：`works/` 有 6 件作品（《雨の街で》完成版／初稿／9:16 完整版／75 秒精華／影像集／街場）。影像集 `works/rain-night-vol-01/` 有 6 張 MV 定格。作品類型可 filter。
 - **全站無格（2026-12-21 晚）**：主片、short、初稿、對照片及比較片全部用無格完成版母片；`content/works.json` 已無 `censored` 欄。舊 `blog/pixelate-sensitive-video/` 只係 FFmpeg 打格技術備忘，不再是現行政策。
 - **官方頻道**：YouTube [@tangtang.tongtong](https://www.youtube.com/@tangtang.tongtong) 已連結。YouTube 影片仍然 private，全部未經明確批准不會公開／排程；網站冇連結任何 private 上載。
@@ -119,9 +119,10 @@ scripts/
 assets/
   images/             1200–1800px WebP 1x/2x srcset ＋ og-image.jpg
   video/              720p full film、9:16 完整版與 75 秒 9:16 short
+  audio/              6 個《雨の街で》歌曲製作 demo（失敗／半成品／最終）
   fonts/              chunked WOFF2＋ fonts.css ＋ OFL licences
   rainy-street-film-ja-zh.vtt
-blog/                  GENERATED：index、10 篇文章、feed.xml
+blog/                  GENERATED：index、11 篇文章、feed.xml
 works/                 GENERATED：index、影像集
 PRODUCT.md / DESIGN.md Impeccable product truth & visual system
 .impeccable/           surface brief、design sidecar、review captures
@@ -159,7 +160,7 @@ Vercel 未登入，但 repo 可以直接 import（Framework preset: Other）作�
 
 - 首頁 1440×900 / 390×844；blog、文章、作品、影像集亦有 desktop + mobile 截圖。
 - 320 / 360 / 390 / 430 / 768 / 1024 / 1280 / 1440 / 1920 px 無橫向 overflow（新頁最少檢 320 / 360 / 390 / 768 / 1024 / 1440）。
-- 2026-12-21 新頁實測：home → `?watch=short#film` 正確切到 9:16、Blog filter/search/empty state、文章 code copy / copy link / TOC jump、works filter、mobile 選單、no-JS fallback（10 篇 cards 仍顯示，filter/search/menu toggle 隱藏）。
+- 2026-12-21 新頁實測：home → `?watch=short#film` 正確切到 9:16、Blog filter/search/empty state、文章 code copy / copy link / TOC jump、works filter、mobile 選單、no-JS fallback（11 篇 cards 仍顯示，filter/search/menu toggle 隱藏）。
 - axe-core 8 個 URL × desktop/mobile 共 16 次：0 violations。
 - HTML Validate（all 8 pages, 非結構 style conventions off）：0 errors；所有 local links / asset anchors / feed / sitemap XML 檢查通過。
 - Impeccable detector：新頁加咗較多 fluid sizes 同 class；請直接睇 `.impeccable/review/detector.json` raw output。詳細驗證記錄在 `.impeccable/review/verification.md`。
