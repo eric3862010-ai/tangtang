@@ -119,7 +119,7 @@ scripts/
 assets/
   images/             1200–1800px WebP 1x/2x srcset ＋ og-image.jpg
   video/              720p full film、9:16 完整版與 75 秒 9:16 short
-  audio/              6 個《雨の街で》歌曲製作 demo（失敗／半成品／最終）
+  audio/              8 個《雨の街で》歌曲製作 demo（失敗／半成品／其他風格／最終）
   fonts/              chunked WOFF2＋ fonts.css ＋ OFL licences
   rainy-street-film-ja-zh.vtt
 blog/                  GENERATED：index、11 篇文章、feed.xml

@@ -7,7 +7,7 @@ category: "音樂製作"
 tags: ["歌曲製作", "YuE2", "SeedVC", "heartlib", "MuLaCover", "失敗紀錄"]
 cover: "assets/images/song-final-making-cover-1600.webp"
 coverAlt: "《雨の街で》歌曲製作全紀錄的波形封面：38 小時 35 分、US$1.03 DSH、本地模型 HK$0 credits。"
-summary: "一首 3 分 53.7 秒的歌，背後是 SoulX-Singer、YuE2、SeedVC、heartlib、MuLaCover 等一連串失敗和半完成品：哪個唱到？哪個似講嘢？哪個跟錯旋律？38 小時、US$1.03 DSH、0 credits，逐個版本聽。"
+summary: "一首 3 分 53.7 秒的歌，背後是 SoulX-Singer、YuE2、SeedVC、heartlib、MuLaCover 等失敗與半成品，加上被耳朵否決的 Rap、對唱、粵語等風格。38 小時、US$1.03 DSH、0 credits，逐個版本聽。"
 topicCost: "約 HK$8"
 topicCostDetail: "DSH 586 replies ≈ US$1.03；本地 GPU、0 credits；時間 12-08 15:48→12-10 06:23（38 小時 35 分）"
 topicCostTip: "最省錢：先做 30 秒 A/B 聲音 test，唔好一晚花 38 小時才發現旋律轉譜錯。先驗 F0／melody，再驗唱法，最後才跑全曲；呢次全用本地模型，無 paid credits。"
@@ -21,6 +21,8 @@ faq:
     a: "由 12-08 15:48 第一句要求到 12-10 06:23 最後一次改動，牆上時間 38 小時 35 分；兩個主 session 共 586 個 DSH 回覆，按 deepseek-flash 官方 token 價計 US$1.03≈HK$8.0。所有聲音模型（YuE2、SeedVC、SoulX、heartlib、MuLaCover、SheetSage2）都係本地 GPU，無用 Higgsfield credits；未計電費和硬件。這是在 12-10 00:07 全站成本起計之前，所以唔包在 HK$4,700 內。"
   - q: "如果要我再試，最值得試邊條？"
     a: "用 F0 直接追原唱人聲重寫的旋律：±1 半音命中率由 SheetSage2 的 48.1% 升到 84.4%，F0 相關系數 0.348→0.985。12-10 06:23 已經開咗新 render，但未等到結果就已開始 MV，所以沒有成為 final。呢條係最有根據的下一版。"
+  - q: "有無用過 Suno 或其他 AI 音樂做其他風格？"
+    a: "冇用過 Suno、Udio 等線上服務：Suno 只係原 YouTube 教學提及；2026-12-08 有列過『用 Suno 生成新 R＆B instrumental』做選項，但最後揀咗本地方案。RVC 有考慮，但得約 60 秒人聲，未夠 5–10 分鐘訓練，所以冇 train，改用 zero-shot SeedVC。實際 run 過的本地 AI 音樂路線係 SoulX-Singer、YuE2、SeedVC、HeartMuLa、MuLaCover、SheetSage2、Demucs、Rubberband 同 F0。Rap、對唱、粵語、原速、更慢等風格都係這些模型做，最後都因為唔好聽／太過改編／九唔搭八而沒有選。"
   - q: "我自己想試，最省時間的順序是？"
     a: "先 30 秒：Demucs 抽人聲 → 用 SeedVC 的 f0-condition 驗聲音；用 F0／旋律檢查有沒有跟對原唱；再跑 1 段完整 verse 的歌詞。呢三關都過，才跑全首 3–5 分鐘。唔好一開波就 render 全曲，然後才發現風格或 melody 錯。"
 ---
@@ -28,7 +30,7 @@ faq:
 > **最後上線嘅《雨の街で》音軌：`song/full/FULL_jp.mp3`，3:53.72。**
 > 佢唔係最初計劃嘅「Aya 日文＋Jun 粵語＋Rap 對唱」，亦唔係 4:55 原曲完整結構。佢係試完一輪又一輪之後，12-10 00:26 真正開始拍 MV 時放上時間線的版本。
 
-這篇是一個「失敗版本展覽」：由 12 月 8 日 15:48 第一次講「用 aya 同 jun 把首歌改成慢版 R&B」，到 12 月 10 日 06:23 最後一次改動，中間用過 8 個方法、做過 6 個以上半成品。**所有 demo 都可以播放**，唔好淨係睇結論。
+這篇是一個「失敗版本展覽」：由 12 月 8 日 15:48 第一次講「用 aya 同 jun 把首歌改成慢版 R＆B」，到 12 月 10 日 06:23 最後一次改動，中間用過 8 個方法、做過 6 個以上半成品。**所有 demo 都可以播放**，唔好淨係睇結論。
 
 ## 最終版先聽：3:53.72 日文女聲
 
@@ -61,7 +63,7 @@ faq:
 ## 一、第一步：拆聲、慢版 R＆B、試 30 秒
 
 1. **Demucs (`htdemucs_ft`)** 把原曲分成 drums／bass／other／vocals 四軌——之後才有得改節奏、改編曲和人聲。
-2. 原始方向：**99 BPM 港式流行 → 68–72 BPM 慢版 R&B**；加 808、half-time snare、電鋼琴、雨聲；最後副歌前加 Rap R&B。
+2. 原始方向：**99 BPM 港式流行 → 68–72 BPM 慢版 R＆B**；加 808、half-time snare、電鋼琴、雨聲；最後副歌前加 Rap R＆B。
 3. 第一次 30 秒測試 `PILOT_RB_30s` 是用 Demucs 分軌 + 拉慢，再做一個 43.85 秒 demo。方向可行，但只係「改編」；人聲音色、完整歌詞、Rap 全部未解決。
 4. **第一個關鍵決定：唔可以一次過改太多。** 之後每次只試一樣：先換聲 → 再對歌詞 → 再對節奏 → 再對結構。
 
@@ -145,6 +147,51 @@ faq:
 </figure>
 
 12-10 06:23 用新旋律＋修好的 E major 和弦（`A–E–C#m–B–E`）開咗新 render，但當時已經開始 MV 製作，這個「最有希望」的版本沒有成為 final。
+
+## 同場加映：被否決的其他風格同 AI 音樂
+
+除咗上面幾條主線，我們仲試過幾個「唔同風格嘅版本」。最後冇揀佢哋，唔係因為 render 唔到，而係**人聽落唔好聽、太過改編、九唔搭八**。
+
+| 風格／方向 | 用過什麼 AI | 為什麼沒有選 |
+|---|---|---|
+| 慢版 R＆B | YuE2 → SeedVC | 只有日文單聲版上線 |
+| 柔和→激動 | YuE2 → SoulX-SVC | 3:00；依然似講嘢 |
+| Rap R＆B | YuE2 → SoulX-SVC | 唱到；唱腔唔自然 |
+| Aya×Jun 對唱 | heartlib → SeedVC | 新旋律，90% 唔似原唱 |
+| 全首粵語 | SeedVC＋YuE2 | 5:01；F2 副歌「啊啊啊」 |
+| 原速／更慢 | MuLaCover | 速度唔啱；4:55 版跟錯譜 |
+| 全新歌 | HeartMuLa | 新旋律；太過改編、九唔搭八 |
+
+版本檔名：`FULL_jp`／`FULL_yue`、`FINAL_DYNAMIC_3MIN`、`FINAL_3MIN_RAP`、`對唱版_AyaJun`、`FULL_JUN_OFFICIAL`、`MuLaCover_原速_2m38`／`慢版_4m55`／`更慢_5m47`、heartlib 日文 3:04／粵語 2:40。
+
+仲有幾個 3 分鐘剪法：`FINAL_AyaJun_3min`（3:37）、`FINAL_3min_EXACT`（3:00）、`FINAL_3MIN_RAP`（3:00）、`FINAL_DYNAMIC_3MIN`（3:00）。全部都試過，但都係因為「唔好聽／唔似原唱」冇入 final。
+
+<figure class="song-demo">
+  <figcaption class="song-demo__caption">
+    <span class="song-demo__verdict">FAILED</span>
+    <strong class="song-demo__title">FINAL_3MIN_RAP.mp3 — 加入 Rap R＆B 的 3:00 版</strong>
+  </figcaption>
+  <span class="song-demo__meta">2026-12-08 19:32 · 180.00 秒 · YuE2 → SoulX-SVC · Rap R＆B＋編曲 break</span>
+  <audio controls preload="metadata" src="../../assets/audio/songdemo-07-3min-rap.mp3" aria-label="加入 Rap R＆B 的 3 分鐘版，最後沒有被選用"></audio>
+  <p class="song-demo__note">有 Rap、有 break，但全首仍然係同一把 SoulX-SVC 的「講嘢」唱腔。<a href="../../assets/audio/songdemo-07-3min-rap.mp3">下載 MP3</a></p>
+</figure>
+
+<figure class="song-demo">
+  <figcaption class="song-demo__caption">
+    <span class="song-demo__verdict">FAILED</span>
+    <strong class="song-demo__title">對唱版_AyaJun.mp3 — Jun 粵語 × Aya 日文</strong>
+  </figcaption>
+  <span class="song-demo__meta">2026-12-09 21:49 · 159.92 秒 · HeartMuLa／heartlib 新旋律＋SeedVC</span>
+  <audio controls preload="metadata" src="../../assets/audio/songdemo-08-duet-aya-jun.mp3" aria-label="Aya 日文與 Jun 粵語對唱版：新旋律，最後沒有選用"></audio>
+  <p class="song-demo__note">真正的雙聲合唱，時間軸也對得齊；但旋律係 heartlib 新寫的，用戶評語係「完全有自己風格，90% 不相似原唱」— 太過改編，否決。<a href="../../assets/audio/songdemo-08-duet-aya-jun.mp3">下載 MP3</a></p>
+</figure>
+
+### 有用過 vs. 冇用過
+
+- **真正跑過（本地 GPU）**：SoulX-Singer（SVC／SVS）、YuE2、SeedVC、HeartMuLa／heartlib、MuLaCover、SheetSage2、Demucs、Rubberband、F0 音高追蹤。
+- **有提過但冇用過**：**Suno** 只係原 YouTube 教學提到，2026-12-08 方案比較時亦只係選項；**Udio** 只係睇過資料。兩個都冇上傳、冇付款、冇生成。
+- **有諗過但冇 train**：**RVC** 需要大約 5–10 分鐘乾淨人聲；當時手上只有約 60 秒，所以改用 zero-shot SeedVC。
+- **其他 AI 音樂工具**（ACE-Step、MusicGen 等）：冇用過，不在這次實驗之內。
 
 ## 三、時間／成本：38 小時 35 分，HK$8 DSH
 

@@ -16,7 +16,7 @@
 - [4K native 一定最清？A0：4K vs 1080p vs 480p→Starlight 2.5 目視比較](https://tangtangtongtong.ai/blog/native-4k-vs-starlight-a0/): 多人目視覺得：Seedance 2.5 原生 4K 的 A0 反而較 soft；1080p 直接生成，或 480p 用 Starlight Precise 2.5 升到 4K，反而更清。同一段 30 秒、三條實際 output，全畫面同 1:1 crop 同框。
 - [製作成本公開：這個網站所有內容，大約花了 HK$4,700](https://tangtangtongtong.ai/blog/site-production-costs/): 截至 2026-12-22：全站用咗約 13,235 Higgsfield credits（HK$4,412）＋ DSH 兩個 model 約 HK$287（3.46B tokens），合計約 HK$4,700。逐項說明文字、Blog、影片、圖片同 previz 的製作費。
 - [Previz 點做？Blender vs three.js 時間、成本＋DSH 設定全紀錄](https://tangtangtongtong.ai/blog/previz-blender-threejs-dsh/): 一鏡到底要由 previz 開始：用平價 3D 替身試真鏡頭、真時間、真走位。實測 Blender 首次 17分12秒（≈HK$1.5）、three.js 首次 27分06秒（≈HK$1.3）；附 DSH 操控 Blender MCP 同 three.js render 設定。
-- [《雨の街で》最終歌曲係點煉成？失敗版本逐個聽](https://tangtangtongtong.ai/blog/song-production-failed-versions/): 一首 3 分 53.7 秒的歌，背後是 SoulX-Singer、YuE2、SeedVC、heartlib、MuLaCover 等一連串失敗和半完成品：哪個唱到？哪個似講嘢？哪個跟錯旋律？38 小時、US$1.03 DSH、0 credits，逐個版本聽。
+- [《雨の街で》最終歌曲係點煉成？失敗版本逐個聽](https://tangtangtongtong.ai/blog/song-production-failed-versions/): 一首 3 分 53.7 秒的歌，背後是 SoulX-Singer、YuE2、SeedVC、heartlib、MuLaCover 等失敗與半成品，加上被耳朵否決的 Rap、對唱、粵語等風格。38 小時、US$1.03 DSH、0 credits，逐個版本聽。
 - [AI MV 製作完整指南：《雨の街で》由歌到完成版](https://tangtangtongtong.ai/blog/ai-mv-production-guide/): 由一首歌到 3:58.87 的一鏡到底：《雨の街で》由分鏡、角色一致、鏡頭 previz、生成、剪接，到網站播放的完整流程，串連全站實戰教學。
 - [《雨の街で》初稿：由一首歌到 52 個鏡頭，再到一鏡到底](https://tangtangtongtong.ai/blog/rainy-street-mv-breakdown/): 先有 52 個鏡頭、兩個世界的初稿，才有 00:26 起一鏡到底的完成版。這篇拆開初稿的製作流程，現在可以重溫初稿完整版，以及睇初稿 vs 完成版的全長對照。
 - [同一個糖糖，點樣唔換樣？角色一致性的 6 個實戰規則](https://tangtangtongtong.ai/blog/same-tangtang-character-consistency/): 不是一句 magic prompt，而是一組減少變數的規則：同一個身份、同一組記憶點、同一個世界觀、同一套檢查方法。附 Higgsfield Soul ID B_JP 的實際資料、參考圖與收片檢查板。
