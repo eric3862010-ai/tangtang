@@ -7,7 +7,7 @@ category: "音樂製作"
 tags: ["歌曲製作", "YuE2", "SeedVC", "heartlib", "MuLaCover", "失敗紀錄"]
 cover: "assets/images/song-final-making-cover-1600.webp"
 coverAlt: "《雨の街で》歌曲製作全紀錄的波形封面：38 小時 35 分、US$1.03 DSH、本地模型 HK$0 credits。"
-summary: "由粵語原詞改寫日文歌詞、把 99 BPM 放慢到 68、用 E major 寫 308 個音的旋律；再試盡 YuE2、SeedVC、SoulX 等失敗版本。完整歌曲創作過程與 9 個音檔。"
+summary: "由粵語原詞改寫日文歌詞、99→68 BPM、E major 308 音旋律；最終女聲原來由 YuE2 生成，不是真人；再試盡失敗版本。完整歌曲創作過程與 9 個音檔。"
 topicCost: "約 HK$8"
 topicCostDetail: "DSH 586 replies ≈ US$1.03；本地 GPU、0 credits；時間 12-08 15:48→12-10 06:23（38 小時 35 分）"
 topicCostTip: "最省錢：先做 30 秒 A/B 聲音 test，唔好一晚花 38 小時才發現旋律轉譜錯。先驗 F0／melody，再驗唱法，最後才跑全曲；呢次全用本地模型，無 paid credits。"
@@ -23,6 +23,8 @@ faq:
     a: "用 F0 直接追原唱人聲重寫的旋律：±1 半音命中率由 SheetSage2 的 48.1% 升到 84.4%，F0 相關系數 0.348→0.985。12-10 06:23 已經開咗新 render，但未等到結果就已開始 MV，所以沒有成為 final。呢條係最有根據的下一版。"
   - q: "有無用過 Suno 或其他 AI 音樂做其他風格？"
     a: "冇用過 Suno、Udio 等線上服務：Suno 只係原 YouTube 教學提及；2026-12-08 有列過『用 Suno 生成新 R＆B instrumental』做選項，但最後揀咗本地方案。RVC 有考慮，但得約 60 秒人聲，未夠 5–10 分鐘訓練，所以冇 train，改用 zero-shot SeedVC。實際 run 過的本地 AI 音樂路線係 SoulX-Singer、YuE2、SeedVC、HeartMuLa、MuLaCover、SheetSage2、Demucs、Rubberband 同 F0。Rap、對唱、粵語、原速、更慢等風格都係這些模型做，最後都因為唔好聽／太過改編／九唔搭八而沒有選。"
+  - q: "最終女聲係邊個唱？"
+    a: "唔係真人錄音：係 YuE2 在 2026-12-08 17:48 的 full_jp 生成。當時 style 寫『intimate female vocal』、seed 42，冇任何 voice reference；它由歌詞＋ABC 旋律自己唱出女聲。Aya 的 9.14 秒日文 reference 只用在 SeedVC 實驗，冇入 final；原唱林子祥亦只係原旋律來源。詳見文末『最後：最終女聲從何而來？』。"
   - q: "我自己想試，最省時間的順序是？"
     a: "先 30 秒：Demucs 抽人聲 → 用 SeedVC 的 f0-condition 驗聲音；用 F0／旋律檢查有沒有跟對原唱；再跑 1 段完整 verse 的歌詞。呢三關都過，才跑全首 3–5 分鐘。唔好一開波就 render 全曲，然後才發現風格或 melody 錯。"
 ---
@@ -377,5 +379,28 @@ faq:
 9. **夠好就停**：最終用咗的 `FULL_jp` 唔完美，但它在 MV 時間表上，而且完整唱到 3:53.7。完美可以再追，shipping 要決斷。
 
 **最重要的一句：** 如果一開始就 follow 錯譜，後面幾多 model、幾多小時都會越好聽越唔似。**先驗 input，再買 GPU 時間。**
+
+<a id="voice-origin"></a>
+
+## 最後：最終女聲從何而來？
+
+一句話：**最終《雨の街で》嗰把女聲，係 YuE2 生成的合成女聲；唔係真人錄音、唔係林子祥原唱改聲，也唔係用 Aya 的 reference 聲線 clone 出嚟。**
+
+| 聲音 | 來源 | final？ |
+|---|---|---|
+| **final 女聲** | YuE2 `full_jp` | ✅ 就係 `FULL_jp.mp3` |
+| Aya 聲線 | `aya1-4.wav` 9.14 秒日文講話 | ❌ SeedVC 實驗 |
+| Jun 聲線 | 約 15 秒粵語 reference | ❌ SVC／對唱實驗 |
+| 林子祥原唱 | 1987《敢愛敢做》原曲 | ❌ 只係旋律來源 |
+
+Aya 的 reference 原檔是 `stepbystep/v4/audio/aya1-4.wav`（9.14 秒日文講話）；Jun 的 15 秒 reference 是 `jun_dub/jun_ref_dn.wav`。兩個都只在 SVC 實驗出現過，冇入 final。
+
+**點樣生出嚟？** 12-08 17:48 那一次 YuE2 run，我哋將完整日文歌詞 `full_jp.txt` 和整首 ABC 旋律 `full_68.abc` 交給 YuE2；style 寫住：
+
+> Japanese, slow R&B ballad, 68 BPM, Rhodes electric piano, warm sub bass, half-time drums, **intimate female vocal**, rainy night, emotional
+
+命令重點：`--cot melody --low-vram --quantization fp8 --budget 8000 --seed 42`。YuE2 用 **420.9 秒**生成 **233.7 秒**的歌，人聲和伴奏一齊出（`completed 233.7s audio`）。全程**冇任何 voice reference**、冇揀「用某個真人把聲」；女聲只是 style 裡的 `intimate female vocal`，由模型自己生成。這個 17:48 的 `FULL_jp.mp3` 之後沒有再被 SeedVC、SoulX 或其他聲線換走，所以它就是 MV 聽到的那把聲。
+
+**所以「糖糖」的唱歌聲音是什麼？** 在這個 project 裡，她的最終唱歌聲線就是這個 YuE2 女聲；不是另一個配音員或聲庫。注意：AI 模型當然用大量資料訓練，我們不能憑此判斷模型內部模仿了誰，也不能當作任何真人的授權或法律保證；這篇只如實交代**我們輸入過什麼**：歌詞、旋律、style 和 seed。
 
 [看《雨の街で》52 鏡初稿的完整製作](../rainy-street-mv-breakdown/) · [看 8 段生成 prompt](../rainy-street-generation-prompts/) · [全站製作成本公開](../site-production-costs/) · [點樣用 DSH 做 previz](../previz-blender-threejs-dsh/)
